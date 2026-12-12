@@ -1,0 +1,381 @@
+FRAME-LEVEL ALARM ANALYSIS (Amendment 6, secondary/exploratory), ckpt=last
+
+===== budget b = 0.0100 =====
+fire_nano  base  n=5  upright alarm hit 0.323+-0.031  localised hit 0.302  test FAR 0.011
+fire_nano  c4    n=5  upright alarm hit 0.301+-0.076  localised hit 0.281  test FAR 0.008
+fire_nano  rand  n=5  upright alarm hit 0.338+-0.034  localised hit 0.310  test FAR 0.012
+yolo11n    base  n=3  upright alarm hit 0.337+-0.105  localised hit 0.314  test FAR 0.009
+yolo11n    c4    n=3  upright alarm hit 0.275+-0.024  localised hit 0.260  test FAR 0.007
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity ALARM E1=-0.021 E2=-0.021 E1-E2=+0.000 | LOCAL E1=-0.021 E2=-0.021 E1-E2=+0.000 | alarm fixed 0.301 vs 0.323 | FAR@fixed 0.008 vs 0.011
+   hflip    ALARM E1=-0.019 E2=-0.058 E1-E2=+0.040 | LOCAL E1=-0.017 E2=-0.053 E1-E2=+0.036 | alarm fixed 0.303 vs 0.321 | FAR@fixed 0.009 vs 0.009
+   vflip    ALARM E1=+0.206 E2=+0.078 E1-E2=+0.128 | LOCAL E1=+0.195 E2=+0.084 E1-E2=+0.112 | alarm fixed 0.312 vs 0.106 | FAR@fixed 0.015 vs 0.001
+   rot90    ALARM E1=+0.207 E2=+0.102 E1-E2=+0.105 | LOCAL E1=+0.194 E2=+0.102 E1-E2=+0.093 | alarm fixed 0.322 vs 0.114 | FAR@fixed 0.021 vs 0.008
+   rot180   ALARM E1=+0.202 E2=+0.054 E1-E2=+0.148 | LOCAL E1=+0.189 E2=+0.062 E1-E2=+0.127 | alarm fixed 0.309 vs 0.107 | FAR@fixed 0.015 vs 0.001
+   rot270   ALARM E1=+0.207 E2=+0.120 E1-E2=+0.087 | LOCAL E1=+0.197 E2=+0.119 E1-E2=+0.078 | alarm fixed 0.322 vs 0.115 | FAR@fixed 0.019 vs 0.007
+   degm75   ALARM E1=+0.154 E2=+0.188 E1-E2=-0.034 | LOCAL E1=+0.148 E2=+0.179 E1-E2=-0.031 | alarm fixed 0.257 vs 0.103 | FAR@fixed 0.009 vs 0.011
+   degm60   ALARM E1=+0.073 E2=+0.125 E1-E2=-0.052 | LOCAL E1=+0.068 E2=+0.108 E1-E2=-0.040 | alarm fixed 0.159 vs 0.086 | FAR@fixed 0.007 vs 0.010
+   degm45   ALARM E1=+0.034 E2=+0.032 E1-E2=+0.002 | LOCAL E1=+0.033 E2=+0.039 E1-E2=-0.006 | alarm fixed 0.125 vs 0.091 | FAR@fixed 0.004 vs 0.004
+   degm30   ALARM E1=+0.003 E2=-0.088 E1-E2=+0.091 | LOCAL E1=+0.000 E2=-0.066 E1-E2=+0.066 | alarm fixed 0.156 vs 0.154 | FAR@fixed 0.005 vs 0.004
+   degm15   ALARM E1=-0.015 E2=-0.090 E1-E2=+0.075 | LOCAL E1=-0.017 E2=-0.079 E1-E2=+0.062 | alarm fixed 0.244 vs 0.259 | FAR@fixed 0.006 vs 0.003
+   deg15    ALARM E1=-0.017 E2=+0.007 E1-E2=-0.024 | LOCAL E1=-0.016 E2=+0.005 E1-E2=-0.021 | alarm fixed 0.242 vs 0.259 | FAR@fixed 0.006 vs 0.005
+   deg30    ALARM E1=+0.010 E2=-0.075 E1-E2=+0.085 | LOCAL E1=+0.003 E2=-0.061 E1-E2=+0.064 | alarm fixed 0.154 vs 0.144 | FAR@fixed 0.005 vs 0.002
+   deg45    ALARM E1=+0.045 E2=-0.063 E1-E2=+0.108 | LOCAL E1=+0.034 E2=-0.036 E1-E2=+0.069 | alarm fixed 0.129 vs 0.084 | FAR@fixed 0.004 vs 0.002
+   deg60    ALARM E1=+0.085 E2=+0.073 E1-E2=+0.012 | LOCAL E1=+0.072 E2=+0.065 E1-E2=+0.007 | alarm fixed 0.164 vs 0.079 | FAR@fixed 0.009 vs 0.007
+   deg75    ALARM E1=+0.153 E2=+0.185 E1-E2=-0.032 | LOCAL E1=+0.146 E2=+0.175 E1-E2=-0.028 | alarm fixed 0.263 vs 0.110 | FAR@fixed 0.009 vs 0.010
+-- fire_nano: rand minus base (seed means; n=5 vs 5)
+   identity ALARM E1=+0.015 E2=+0.015 E1-E2=+0.000 | LOCAL E1=+0.009 E2=+0.009 E1-E2=+0.000 | alarm fixed 0.338 vs 0.323 | FAR@fixed 0.012 vs 0.011
+   hflip    ALARM E1=+0.017 E2=-0.054 E1-E2=+0.071 | LOCAL E1=+0.012 E2=-0.052 E1-E2=+0.063 | alarm fixed 0.338 vs 0.321 | FAR@fixed 0.013 vs 0.009
+   vflip    ALARM E1=+0.281 E2=+0.153 E1-E2=+0.128 | LOCAL E1=+0.257 E2=+0.147 E1-E2=+0.111 | alarm fixed 0.387 vs 0.106 | FAR@fixed 0.024 vs 0.001
+   rot90    ALARM E1=+0.369 E2=+0.204 E1-E2=+0.165 | LOCAL E1=+0.332 E2=+0.189 E1-E2=+0.143 | alarm fixed 0.484 vs 0.114 | FAR@fixed 0.060 vs 0.008
+   rot180   ALARM E1=+0.277 E2=+0.089 E1-E2=+0.188 | LOCAL E1=+0.255 E2=+0.090 E1-E2=+0.164 | alarm fixed 0.385 vs 0.107 | FAR@fixed 0.021 vs 0.001
+   rot270   ALARM E1=+0.340 E2=+0.213 E1-E2=+0.127 | LOCAL E1=+0.313 E2=+0.199 E1-E2=+0.114 | alarm fixed 0.455 vs 0.115 | FAR@fixed 0.047 vs 0.007
+   degm75   ALARM E1=+0.539 E2=+0.204 E1-E2=+0.335 | LOCAL E1=+0.458 E2=+0.201 E1-E2=+0.258 | alarm fixed 0.642 vs 0.103 | FAR@fixed 0.131 vs 0.011
+   degm60   ALARM E1=+0.450 E2=+0.316 E1-E2=+0.134 | LOCAL E1=+0.402 E2=+0.300 E1-E2=+0.102 | alarm fixed 0.536 vs 0.086 | FAR@fixed 0.034 vs 0.010
+   degm45   ALARM E1=+0.494 E2=+0.100 E1-E2=+0.394 | LOCAL E1=+0.441 E2=+0.137 E1-E2=+0.304 | alarm fixed 0.585 vs 0.091 | FAR@fixed 0.109 vs 0.004
+   degm30   ALARM E1=+0.316 E2=+0.102 E1-E2=+0.214 | LOCAL E1=+0.294 E2=+0.126 E1-E2=+0.168 | alarm fixed 0.470 vs 0.154 | FAR@fixed 0.020 vs 0.004
+   degm15   ALARM E1=+0.337 E2=-0.030 E1-E2=+0.367 | LOCAL E1=+0.288 E2=-0.018 E1-E2=+0.306 | alarm fixed 0.596 vs 0.259 | FAR@fixed 0.094 vs 0.003
+   deg15    ALARM E1=+0.338 E2=-0.029 E1-E2=+0.367 | LOCAL E1=+0.283 E2=-0.018 E1-E2=+0.302 | alarm fixed 0.597 vs 0.259 | FAR@fixed 0.102 vs 0.005
+   deg30    ALARM E1=+0.331 E2=+0.089 E1-E2=+0.242 | LOCAL E1=+0.297 E2=+0.113 E1-E2=+0.184 | alarm fixed 0.475 vs 0.144 | FAR@fixed 0.016 vs 0.002
+   deg45    ALARM E1=+0.512 E2=+0.021 E1-E2=+0.491 | LOCAL E1=+0.444 E2=+0.075 E1-E2=+0.368 | alarm fixed 0.596 vs 0.084 | FAR@fixed 0.109 vs 0.002
+   deg60    ALARM E1=+0.462 E2=+0.250 E1-E2=+0.212 | LOCAL E1=+0.412 E2=+0.247 E1-E2=+0.165 | alarm fixed 0.541 vs 0.079 | FAR@fixed 0.042 vs 0.007
+   deg75    ALARM E1=+0.524 E2=+0.212 E1-E2=+0.312 | LOCAL E1=+0.464 E2=+0.211 E1-E2=+0.253 | alarm fixed 0.634 vs 0.110 | FAR@fixed 0.124 vs 0.010
+-- yolo11n: c4 minus base (seed means; n=3 vs 3)
+   identity ALARM E1=-0.062 E2=-0.062 E1-E2=+0.000 | LOCAL E1=-0.054 E2=-0.054 E1-E2=+0.000 | alarm fixed 0.275 vs 0.337 | FAR@fixed 0.007 vs 0.009
+   hflip    ALARM E1=-0.058 E2=-0.076 E1-E2=+0.018 | LOCAL E1=-0.049 E2=-0.066 E1-E2=+0.017 | alarm fixed 0.277 vs 0.335 | FAR@fixed 0.005 vs 0.007
+   vflip    ALARM E1=+0.172 E2=+0.090 E1-E2=+0.082 | LOCAL E1=+0.166 E2=+0.097 E1-E2=+0.070 | alarm fixed 0.286 vs 0.114 | FAR@fixed 0.011 vs 0.002
+   rot90    ALARM E1=+0.175 E2=+0.085 E1-E2=+0.089 | LOCAL E1=+0.169 E2=+0.090 E1-E2=+0.080 | alarm fixed 0.296 vs 0.121 | FAR@fixed 0.016 vs 0.012
+   rot180   ALARM E1=+0.175 E2=+0.092 E1-E2=+0.083 | LOCAL E1=+0.167 E2=+0.096 E1-E2=+0.070 | alarm fixed 0.285 vs 0.110 | FAR@fixed 0.008 vs 0.001
+   rot270   ALARM E1=+0.169 E2=+0.105 E1-E2=+0.064 | LOCAL E1=+0.167 E2=+0.110 E1-E2=+0.058 | alarm fixed 0.294 vs 0.125 | FAR@fixed 0.017 vs 0.010
+   degm75   ALARM E1=+0.126 E2=+0.216 E1-E2=-0.090 | LOCAL E1=+0.123 E2=+0.199 E1-E2=-0.076 | alarm fixed 0.238 vs 0.112 | FAR@fixed 0.006 vs 0.018
+   degm60   ALARM E1=+0.044 E2=+0.084 E1-E2=-0.040 | LOCAL E1=+0.049 E2=+0.084 E1-E2=-0.035 | alarm fixed 0.148 vs 0.104 | FAR@fixed 0.004 vs 0.010
+   degm45   ALARM E1=+0.021 E2=-0.048 E1-E2=+0.069 | LOCAL E1=+0.017 E2=-0.018 E1-E2=+0.036 | alarm fixed 0.121 vs 0.100 | FAR@fixed 0.003 vs 0.004
+   degm30   ALARM E1=-0.013 E2=-0.093 E1-E2=+0.080 | LOCAL E1=-0.011 E2=-0.062 E1-E2=+0.050 | alarm fixed 0.148 vs 0.161 | FAR@fixed 0.004 vs 0.003
+   degm15   ALARM E1=-0.030 E2=-0.018 E1-E2=-0.012 | LOCAL E1=-0.026 E2=-0.019 E1-E2=-0.007 | alarm fixed 0.228 vs 0.258 | FAR@fixed 0.003 vs 0.002
+   deg15    ALARM E1=-0.051 E2=-0.042 E1-E2=-0.010 | LOCAL E1=-0.044 E2=-0.026 E1-E2=-0.018 | alarm fixed 0.211 vs 0.262 | FAR@fixed 0.004 vs 0.004
+   deg30    ALARM E1=-0.016 E2=-0.027 E1-E2=+0.011 | LOCAL E1=-0.011 E2=-0.020 E1-E2=+0.010 | alarm fixed 0.136 vs 0.152 | FAR@fixed 0.003 vs 0.002
+   deg45    ALARM E1=+0.014 E2=-0.019 E1-E2=+0.033 | LOCAL E1=+0.021 E2=+0.004 E1-E2=+0.017 | alarm fixed 0.115 vs 0.101 | FAR@fixed 0.003 vs 0.004
+   deg60    ALARM E1=+0.050 E2=+0.074 E1-E2=-0.024 | LOCAL E1=+0.053 E2=+0.077 E1-E2=-0.024 | alarm fixed 0.149 vs 0.098 | FAR@fixed 0.004 vs 0.011
+   deg75    ALARM E1=+0.124 E2=+0.206 E1-E2=-0.082 | LOCAL E1=+0.122 E2=+0.188 E1-E2=-0.067 | alarm fixed 0.238 vs 0.114 | FAR@fixed 0.004 vs 0.015
+
+===== budget b = 0.0200 =====
+fire_nano  base  n=5  upright alarm hit 0.410+-0.037  localised hit 0.378  test FAR 0.022
+fire_nano  c4    n=5  upright alarm hit 0.396+-0.081  localised hit 0.363  test FAR 0.016
+fire_nano  rand  n=5  upright alarm hit 0.406+-0.031  localised hit 0.373  test FAR 0.024
+yolo11n    base  n=3  upright alarm hit 0.431+-0.063  localised hit 0.396  test FAR 0.022
+yolo11n    c4    n=3  upright alarm hit 0.350+-0.019  localised hit 0.327  test FAR 0.018
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity ALARM E1=-0.015 E2=-0.015 E1-E2=+0.000 | LOCAL E1=-0.014 E2=-0.014 E1-E2=+0.000 | alarm fixed 0.396 vs 0.410 | FAR@fixed 0.016 vs 0.022
+   hflip    ALARM E1=-0.005 E2=-0.033 E1-E2=+0.028 | LOCAL E1=-0.004 E2=-0.028 E1-E2=+0.023 | alarm fixed 0.398 vs 0.403 | FAR@fixed 0.018 vs 0.021
+   vflip    ALARM E1=+0.255 E2=+0.073 E1-E2=+0.181 | LOCAL E1=+0.239 E2=+0.089 E1-E2=+0.150 | alarm fixed 0.414 vs 0.159 | FAR@fixed 0.025 vs 0.005
+   rot90    ALARM E1=+0.256 E2=+0.116 E1-E2=+0.140 | LOCAL E1=+0.239 E2=+0.121 E1-E2=+0.118 | alarm fixed 0.428 vs 0.172 | FAR@fixed 0.036 vs 0.015
+   rot180   ALARM E1=+0.253 E2=+0.050 E1-E2=+0.203 | LOCAL E1=+0.236 E2=+0.067 E1-E2=+0.168 | alarm fixed 0.411 vs 0.159 | FAR@fixed 0.026 vs 0.003
+   rot270   ALARM E1=+0.253 E2=+0.150 E1-E2=+0.103 | LOCAL E1=+0.238 E2=+0.150 E1-E2=+0.088 | alarm fixed 0.424 vs 0.171 | FAR@fixed 0.034 vs 0.013
+   degm75   ALARM E1=+0.181 E2=+0.211 E1-E2=-0.031 | LOCAL E1=+0.181 E2=+0.205 E1-E2=-0.024 | alarm fixed 0.346 vs 0.165 | FAR@fixed 0.018 vs 0.022
+   degm60   ALARM E1=+0.101 E2=+0.133 E1-E2=-0.031 | LOCAL E1=+0.093 E2=+0.120 E1-E2=-0.027 | alarm fixed 0.245 vs 0.143 | FAR@fixed 0.015 vs 0.018
+   degm45   ALARM E1=+0.041 E2=-0.016 E1-E2=+0.057 | LOCAL E1=+0.041 E2=+0.008 E1-E2=+0.033 | alarm fixed 0.196 vs 0.155 | FAR@fixed 0.008 vs 0.007
+   degm30   ALARM E1=-0.001 E2=-0.079 E1-E2=+0.079 | LOCAL E1=-0.001 E2=-0.059 E1-E2=+0.058 | alarm fixed 0.226 vs 0.227 | FAR@fixed 0.012 vs 0.007
+   degm15   ALARM E1=-0.015 E2=-0.090 E1-E2=+0.075 | LOCAL E1=-0.017 E2=-0.077 E1-E2=+0.061 | alarm fixed 0.329 vs 0.344 | FAR@fixed 0.011 vs 0.005
+   deg15    ALARM E1=-0.016 E2=+0.032 E1-E2=-0.048 | LOCAL E1=-0.012 E2=+0.027 E1-E2=-0.040 | alarm fixed 0.327 vs 0.343 | FAR@fixed 0.013 vs 0.011
+   deg30    ALARM E1=+0.024 E2=-0.072 E1-E2=+0.096 | LOCAL E1=+0.011 E2=-0.065 E1-E2=+0.076 | alarm fixed 0.235 vs 0.211 | FAR@fixed 0.011 vs 0.006
+   deg45    ALARM E1=+0.059 E2=-0.069 E1-E2=+0.128 | LOCAL E1=+0.045 E2=-0.039 E1-E2=+0.085 | alarm fixed 0.200 vs 0.141 | FAR@fixed 0.012 vs 0.003
+   deg60    ALARM E1=+0.122 E2=+0.070 E1-E2=+0.052 | LOCAL E1=+0.099 E2=+0.074 E1-E2=+0.025 | alarm fixed 0.254 vs 0.131 | FAR@fixed 0.016 vs 0.015
+   deg75    ALARM E1=+0.180 E2=+0.178 E1-E2=+0.001 | LOCAL E1=+0.177 E2=+0.178 E1-E2=-0.001 | alarm fixed 0.352 vs 0.172 | FAR@fixed 0.019 vs 0.018
+-- fire_nano: rand minus base (seed means; n=5 vs 5)
+   identity ALARM E1=-0.004 E2=-0.004 E1-E2=+0.000 | LOCAL E1=-0.004 E2=-0.004 E1-E2=+0.000 | alarm fixed 0.406 vs 0.410 | FAR@fixed 0.024 vs 0.022
+   hflip    ALARM E1=+0.001 E2=-0.042 E1-E2=+0.043 | LOCAL E1=+0.001 E2=-0.035 E1-E2=+0.037 | alarm fixed 0.404 vs 0.403 | FAR@fixed 0.024 vs 0.021
+   vflip    ALARM E1=+0.299 E2=+0.110 E1-E2=+0.190 | LOCAL E1=+0.277 E2=+0.120 E1-E2=+0.157 | alarm fixed 0.459 vs 0.159 | FAR@fixed 0.042 vs 0.005
+   rot90    ALARM E1=+0.398 E2=+0.191 E1-E2=+0.207 | LOCAL E1=+0.357 E2=+0.182 E1-E2=+0.175 | alarm fixed 0.569 vs 0.172 | FAR@fixed 0.103 vs 0.015
+   rot180   ALARM E1=+0.301 E2=+0.095 E1-E2=+0.206 | LOCAL E1=+0.278 E2=+0.107 E1-E2=+0.171 | alarm fixed 0.460 vs 0.159 | FAR@fixed 0.045 vs 0.003
+   rot270   ALARM E1=+0.362 E2=+0.205 E1-E2=+0.157 | LOCAL E1=+0.334 E2=+0.196 E1-E2=+0.138 | alarm fixed 0.533 vs 0.171 | FAR@fixed 0.086 vs 0.013
+   degm75   ALARM E1=+0.563 E2=+0.200 E1-E2=+0.362 | LOCAL E1=+0.486 E2=+0.204 E1-E2=+0.282 | alarm fixed 0.728 vs 0.165 | FAR@fixed 0.224 vs 0.022
+   degm60   ALARM E1=+0.474 E2=+0.293 E1-E2=+0.181 | LOCAL E1=+0.428 E2=+0.294 E1-E2=+0.134 | alarm fixed 0.618 vs 0.143 | FAR@fixed 0.069 vs 0.018
+   degm45   ALARM E1=+0.511 E2=+0.053 E1-E2=+0.459 | LOCAL E1=+0.459 E2=+0.115 E1-E2=+0.344 | alarm fixed 0.666 vs 0.155 | FAR@fixed 0.197 vs 0.007
+   degm30   ALARM E1=+0.315 E2=+0.066 E1-E2=+0.249 | LOCAL E1=+0.298 E2=+0.106 E1-E2=+0.192 | alarm fixed 0.542 vs 0.227 | FAR@fixed 0.043 vs 0.007
+   degm15   ALARM E1=+0.332 E2=-0.034 E1-E2=+0.366 | LOCAL E1=+0.284 E2=-0.022 E1-E2=+0.306 | alarm fixed 0.676 vs 0.344 | FAR@fixed 0.172 vs 0.005
+   deg15    ALARM E1=+0.333 E2=-0.018 E1-E2=+0.351 | LOCAL E1=+0.278 E2=-0.005 E1-E2=+0.282 | alarm fixed 0.676 vs 0.343 | FAR@fixed 0.178 vs 0.011
+   deg30    ALARM E1=+0.332 E2=+0.071 E1-E2=+0.261 | LOCAL E1=+0.304 E2=+0.099 E1-E2=+0.205 | alarm fixed 0.543 vs 0.211 | FAR@fixed 0.037 vs 0.006
+   deg45    ALARM E1=+0.536 E2=+0.027 E1-E2=+0.509 | LOCAL E1=+0.465 E2=+0.088 E1-E2=+0.376 | alarm fixed 0.676 vs 0.141 | FAR@fixed 0.193 vs 0.003
+   deg60    ALARM E1=+0.485 E2=+0.226 E1-E2=+0.258 | LOCAL E1=+0.440 E2=+0.246 E1-E2=+0.194 | alarm fixed 0.616 vs 0.131 | FAR@fixed 0.090 vs 0.015
+   deg75    ALARM E1=+0.549 E2=+0.217 E1-E2=+0.332 | LOCAL E1=+0.490 E2=+0.223 E1-E2=+0.267 | alarm fixed 0.721 vs 0.172 | FAR@fixed 0.218 vs 0.018
+-- yolo11n: c4 minus base (seed means; n=3 vs 3)
+   identity ALARM E1=-0.081 E2=-0.081 E1-E2=+0.000 | LOCAL E1=-0.070 E2=-0.070 E1-E2=+0.000 | alarm fixed 0.350 vs 0.431 | FAR@fixed 0.018 vs 0.022
+   hflip    ALARM E1=-0.087 E2=-0.055 E1-E2=-0.033 | LOCAL E1=-0.074 E2=-0.045 E1-E2=-0.029 | alarm fixed 0.349 vs 0.436 | FAR@fixed 0.010 vs 0.017
+   vflip    ALARM E1=+0.192 E2=+0.083 E1-E2=+0.109 | LOCAL E1=+0.188 E2=+0.097 E1-E2=+0.091 | alarm fixed 0.362 vs 0.170 | FAR@fixed 0.017 vs 0.004
+   rot90    ALARM E1=+0.182 E2=+0.079 E1-E2=+0.103 | LOCAL E1=+0.180 E2=+0.093 E1-E2=+0.087 | alarm fixed 0.370 vs 0.188 | FAR@fixed 0.023 vs 0.019
+   rot180   ALARM E1=+0.203 E2=+0.101 E1-E2=+0.102 | LOCAL E1=+0.194 E2=+0.114 E1-E2=+0.080 | alarm fixed 0.362 vs 0.160 | FAR@fixed 0.016 vs 0.003
+   rot270   ALARM E1=+0.178 E2=+0.114 E1-E2=+0.064 | LOCAL E1=+0.179 E2=+0.122 E1-E2=+0.057 | alarm fixed 0.368 vs 0.190 | FAR@fixed 0.027 vs 0.019
+   degm75   ALARM E1=+0.119 E2=+0.221 E1-E2=-0.102 | LOCAL E1=+0.128 E2=+0.213 E1-E2=-0.085 | alarm fixed 0.304 vs 0.185 | FAR@fixed 0.013 vs 0.027
+   degm60   ALARM E1=+0.038 E2=+0.107 E1-E2=-0.069 | LOCAL E1=+0.057 E2=+0.107 E1-E2=-0.051 | alarm fixed 0.208 vs 0.171 | FAR@fixed 0.006 vs 0.016
+   degm45   ALARM E1=+0.002 E2=-0.006 E1-E2=+0.008 | LOCAL E1=+0.010 E2=+0.010 E1-E2=-0.000 | alarm fixed 0.174 vs 0.173 | FAR@fixed 0.006 vs 0.008
+   degm30   ALARM E1=-0.030 E2=-0.033 E1-E2=+0.003 | LOCAL E1=-0.026 E2=-0.022 E1-E2=-0.003 | alarm fixed 0.208 vs 0.238 | FAR@fixed 0.009 vs 0.008
+   degm15   ALARM E1=-0.055 E2=-0.037 E1-E2=-0.018 | LOCAL E1=-0.050 E2=-0.031 E1-E2=-0.020 | alarm fixed 0.297 vs 0.352 | FAR@fixed 0.005 vs 0.004
+   deg15    ALARM E1=-0.075 E2=-0.020 E1-E2=-0.055 | LOCAL E1=-0.061 E2=-0.011 E1-E2=-0.051 | alarm fixed 0.281 vs 0.356 | FAR@fixed 0.006 vs 0.007
+   deg30    ALARM E1=-0.036 E2=-0.043 E1-E2=+0.007 | LOCAL E1=-0.027 E2=-0.038 E1-E2=+0.011 | alarm fixed 0.198 vs 0.234 | FAR@fixed 0.005 vs 0.005
+   deg45    ALARM E1=+0.007 E2=-0.020 E1-E2=+0.027 | LOCAL E1=+0.015 E2=-0.003 E1-E2=+0.018 | alarm fixed 0.171 vs 0.164 | FAR@fixed 0.004 vs 0.007
+   deg60    ALARM E1=+0.050 E2=+0.106 E1-E2=-0.056 | LOCAL E1=+0.060 E2=+0.111 E1-E2=-0.051 | alarm fixed 0.210 vs 0.160 | FAR@fixed 0.009 vs 0.018
+   deg75    ALARM E1=+0.122 E2=+0.212 E1-E2=-0.091 | LOCAL E1=+0.130 E2=+0.204 E1-E2=-0.075 | alarm fixed 0.301 vs 0.180 | FAR@fixed 0.010 vs 0.022
+
+===== budget b = 0.0500 =====
+fire_nano  base  n=5  upright alarm hit 0.549+-0.028  localised hit 0.492  test FAR 0.047
+fire_nano  c4    n=5  upright alarm hit 0.562+-0.032  localised hit 0.508  test FAR 0.045
+fire_nano  rand  n=5  upright alarm hit 0.489+-0.024  localised hit 0.446  test FAR 0.048
+yolo11n    base  n=3  upright alarm hit 0.572+-0.043  localised hit 0.516  test FAR 0.050
+yolo11n    c4    n=3  upright alarm hit 0.566+-0.019  localised hit 0.516  test FAR 0.047
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity ALARM E1=+0.013 E2=+0.013 E1-E2=+0.000 | LOCAL E1=+0.017 E2=+0.017 E1-E2=+0.000 | alarm fixed 0.562 vs 0.549 | FAR@fixed 0.045 vs 0.047
+   hflip    ALARM E1=+0.018 E2=+0.020 E1-E2=-0.002 | LOCAL E1=+0.019 E2=+0.021 E1-E2=-0.002 | alarm fixed 0.564 vs 0.546 | FAR@fixed 0.042 vs 0.047
+   vflip    ALARM E1=+0.317 E2=+0.140 E1-E2=+0.177 | LOCAL E1=+0.297 E2=+0.156 E1-E2=+0.142 | alarm fixed 0.580 vs 0.263 | FAR@fixed 0.065 vs 0.013
+   rot90    ALARM E1=+0.310 E2=+0.182 E1-E2=+0.129 | LOCAL E1=+0.292 E2=+0.185 E1-E2=+0.107 | alarm fixed 0.600 vs 0.289 | FAR@fixed 0.082 vs 0.038
+   rot180   ALARM E1=+0.322 E2=+0.114 E1-E2=+0.208 | LOCAL E1=+0.297 E2=+0.132 E1-E2=+0.165 | alarm fixed 0.582 vs 0.261 | FAR@fixed 0.062 vs 0.011
+   rot270   ALARM E1=+0.308 E2=+0.175 E1-E2=+0.132 | LOCAL E1=+0.293 E2=+0.188 E1-E2=+0.105 | alarm fixed 0.599 vs 0.291 | FAR@fixed 0.076 vs 0.040
+   degm75   ALARM E1=+0.219 E2=+0.186 E1-E2=+0.033 | LOCAL E1=+0.221 E2=+0.200 E1-E2=+0.021 | alarm fixed 0.512 vs 0.293 | FAR@fixed 0.045 vs 0.046
+   degm60   ALARM E1=+0.139 E2=+0.089 E1-E2=+0.050 | LOCAL E1=+0.132 E2=+0.113 E1-E2=+0.019 | alarm fixed 0.403 vs 0.264 | FAR@fixed 0.031 vs 0.028
+   degm45   ALARM E1=+0.067 E2=+0.001 E1-E2=+0.066 | LOCAL E1=+0.068 E2=+0.021 E1-E2=+0.048 | alarm fixed 0.340 vs 0.273 | FAR@fixed 0.024 vs 0.017
+   degm30   ALARM E1=+0.030 E2=-0.057 E1-E2=+0.087 | LOCAL E1=+0.022 E2=-0.044 E1-E2=+0.066 | alarm fixed 0.374 vs 0.344 | FAR@fixed 0.027 vs 0.014
+   degm15   ALARM E1=+0.007 E2=-0.063 E1-E2=+0.070 | LOCAL E1=+0.008 E2=-0.053 E1-E2=+0.061 | alarm fixed 0.478 vs 0.471 | FAR@fixed 0.034 vs 0.022
+   deg15    ALARM E1=+0.005 E2=-0.008 E1-E2=+0.014 | LOCAL E1=+0.005 E2=-0.010 E1-E2=+0.016 | alarm fixed 0.482 vs 0.476 | FAR@fixed 0.031 vs 0.029
+   deg30    ALARM E1=+0.047 E2=-0.036 E1-E2=+0.083 | LOCAL E1=+0.028 E2=-0.030 E1-E2=+0.058 | alarm fixed 0.382 vs 0.335 | FAR@fixed 0.025 vs 0.018
+   deg45    ALARM E1=+0.097 E2=-0.005 E1-E2=+0.101 | LOCAL E1=+0.072 E2=+0.005 E1-E2=+0.067 | alarm fixed 0.353 vs 0.256 | FAR@fixed 0.026 vs 0.012
+   deg60    ALARM E1=+0.147 E2=+0.085 E1-E2=+0.062 | LOCAL E1=+0.135 E2=+0.101 E1-E2=+0.033 | alarm fixed 0.397 vs 0.249 | FAR@fixed 0.035 vs 0.030
+   deg75    ALARM E1=+0.216 E2=+0.160 E1-E2=+0.056 | LOCAL E1=+0.223 E2=+0.185 E1-E2=+0.038 | alarm fixed 0.509 vs 0.293 | FAR@fixed 0.046 vs 0.040
+-- fire_nano: rand minus base (seed means; n=5 vs 5)
+   identity ALARM E1=-0.060 E2=-0.060 E1-E2=+0.000 | LOCAL E1=-0.045 E2=-0.045 E1-E2=+0.000 | alarm fixed 0.489 vs 0.549 | FAR@fixed 0.048 vs 0.047
+   hflip    ALARM E1=-0.058 E2=-0.075 E1-E2=+0.017 | LOCAL E1=-0.043 E2=-0.058 E1-E2=+0.015 | alarm fixed 0.488 vs 0.546 | FAR@fixed 0.049 vs 0.047
+   vflip    ALARM E1=+0.293 E2=+0.077 E1-E2=+0.216 | LOCAL E1=+0.275 E2=+0.102 E1-E2=+0.172 | alarm fixed 0.557 vs 0.263 | FAR@fixed 0.095 vs 0.013
+   rot90    ALARM E1=+0.381 E2=+0.171 E1-E2=+0.210 | LOCAL E1=+0.345 E2=+0.173 E1-E2=+0.172 | alarm fixed 0.670 vs 0.289 | FAR@fixed 0.213 vs 0.038
+   rot180   ALARM E1=+0.292 E2=+0.060 E1-E2=+0.232 | LOCAL E1=+0.273 E2=+0.088 E1-E2=+0.185 | alarm fixed 0.553 vs 0.261 | FAR@fixed 0.096 vs 0.011
+   rot270   ALARM E1=+0.339 E2=+0.158 E1-E2=+0.180 | LOCAL E1=+0.319 E2=+0.174 E1-E2=+0.145 | alarm fixed 0.630 vs 0.291 | FAR@fixed 0.181 vs 0.040
+   degm75   ALARM E1=+0.521 E2=+0.170 E1-E2=+0.350 | LOCAL E1=+0.474 E2=+0.198 E1-E2=+0.276 | alarm fixed 0.813 vs 0.293 | FAR@fixed 0.387 vs 0.046
+   degm60   ALARM E1=+0.440 E2=+0.187 E1-E2=+0.254 | LOCAL E1=+0.431 E2=+0.229 E1-E2=+0.201 | alarm fixed 0.704 vs 0.264 | FAR@fixed 0.166 vs 0.028
+   degm45   ALARM E1=+0.497 E2=+0.028 E1-E2=+0.469 | LOCAL E1=+0.461 E2=+0.103 E1-E2=+0.358 | alarm fixed 0.769 vs 0.273 | FAR@fixed 0.354 vs 0.017
+   degm30   ALARM E1=+0.284 E2=+0.029 E1-E2=+0.255 | LOCAL E1=+0.285 E2=+0.075 E1-E2=+0.210 | alarm fixed 0.628 vs 0.344 | FAR@fixed 0.107 vs 0.014
+   degm15   ALARM E1=+0.290 E2=-0.073 E1-E2=+0.364 | LOCAL E1=+0.257 E2=-0.054 E1-E2=+0.311 | alarm fixed 0.761 vs 0.471 | FAR@fixed 0.312 vs 0.022
+   deg15    ALARM E1=+0.287 E2=-0.053 E1-E2=+0.340 | LOCAL E1=+0.244 E2=-0.040 E1-E2=+0.284 | alarm fixed 0.763 vs 0.476 | FAR@fixed 0.322 vs 0.029
+   deg30    ALARM E1=+0.294 E2=+0.030 E1-E2=+0.264 | LOCAL E1=+0.283 E2=+0.065 E1-E2=+0.218 | alarm fixed 0.629 vs 0.335 | FAR@fixed 0.096 vs 0.018
+   deg45    ALARM E1=+0.513 E2=+0.028 E1-E2=+0.484 | LOCAL E1=+0.465 E2=+0.082 E1-E2=+0.384 | alarm fixed 0.768 vs 0.256 | FAR@fixed 0.349 vs 0.012
+   deg60    ALARM E1=+0.460 E2=+0.168 E1-E2=+0.292 | LOCAL E1=+0.445 E2=+0.216 E1-E2=+0.229 | alarm fixed 0.710 vs 0.249 | FAR@fixed 0.189 vs 0.030
+   deg75    ALARM E1=+0.519 E2=+0.156 E1-E2=+0.363 | LOCAL E1=+0.486 E2=+0.194 E1-E2=+0.292 | alarm fixed 0.812 vs 0.293 | FAR@fixed 0.382 vs 0.040
+-- yolo11n: c4 minus base (seed means; n=3 vs 3)
+   identity ALARM E1=-0.006 E2=-0.006 E1-E2=+0.000 | LOCAL E1=-0.000 E2=-0.000 E1-E2=+0.000 | alarm fixed 0.566 vs 0.572 | FAR@fixed 0.047 vs 0.050
+   hflip    ALARM E1=-0.010 E2=-0.045 E1-E2=+0.035 | LOCAL E1=-0.004 E2=-0.031 E1-E2=+0.027 | alarm fixed 0.567 vs 0.577 | FAR@fixed 0.044 vs 0.046
+   vflip    ALARM E1=+0.322 E2=+0.131 E1-E2=+0.191 | LOCAL E1=+0.297 E2=+0.144 E1-E2=+0.153 | alarm fixed 0.585 vs 0.263 | FAR@fixed 0.064 vs 0.013
+   rot90    ALARM E1=+0.299 E2=+0.171 E1-E2=+0.128 | LOCAL E1=+0.286 E2=+0.179 E1-E2=+0.106 | alarm fixed 0.607 vs 0.308 | FAR@fixed 0.073 vs 0.047
+   rot180   ALARM E1=+0.330 E2=+0.141 E1-E2=+0.189 | LOCAL E1=+0.304 E2=+0.155 E1-E2=+0.149 | alarm fixed 0.589 vs 0.258 | FAR@fixed 0.056 vs 0.013
+   rot270   ALARM E1=+0.302 E2=+0.148 E1-E2=+0.154 | LOCAL E1=+0.292 E2=+0.167 E1-E2=+0.125 | alarm fixed 0.607 vs 0.305 | FAR@fixed 0.082 vs 0.039
+   degm75   ALARM E1=+0.212 E2=+0.179 E1-E2=+0.033 | LOCAL E1=+0.223 E2=+0.200 E1-E2=+0.023 | alarm fixed 0.520 vs 0.308 | FAR@fixed 0.042 vs 0.047
+   degm60   ALARM E1=+0.133 E2=+0.105 E1-E2=+0.028 | LOCAL E1=+0.130 E2=+0.128 E1-E2=+0.001 | alarm fixed 0.409 vs 0.276 | FAR@fixed 0.023 vs 0.026
+   degm45   ALARM E1=+0.065 E2=+0.019 E1-E2=+0.046 | LOCAL E1=+0.062 E2=+0.030 E1-E2=+0.032 | alarm fixed 0.351 vs 0.286 | FAR@fixed 0.021 vs 0.016
+   degm30   ALARM E1=+0.031 E2=-0.036 E1-E2=+0.067 | LOCAL E1=+0.026 E2=-0.018 E1-E2=+0.043 | alarm fixed 0.380 vs 0.349 | FAR@fixed 0.020 vs 0.016
+   degm15   ALARM E1=+0.002 E2=-0.045 E1-E2=+0.048 | LOCAL E1=+0.005 E2=-0.040 E1-E2=+0.045 | alarm fixed 0.484 vs 0.481 | FAR@fixed 0.027 vs 0.017
+   deg15    ALARM E1=-0.009 E2=-0.007 E1-E2=-0.002 | LOCAL E1=-0.001 E2=-0.010 E1-E2=+0.008 | alarm fixed 0.477 vs 0.486 | FAR@fixed 0.025 vs 0.017
+   deg30    ALARM E1=+0.021 E2=-0.005 E1-E2=+0.027 | LOCAL E1=+0.013 E2=-0.002 E1-E2=+0.016 | alarm fixed 0.380 vs 0.359 | FAR@fixed 0.012 vs 0.016
+   deg45    ALARM E1=+0.071 E2=-0.007 E1-E2=+0.078 | LOCAL E1=+0.059 E2=+0.003 E1-E2=+0.056 | alarm fixed 0.348 vs 0.277 | FAR@fixed 0.018 vs 0.017
+   deg60    ALARM E1=+0.124 E2=+0.066 E1-E2=+0.058 | LOCAL E1=+0.133 E2=+0.096 E1-E2=+0.038 | alarm fixed 0.399 vs 0.275 | FAR@fixed 0.026 vs 0.031
+   deg75    ALARM E1=+0.197 E2=+0.151 E1-E2=+0.046 | LOCAL E1=+0.217 E2=+0.188 E1-E2=+0.029 | alarm fixed 0.501 vs 0.304 | FAR@fixed 0.043 vs 0.039
+
+===== budget b = 0.1000 =====
+fire_nano  base  n=5  upright alarm hit 0.672+-0.005  localised hit 0.598  test FAR 0.091
+fire_nano  c4    n=5  upright alarm hit 0.658+-0.011  localised hit 0.589  test FAR 0.085
+fire_nano  rand  n=5  upright alarm hit 0.559+-0.021  localised hit 0.505  test FAR 0.085
+yolo11n    base  n=3  upright alarm hit 0.689+-0.021  localised hit 0.613  test FAR 0.094
+yolo11n    c4    n=3  upright alarm hit 0.673+-0.009  localised hit 0.602  test FAR 0.093
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity ALARM E1=-0.013 E2=-0.013 E1-E2=+0.000 | LOCAL E1=-0.009 E2=-0.009 E1-E2=+0.000 | alarm fixed 0.658 vs 0.672 | FAR@fixed 0.085 vs 0.091
+   hflip    ALARM E1=-0.009 E2=-0.004 E1-E2=-0.005 | LOCAL E1=-0.005 E2=-0.002 E1-E2=-0.003 | alarm fixed 0.657 vs 0.666 | FAR@fixed 0.078 vs 0.088
+   vflip    ALARM E1=+0.311 E2=+0.153 E1-E2=+0.158 | LOCAL E1=+0.300 E2=+0.166 E1-E2=+0.134 | alarm fixed 0.684 vs 0.372 | FAR@fixed 0.111 vs 0.029
+   rot90    ALARM E1=+0.291 E2=+0.190 E1-E2=+0.101 | LOCAL E1=+0.279 E2=+0.196 E1-E2=+0.083 | alarm fixed 0.710 vs 0.419 | FAR@fixed 0.145 vs 0.077
+   rot180   ALARM E1=+0.316 E2=+0.135 E1-E2=+0.180 | LOCAL E1=+0.300 E2=+0.148 E1-E2=+0.152 | alarm fixed 0.684 vs 0.369 | FAR@fixed 0.110 vs 0.029
+   rot270   ALARM E1=+0.275 E2=+0.155 E1-E2=+0.120 | LOCAL E1=+0.278 E2=+0.178 E1-E2=+0.100 | alarm fixed 0.704 vs 0.428 | FAR@fixed 0.142 vs 0.082
+   degm75   ALARM E1=+0.179 E2=+0.120 E1-E2=+0.059 | LOCAL E1=+0.211 E2=+0.164 E1-E2=+0.047 | alarm fixed 0.602 vs 0.423 | FAR@fixed 0.081 vs 0.073
+   degm60   ALARM E1=+0.105 E2=+0.052 E1-E2=+0.053 | LOCAL E1=+0.126 E2=+0.088 E1-E2=+0.038 | alarm fixed 0.482 vs 0.378 | FAR@fixed 0.046 vs 0.054
+   degm45   ALARM E1=+0.048 E2=-0.009 E1-E2=+0.057 | LOCAL E1=+0.057 E2=+0.000 E1-E2=+0.057 | alarm fixed 0.432 vs 0.385 | FAR@fixed 0.038 vs 0.030
+   degm30   ALARM E1=+0.006 E2=-0.052 E1-E2=+0.058 | LOCAL E1=+0.011 E2=-0.050 E1-E2=+0.060 | alarm fixed 0.457 vs 0.451 | FAR@fixed 0.042 vs 0.029
+   degm15   ALARM E1=-0.021 E2=-0.080 E1-E2=+0.059 | LOCAL E1=-0.015 E2=-0.067 E1-E2=+0.052 | alarm fixed 0.557 vs 0.578 | FAR@fixed 0.056 vs 0.044
+   deg15    ALARM E1=-0.020 E2=-0.045 E1-E2=+0.025 | LOCAL E1=-0.019 E2=-0.039 E1-E2=+0.019 | alarm fixed 0.569 vs 0.589 | FAR@fixed 0.057 vs 0.054
+   deg30    ALARM E1=+0.014 E2=-0.035 E1-E2=+0.049 | LOCAL E1=+0.011 E2=-0.026 E1-E2=+0.037 | alarm fixed 0.465 vs 0.451 | FAR@fixed 0.038 vs 0.031
+   deg45    ALARM E1=+0.063 E2=-0.008 E1-E2=+0.071 | LOCAL E1=+0.061 E2=-0.002 E1-E2=+0.064 | alarm fixed 0.438 vs 0.375 | FAR@fixed 0.038 vs 0.023
+   deg60    ALARM E1=+0.108 E2=+0.058 E1-E2=+0.050 | LOCAL E1=+0.126 E2=+0.090 E1-E2=+0.036 | alarm fixed 0.481 vs 0.372 | FAR@fixed 0.053 vs 0.049
+   deg75    ALARM E1=+0.165 E2=+0.116 E1-E2=+0.050 | LOCAL E1=+0.203 E2=+0.164 E1-E2=+0.040 | alarm fixed 0.593 vs 0.428 | FAR@fixed 0.079 vs 0.074
+-- fire_nano: rand minus base (seed means; n=5 vs 5)
+   identity ALARM E1=-0.113 E2=-0.113 E1-E2=+0.000 | LOCAL E1=-0.093 E2=-0.093 E1-E2=+0.000 | alarm fixed 0.559 vs 0.672 | FAR@fixed 0.085 vs 0.091
+   hflip    ALARM E1=-0.106 E2=-0.118 E1-E2=+0.013 | LOCAL E1=-0.090 E2=-0.101 E1-E2=+0.011 | alarm fixed 0.560 vs 0.666 | FAR@fixed 0.094 vs 0.088
+   vflip    ALARM E1=+0.256 E2=+0.058 E1-E2=+0.198 | LOCAL E1=+0.245 E2=+0.085 E1-E2=+0.160 | alarm fixed 0.628 vs 0.372 | FAR@fixed 0.161 vs 0.029
+   rot90    ALARM E1=+0.324 E2=+0.121 E1-E2=+0.203 | LOCAL E1=+0.297 E2=+0.136 E1-E2=+0.162 | alarm fixed 0.743 vs 0.419 | FAR@fixed 0.336 vs 0.077
+   rot180   ALARM E1=+0.262 E2=+0.040 E1-E2=+0.223 | LOCAL E1=+0.251 E2=+0.072 E1-E2=+0.180 | alarm fixed 0.631 vs 0.369 | FAR@fixed 0.171 vs 0.029
+   rot270   ALARM E1=+0.282 E2=+0.088 E1-E2=+0.193 | LOCAL E1=+0.278 E2=+0.127 E1-E2=+0.151 | alarm fixed 0.710 vs 0.428 | FAR@fixed 0.299 vs 0.082
+   degm75   ALARM E1=+0.447 E2=+0.104 E1-E2=+0.343 | LOCAL E1=+0.436 E2=+0.147 E1-E2=+0.289 | alarm fixed 0.870 vs 0.423 | FAR@fixed 0.542 vs 0.073
+   degm60   ALARM E1=+0.391 E2=+0.143 E1-E2=+0.248 | LOCAL E1=+0.407 E2=+0.184 E1-E2=+0.223 | alarm fixed 0.768 vs 0.378 | FAR@fixed 0.275 vs 0.054
+   degm45   ALARM E1=+0.459 E2=+0.021 E1-E2=+0.437 | LOCAL E1=+0.438 E2=+0.068 E1-E2=+0.370 | alarm fixed 0.844 vs 0.385 | FAR@fixed 0.513 vs 0.030
+   degm30   ALARM E1=+0.245 E2=+0.017 E1-E2=+0.228 | LOCAL E1=+0.262 E2=+0.039 E1-E2=+0.224 | alarm fixed 0.696 vs 0.451 | FAR@fixed 0.188 vs 0.029
+   degm15   ALARM E1=+0.241 E2=-0.070 E1-E2=+0.311 | LOCAL E1=+0.213 E2=-0.061 E1-E2=+0.274 | alarm fixed 0.819 vs 0.578 | FAR@fixed 0.462 vs 0.044
+   deg15    ALARM E1=+0.234 E2=-0.071 E1-E2=+0.305 | LOCAL E1=+0.199 E2=-0.059 E1-E2=+0.258 | alarm fixed 0.823 vs 0.589 | FAR@fixed 0.460 vs 0.054
+   deg30    ALARM E1=+0.246 E2=+0.031 E1-E2=+0.215 | LOCAL E1=+0.249 E2=+0.047 E1-E2=+0.202 | alarm fixed 0.697 vs 0.451 | FAR@fixed 0.175 vs 0.031
+   deg45    ALARM E1=+0.468 E2=+0.026 E1-E2=+0.441 | LOCAL E1=+0.436 E2=+0.059 E1-E2=+0.377 | alarm fixed 0.842 vs 0.375 | FAR@fixed 0.498 vs 0.023
+   deg60    ALARM E1=+0.410 E2=+0.127 E1-E2=+0.283 | LOCAL E1=+0.416 E2=+0.176 E1-E2=+0.241 | alarm fixed 0.782 vs 0.372 | FAR@fixed 0.305 vs 0.049
+   deg75    ALARM E1=+0.441 E2=+0.110 E1-E2=+0.331 | LOCAL E1=+0.439 E2=+0.158 E1-E2=+0.280 | alarm fixed 0.869 vs 0.428 | FAR@fixed 0.530 vs 0.074
+-- yolo11n: c4 minus base (seed means; n=3 vs 3)
+   identity ALARM E1=-0.016 E2=-0.016 E1-E2=+0.000 | LOCAL E1=-0.011 E2=-0.011 E1-E2=+0.000 | alarm fixed 0.673 vs 0.689 | FAR@fixed 0.093 vs 0.094
+   hflip    ALARM E1=-0.023 E2=-0.032 E1-E2=+0.008 | LOCAL E1=-0.012 E2=-0.020 E1-E2=+0.008 | alarm fixed 0.671 vs 0.694 | FAR@fixed 0.087 vs 0.087
+   vflip    ALARM E1=+0.336 E2=+0.141 E1-E2=+0.195 | LOCAL E1=+0.315 E2=+0.151 E1-E2=+0.163 | alarm fixed 0.698 vs 0.362 | FAR@fixed 0.115 vs 0.032
+   rot90    ALARM E1=+0.300 E2=+0.177 E1-E2=+0.123 | LOCAL E1=+0.284 E2=+0.187 E1-E2=+0.097 | alarm fixed 0.729 vs 0.429 | FAR@fixed 0.153 vs 0.086
+   rot180   ALARM E1=+0.330 E2=+0.151 E1-E2=+0.179 | LOCAL E1=+0.309 E2=+0.159 E1-E2=+0.149 | alarm fixed 0.700 vs 0.370 | FAR@fixed 0.113 vs 0.034
+   rot270   ALARM E1=+0.293 E2=+0.152 E1-E2=+0.141 | LOCAL E1=+0.290 E2=+0.176 E1-E2=+0.114 | alarm fixed 0.717 vs 0.425 | FAR@fixed 0.156 vs 0.082
+   degm75   ALARM E1=+0.190 E2=+0.122 E1-E2=+0.068 | LOCAL E1=+0.215 E2=+0.155 E1-E2=+0.060 | alarm fixed 0.614 vs 0.424 | FAR@fixed 0.069 vs 0.072
+   degm60   ALARM E1=+0.122 E2=+0.084 E1-E2=+0.038 | LOCAL E1=+0.137 E2=+0.117 E1-E2=+0.020 | alarm fixed 0.498 vs 0.376 | FAR@fixed 0.040 vs 0.048
+   degm45   ALARM E1=+0.064 E2=+0.012 E1-E2=+0.052 | LOCAL E1=+0.069 E2=+0.013 E1-E2=+0.057 | alarm fixed 0.449 vs 0.385 | FAR@fixed 0.036 vs 0.026
+   degm30   ALARM E1=+0.016 E2=-0.013 E1-E2=+0.029 | LOCAL E1=+0.028 E2=-0.008 E1-E2=+0.035 | alarm fixed 0.471 vs 0.455 | FAR@fixed 0.032 vs 0.032
+   degm15   ALARM E1=-0.000 E2=-0.065 E1-E2=+0.065 | LOCAL E1=+0.004 E2=-0.051 E1-E2=+0.055 | alarm fixed 0.570 vs 0.570 | FAR@fixed 0.048 vs 0.037
+   deg15    ALARM E1=-0.013 E2=-0.032 E1-E2=+0.019 | LOCAL E1=-0.015 E2=-0.038 E1-E2=+0.023 | alarm fixed 0.569 vs 0.582 | FAR@fixed 0.045 vs 0.043
+   deg30    ALARM E1=+0.009 E2=-0.026 E1-E2=+0.035 | LOCAL E1=+0.011 E2=-0.032 E1-E2=+0.043 | alarm fixed 0.467 vs 0.458 | FAR@fixed 0.025 vs 0.028
+   deg45    ALARM E1=+0.046 E2=+0.008 E1-E2=+0.038 | LOCAL E1=+0.057 E2=+0.003 E1-E2=+0.054 | alarm fixed 0.437 vs 0.390 | FAR@fixed 0.030 vs 0.028
+   deg60    ALARM E1=+0.105 E2=+0.056 E1-E2=+0.050 | LOCAL E1=+0.128 E2=+0.083 E1-E2=+0.045 | alarm fixed 0.486 vs 0.381 | FAR@fixed 0.041 vs 0.048
+   deg75    ALARM E1=+0.171 E2=+0.110 E1-E2=+0.061 | LOCAL E1=+0.212 E2=+0.158 E1-E2=+0.054 | alarm fixed 0.594 vs 0.423 | FAR@fixed 0.071 vs 0.065
+
+===== budget b = 0.1375 =====
+fire_nano  base  n=5  upright alarm hit 0.728+-0.007  localised hit 0.644  test FAR 0.125
+fire_nano  c4    n=5  upright alarm hit 0.700+-0.015  localised hit 0.626  test FAR 0.113
+fire_nano  rand  n=5  upright alarm hit 0.601+-0.017  localised hit 0.536  test FAR 0.120
+yolo11n    base  n=3  upright alarm hit 0.749+-0.008  localised hit 0.662  test FAR 0.131
+yolo11n    c4    n=3  upright alarm hit 0.713+-0.007  localised hit 0.640  test FAR 0.124
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity ALARM E1=-0.028 E2=-0.028 E1-E2=+0.000 [+0.000,+0.000] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.018 E2=-0.018 E1-E2=+0.000 [+0.000,+0.000] | alarm fixed 0.700 vs 0.728 | FAR@fixed 0.113 vs 0.125
+   hflip    ALARM E1=-0.026 E2=-0.018 E1-E2=-0.008 [-0.026,+0.012] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.020 E2=-0.011 E1-E2=-0.009 [-0.022,+0.010] | alarm fixed 0.697 vs 0.723 | FAR@fixed 0.108 vs 0.121
+   vflip    ALARM E1=+0.297 E2=+0.144 E1-E2=+0.154 [+0.115,+0.197] E4=0.52 [0.39,0.64] | LOCAL E1=+0.288 E2=+0.155 E1-E2=+0.133 [+0.100,+0.168] | alarm fixed 0.729 vs 0.432 | FAR@fixed 0.145 vs 0.049
+   rot90    ALARM E1=+0.274 E2=+0.174 E1-E2=+0.100 [+0.058,+0.149] E4=0.37 [0.22,0.53] | LOCAL E1=+0.267 E2=+0.183 E1-E2=+0.084 [+0.049,+0.125] | alarm fixed 0.756 vs 0.482 | FAR@fixed 0.187 vs 0.109
+   rot180   ALARM E1=+0.294 E2=+0.138 E1-E2=+0.156 [+0.119,+0.197] E4=0.53 [0.42,0.64] | LOCAL E1=+0.282 E2=+0.151 E1-E2=+0.131 [+0.099,+0.166] | alarm fixed 0.725 vs 0.431 | FAR@fixed 0.148 vs 0.046
+   rot270   ALARM E1=+0.253 E2=+0.151 E1-E2=+0.102 [+0.062,+0.144] E4=0.40 [0.26,0.55] | LOCAL E1=+0.259 E2=+0.174 E1-E2=+0.086 [+0.053,+0.126] | alarm fixed 0.748 vs 0.496 | FAR@fixed 0.183 vs 0.114
+   degm75   ALARM E1=+0.153 E2=+0.101 E1-E2=+0.052 [+0.013,+0.093] E4=0.34 [0.10,0.54] | LOCAL E1=+0.197 E2=+0.152 E1-E2=+0.045 [+0.010,+0.083] | alarm fixed 0.634 vs 0.481 | FAR@fixed 0.107 vs 0.098
+   degm60   ALARM E1=+0.074 E2=+0.051 E1-E2=+0.023 [-0.006,+0.058] E4=0.31 [-0.12,0.63] | LOCAL E1=+0.109 E2=+0.084 E1-E2=+0.025 [-0.011,+0.063] | alarm fixed 0.509 vs 0.435 | FAR@fixed 0.061 vs 0.069
+   degm45   ALARM E1=+0.027 E2=-0.010 E1-E2=+0.037 [-0.000,+0.071] E4=n/a (E1 CI spans 0) | LOCAL E1=+0.042 E2=-0.004 E1-E2=+0.046 [+0.010,+0.086] | alarm fixed 0.466 vs 0.439 | FAR@fixed 0.045 vs 0.042
+   degm30   ALARM E1=-0.016 E2=-0.045 E1-E2=+0.029 [+0.001,+0.060] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.007 E2=-0.043 E1-E2=+0.037 [+0.003,+0.069] | alarm fixed 0.487 vs 0.503 | FAR@fixed 0.051 vs 0.039
+   degm15   ALARM E1=-0.036 E2=-0.082 E1-E2=+0.046 [+0.023,+0.073] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.028 E2=-0.069 E1-E2=+0.041 [+0.019,+0.064] | alarm fixed 0.588 vs 0.625 | FAR@fixed 0.073 vs 0.061
+   deg15    ALARM E1=-0.037 E2=-0.049 E1-E2=+0.012 [-0.016,+0.045] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.032 E2=-0.044 E1-E2=+0.012 [-0.017,+0.043] | alarm fixed 0.602 vs 0.639 | FAR@fixed 0.074 vs 0.073
+   deg30    ALARM E1=-0.013 E2=-0.040 E1-E2=+0.026 [+0.001,+0.054] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.009 E2=-0.031 E1-E2=+0.022 [-0.007,+0.054] | alarm fixed 0.491 vs 0.504 | FAR@fixed 0.047 vs 0.042
+   deg45    ALARM E1=+0.037 E2=-0.008 E1-E2=+0.045 [+0.016,+0.077] E4=1.22 [0.58,4.37] | LOCAL E1=+0.043 E2=-0.004 E1-E2=+0.048 [+0.015,+0.081] | alarm fixed 0.467 vs 0.430 | FAR@fixed 0.046 vs 0.034
+   deg60    ALARM E1=+0.082 E2=+0.041 E1-E2=+0.042 [+0.006,+0.070] E4=0.51 [0.11,0.77] | LOCAL E1=+0.110 E2=+0.076 E1-E2=+0.034 [-0.006,+0.069] | alarm fixed 0.513 vs 0.431 | FAR@fixed 0.065 vs 0.065
+   deg75    ALARM E1=+0.140 E2=+0.104 E1-E2=+0.036 [+0.006,+0.074] E4=0.26 [0.04,0.48] | LOCAL E1=+0.186 E2=+0.148 E1-E2=+0.038 [+0.005,+0.073] | alarm fixed 0.628 vs 0.488 | FAR@fixed 0.103 vs 0.096
+-- fire_nano: rand minus base (seed means; n=5 vs 5)
+   identity ALARM E1=-0.126 E2=-0.126 E1-E2=+0.000 [+0.000,+0.000] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.108 E2=-0.108 E1-E2=+0.000 [+0.000,+0.000] | alarm fixed 0.601 vs 0.728 | FAR@fixed 0.120 vs 0.125
+   hflip    ALARM E1=-0.122 E2=-0.130 E1-E2=+0.008 [-0.011,+0.034] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.104 E2=-0.110 E1-E2=+0.006 [-0.009,+0.027] | alarm fixed 0.602 vs 0.723 | FAR@fixed 0.128 vs 0.121
+   vflip    ALARM E1=+0.239 E2=+0.035 E1-E2=+0.204 [+0.160,+0.257] E4=0.86 [0.68,1.04] | LOCAL E1=+0.231 E2=+0.061 E1-E2=+0.169 [+0.133,+0.211] | alarm fixed 0.671 vs 0.432 | FAR@fixed 0.217 vs 0.049
+   rot90    ALARM E1=+0.300 E2=+0.098 E1-E2=+0.202 [+0.138,+0.274] E4=0.67 [0.52,0.81] | LOCAL E1=+0.275 E2=+0.116 E1-E2=+0.159 [+0.108,+0.215] | alarm fixed 0.782 vs 0.482 | FAR@fixed 0.425 vs 0.109
+   rot180   ALARM E1=+0.244 E2=+0.031 E1-E2=+0.213 [+0.170,+0.260] E4=0.87 [0.71,1.06] | LOCAL E1=+0.231 E2=+0.061 E1-E2=+0.170 [+0.133,+0.210] | alarm fixed 0.675 vs 0.431 | FAR@fixed 0.221 vs 0.046
+   rot270   ALARM E1=+0.253 E2=+0.062 E1-E2=+0.191 [+0.122,+0.265] E4=0.76 [0.59,0.91] | LOCAL E1=+0.253 E2=+0.103 E1-E2=+0.150 [+0.100,+0.205] | alarm fixed 0.748 vs 0.496 | FAR@fixed 0.366 vs 0.114
+   degm75   ALARM E1=+0.421 E2=+0.104 E1-E2=+0.317 [+0.259,+0.375] E4=0.75 [0.65,0.85] | LOCAL E1=+0.418 E2=+0.138 E1-E2=+0.280 [+0.234,+0.324] | alarm fixed 0.902 vs 0.481 | FAR@fixed 0.634 vs 0.098
+   degm60   ALARM E1=+0.366 E2=+0.142 E1-E2=+0.225 [+0.178,+0.278] E4=0.61 [0.53,0.71] | LOCAL E1=+0.389 E2=+0.174 E1-E2=+0.215 [+0.173,+0.261] | alarm fixed 0.801 vs 0.435 | FAR@fixed 0.351 vs 0.069
+   degm45   ALARM E1=+0.448 E2=+0.025 E1-E2=+0.423 [+0.372,+0.482] E4=0.95 [0.87,1.03] | LOCAL E1=+0.426 E2=+0.057 E1-E2=+0.369 [+0.323,+0.421] | alarm fixed 0.886 vs 0.439 | FAR@fixed 0.605 vs 0.042
+   degm30   ALARM E1=+0.230 E2=+0.019 E1-E2=+0.211 [+0.148,+0.276] E4=0.92 [0.81,1.05] | LOCAL E1=+0.247 E2=+0.032 E1-E2=+0.215 [+0.162,+0.267] | alarm fixed 0.733 vs 0.503 | FAR@fixed 0.245 vs 0.039
+   degm15   ALARM E1=+0.229 E2=-0.075 E1-E2=+0.304 [+0.238,+0.370] E4=1.33 [1.19,1.48] | LOCAL E1=+0.196 E2=-0.068 E1-E2=+0.264 [+0.211,+0.318] | alarm fixed 0.853 vs 0.625 | FAR@fixed 0.557 vs 0.061
+   deg15    ALARM E1=+0.215 E2=-0.061 E1-E2=+0.276 [+0.224,+0.338] E4=1.28 [1.13,1.48] | LOCAL E1=+0.179 E2=-0.064 E1-E2=+0.244 [+0.192,+0.296] | alarm fixed 0.855 vs 0.639 | FAR@fixed 0.548 vs 0.073
+   deg30    ALARM E1=+0.230 E2=+0.030 E1-E2=+0.200 [+0.141,+0.251] E4=0.87 [0.75,0.99] | LOCAL E1=+0.229 E2=+0.038 E1-E2=+0.191 [+0.141,+0.238] | alarm fixed 0.734 vs 0.504 | FAR@fixed 0.234 vs 0.042
+   deg45    ALARM E1=+0.449 E2=+0.038 E1-E2=+0.410 [+0.353,+0.465] E4=0.91 [0.83,1.00] | LOCAL E1=+0.418 E2=+0.059 E1-E2=+0.359 [+0.317,+0.402] | alarm fixed 0.879 vs 0.430 | FAR@fixed 0.591 vs 0.034
+   deg60    ALARM E1=+0.389 E2=+0.111 E1-E2=+0.278 [+0.233,+0.327] E4=0.71 [0.63,0.80] | LOCAL E1=+0.397 E2=+0.154 E1-E2=+0.244 [+0.201,+0.288] | alarm fixed 0.820 vs 0.431 | FAR@fixed 0.387 vs 0.065
+   deg75    ALARM E1=+0.413 E2=+0.105 E1-E2=+0.308 [+0.259,+0.361] E4=0.75 [0.65,0.84] | LOCAL E1=+0.417 E2=+0.145 E1-E2=+0.273 [+0.233,+0.313] | alarm fixed 0.902 vs 0.488 | FAR@fixed 0.617 vs 0.096
+-- yolo11n: c4 minus base (seed means; n=3 vs 3)
+   identity ALARM E1=-0.035 E2=-0.035 E1-E2=+0.000 [+0.000,+0.000] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.023 E2=-0.023 E1-E2=+0.000 [+0.000,+0.000] | alarm fixed 0.713 vs 0.749 | FAR@fixed 0.124 vs 0.131
+   hflip    ALARM E1=-0.042 E2=-0.040 E1-E2=-0.002 [-0.033,+0.018] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.024 E2=-0.023 E1-E2=-0.001 [-0.028,+0.016] | alarm fixed 0.713 vs 0.756 | FAR@fixed 0.122 vs 0.128
+   vflip    ALARM E1=+0.315 E2=+0.136 E1-E2=+0.179 [+0.133,+0.229] E4=0.57 [0.43,0.69] | LOCAL E1=+0.300 E2=+0.145 E1-E2=+0.155 [+0.115,+0.196] | alarm fixed 0.742 vs 0.427 | FAR@fixed 0.157 vs 0.044
+   rot90    ALARM E1=+0.279 E2=+0.178 E1-E2=+0.101 [+0.055,+0.151] E4=0.36 [0.21,0.51] | LOCAL E1=+0.271 E2=+0.184 E1-E2=+0.087 [+0.049,+0.130] | alarm fixed 0.773 vs 0.494 | FAR@fixed 0.195 vs 0.118
+   rot180   ALARM E1=+0.311 E2=+0.150 E1-E2=+0.161 [+0.124,+0.199] E4=0.52 [0.42,0.61] | LOCAL E1=+0.295 E2=+0.157 E1-E2=+0.138 [+0.104,+0.176] | alarm fixed 0.742 vs 0.431 | FAR@fixed 0.155 vs 0.049
+   rot270   ALARM E1=+0.270 E2=+0.144 E1-E2=+0.126 [+0.075,+0.180] E4=0.47 [0.29,0.63] | LOCAL E1=+0.271 E2=+0.168 E1-E2=+0.104 [+0.059,+0.146] | alarm fixed 0.765 vs 0.495 | FAR@fixed 0.200 vs 0.116
+   degm75   ALARM E1=+0.161 E2=+0.101 E1-E2=+0.060 [+0.016,+0.105] E4=0.37 [0.11,0.57] | LOCAL E1=+0.194 E2=+0.137 E1-E2=+0.057 [+0.012,+0.102] | alarm fixed 0.642 vs 0.481 | FAR@fixed 0.098 vs 0.093
+   degm60   ALARM E1=+0.097 E2=+0.066 E1-E2=+0.031 [-0.006,+0.062] E4=0.32 [-0.08,0.53] | LOCAL E1=+0.127 E2=+0.101 E1-E2=+0.027 [-0.011,+0.064] | alarm fixed 0.532 vs 0.435 | FAR@fixed 0.053 vs 0.065
+   degm45   ALARM E1=+0.045 E2=+0.009 E1-E2=+0.036 [+0.006,+0.064] E4=0.81 [0.27,1.35] | LOCAL E1=+0.058 E2=+0.006 E1-E2=+0.051 [+0.022,+0.081] | alarm fixed 0.486 vs 0.441 | FAR@fixed 0.046 vs 0.036
+   degm30   ALARM E1=-0.003 E2=-0.016 E1-E2=+0.013 [-0.012,+0.043] E4=n/a (E1 CI spans 0) | LOCAL E1=+0.017 E2=-0.011 E1-E2=+0.028 [+0.002,+0.055] | alarm fixed 0.501 vs 0.503 | FAR@fixed 0.038 vs 0.038
+   degm15   ALARM E1=-0.013 E2=-0.066 E1-E2=+0.054 [+0.024,+0.080] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.008 E2=-0.051 E1-E2=+0.044 [+0.015,+0.070] | alarm fixed 0.603 vs 0.616 | FAR@fixed 0.066 vs 0.054
+   deg15    ALARM E1=-0.024 E2=-0.042 E1-E2=+0.018 [-0.012,+0.043] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.028 E2=-0.044 E1-E2=+0.017 [-0.008,+0.042] | alarm fixed 0.602 vs 0.626 | FAR@fixed 0.059 vs 0.062
+   deg30    ALARM E1=-0.011 E2=-0.033 E1-E2=+0.022 [-0.012,+0.050] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.011 E2=-0.035 E1-E2=+0.024 [-0.005,+0.058] | alarm fixed 0.499 vs 0.510 | FAR@fixed 0.033 vs 0.039
+   deg45    ALARM E1=+0.023 E2=+0.016 E1-E2=+0.008 [-0.036,+0.054] E4=n/a (E1 CI spans 0) | LOCAL E1=+0.039 E2=+0.012 E1-E2=+0.027 [-0.013,+0.068] | alarm fixed 0.471 vs 0.447 | FAR@fixed 0.040 vs 0.039
+   deg60    ALARM E1=+0.082 E2=+0.056 E1-E2=+0.027 [-0.007,+0.059] E4=0.32 [-0.16,0.58] | LOCAL E1=+0.109 E2=+0.079 E1-E2=+0.030 [-0.002,+0.065] | alarm fixed 0.516 vs 0.434 | FAR@fixed 0.051 vs 0.058
+   deg75    ALARM E1=+0.153 E2=+0.106 E1-E2=+0.046 [+0.010,+0.086] E4=0.30 [0.08,0.50] | LOCAL E1=+0.199 E2=+0.149 E1-E2=+0.049 [+0.017,+0.085] | alarm fixed 0.629 vs 0.476 | FAR@fixed 0.094 vs 0.087
+
+===== budget b = 0.2000 =====
+fire_nano  base  n=5  upright alarm hit 0.791+-0.008  localised hit 0.702  test FAR 0.176
+fire_nano  c4    n=5  upright alarm hit 0.753+-0.012  localised hit 0.672  test FAR 0.173
+fire_nano  rand  n=5  upright alarm hit 0.657+-0.017  localised hit 0.576  test FAR 0.180
+yolo11n    base  n=3  upright alarm hit 0.808+-0.009  localised hit 0.711  test FAR 0.182
+yolo11n    c4    n=3  upright alarm hit 0.767+-0.003  localised hit 0.686  test FAR 0.186
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity ALARM E1=-0.037 E2=-0.037 E1-E2=+0.000 | LOCAL E1=-0.030 E2=-0.030 E1-E2=+0.000 | alarm fixed 0.753 vs 0.791 | FAR@fixed 0.173 vs 0.176
+   hflip    ALARM E1=-0.039 E2=-0.031 E1-E2=-0.008 | LOCAL E1=-0.028 E2=-0.021 E1-E2=-0.007 | alarm fixed 0.752 vs 0.790 | FAR@fixed 0.165 vs 0.182
+   vflip    ALARM E1=+0.276 E2=+0.136 E1-E2=+0.141 | LOCAL E1=+0.271 E2=+0.149 E1-E2=+0.121 | alarm fixed 0.784 vs 0.507 | FAR@fixed 0.210 vs 0.084
+   rot90    ALARM E1=+0.243 E2=+0.153 E1-E2=+0.090 | LOCAL E1=+0.247 E2=+0.167 E1-E2=+0.080 | alarm fixed 0.810 vs 0.567 | FAR@fixed 0.263 vs 0.164
+   rot180   ALARM E1=+0.272 E2=+0.122 E1-E2=+0.150 | LOCAL E1=+0.265 E2=+0.138 E1-E2=+0.127 | alarm fixed 0.782 vs 0.510 | FAR@fixed 0.212 vs 0.080
+   rot270   ALARM E1=+0.227 E2=+0.147 E1-E2=+0.080 | LOCAL E1=+0.237 E2=+0.170 E1-E2=+0.067 | alarm fixed 0.804 vs 0.577 | FAR@fixed 0.262 vs 0.173
+   degm75   ALARM E1=+0.131 E2=+0.089 E1-E2=+0.042 | LOCAL E1=+0.180 E2=+0.132 E1-E2=+0.048 | alarm fixed 0.676 vs 0.545 | FAR@fixed 0.159 vs 0.144
+   degm60   ALARM E1=+0.056 E2=+0.041 E1-E2=+0.015 | LOCAL E1=+0.092 E2=+0.075 E1-E2=+0.017 | alarm fixed 0.553 vs 0.497 | FAR@fixed 0.082 vs 0.100
+   degm45   ALARM E1=+0.009 E2=-0.009 E1-E2=+0.019 | LOCAL E1=+0.029 E2=-0.001 E1-E2=+0.030 | alarm fixed 0.508 vs 0.499 | FAR@fixed 0.065 vs 0.060
+   degm30   ALARM E1=-0.024 E2=-0.047 E1-E2=+0.023 | LOCAL E1=-0.018 E2=-0.039 E1-E2=+0.021 | alarm fixed 0.529 vs 0.553 | FAR@fixed 0.071 vs 0.059
+   degm15   ALARM E1=-0.045 E2=-0.077 E1-E2=+0.032 | LOCAL E1=-0.037 E2=-0.063 E1-E2=+0.026 | alarm fixed 0.632 vs 0.678 | FAR@fixed 0.105 vs 0.093
+   deg15    ALARM E1=-0.045 E2=-0.052 E1-E2=+0.007 | LOCAL E1=-0.038 E2=-0.048 E1-E2=+0.011 | alarm fixed 0.645 vs 0.690 | FAR@fixed 0.107 vs 0.106
+   deg30    ALARM E1=-0.032 E2=-0.040 E1-E2=+0.008 | LOCAL E1=-0.022 E2=-0.035 E1-E2=+0.013 | alarm fixed 0.529 vs 0.561 | FAR@fixed 0.062 vs 0.059
+   deg45    ALARM E1=+0.015 E2=+0.004 E1-E2=+0.011 | LOCAL E1=+0.025 E2=+0.002 E1-E2=+0.023 | alarm fixed 0.510 vs 0.495 | FAR@fixed 0.064 vs 0.052
+   deg60    ALARM E1=+0.054 E2=+0.037 E1-E2=+0.017 | LOCAL E1=+0.089 E2=+0.067 E1-E2=+0.022 | alarm fixed 0.553 vs 0.499 | FAR@fixed 0.088 vs 0.092
+   deg75    ALARM E1=+0.123 E2=+0.086 E1-E2=+0.036 | LOCAL E1=+0.167 E2=+0.126 E1-E2=+0.041 | alarm fixed 0.671 vs 0.549 | FAR@fixed 0.145 vs 0.133
+-- fire_nano: rand minus base (seed means; n=5 vs 5)
+   identity ALARM E1=-0.134 E2=-0.134 E1-E2=+0.000 | LOCAL E1=-0.126 E2=-0.126 E1-E2=+0.000 | alarm fixed 0.657 vs 0.791 | FAR@fixed 0.180 vs 0.176
+   hflip    ALARM E1=-0.134 E2=-0.144 E1-E2=+0.010 | LOCAL E1=-0.120 E2=-0.127 E1-E2=+0.007 | alarm fixed 0.656 vs 0.790 | FAR@fixed 0.189 vs 0.182
+   vflip    ALARM E1=+0.221 E2=+0.016 E1-E2=+0.204 | LOCAL E1=+0.205 E2=+0.043 E1-E2=+0.162 | alarm fixed 0.728 vs 0.507 | FAR@fixed 0.306 vs 0.084
+   rot90    ALARM E1=+0.262 E2=+0.066 E1-E2=+0.197 | LOCAL E1=+0.242 E2=+0.089 E1-E2=+0.153 | alarm fixed 0.829 vs 0.567 | FAR@fixed 0.550 vs 0.164
+   rot180   ALARM E1=+0.220 E2=+0.018 E1-E2=+0.202 | LOCAL E1=+0.206 E2=+0.045 E1-E2=+0.161 | alarm fixed 0.730 vs 0.510 | FAR@fixed 0.310 vs 0.080
+   rot270   ALARM E1=+0.225 E2=+0.041 E1-E2=+0.184 | LOCAL E1=+0.219 E2=+0.081 E1-E2=+0.137 | alarm fixed 0.802 vs 0.577 | FAR@fixed 0.478 vs 0.173
+   degm75   ALARM E1=+0.393 E2=+0.110 E1-E2=+0.283 | LOCAL E1=+0.392 E2=+0.126 E1-E2=+0.266 | alarm fixed 0.938 vs 0.545 | FAR@fixed 0.759 vs 0.144
+   degm60   ALARM E1=+0.346 E2=+0.130 E1-E2=+0.216 | LOCAL E1=+0.364 E2=+0.159 E1-E2=+0.205 | alarm fixed 0.843 vs 0.497 | FAR@fixed 0.467 vs 0.100
+   degm45   ALARM E1=+0.433 E2=+0.030 E1-E2=+0.403 | LOCAL E1=+0.408 E2=+0.049 E1-E2=+0.358 | alarm fixed 0.932 vs 0.499 | FAR@fixed 0.739 vs 0.060
+   degm30   ALARM E1=+0.229 E2=+0.017 E1-E2=+0.212 | LOCAL E1=+0.226 E2=+0.028 E1-E2=+0.199 | alarm fixed 0.782 vs 0.553 | FAR@fixed 0.346 vs 0.059
+   degm15   ALARM E1=+0.212 E2=-0.071 E1-E2=+0.283 | LOCAL E1=+0.178 E2=-0.068 E1-E2=+0.246 | alarm fixed 0.890 vs 0.678 | FAR@fixed 0.669 vs 0.093
+   deg15    ALARM E1=+0.206 E2=-0.059 E1-E2=+0.265 | LOCAL E1=+0.164 E2=-0.069 E1-E2=+0.233 | alarm fixed 0.895 vs 0.690 | FAR@fixed 0.671 vs 0.106
+   deg30    ALARM E1=+0.222 E2=+0.035 E1-E2=+0.187 | LOCAL E1=+0.210 E2=+0.031 E1-E2=+0.179 | alarm fixed 0.783 vs 0.561 | FAR@fixed 0.334 vs 0.059
+   deg45    ALARM E1=+0.426 E2=+0.049 E1-E2=+0.377 | LOCAL E1=+0.397 E2=+0.056 E1-E2=+0.341 | alarm fixed 0.921 vs 0.495 | FAR@fixed 0.725 vs 0.052
+   deg60    ALARM E1=+0.365 E2=+0.110 E1-E2=+0.255 | LOCAL E1=+0.369 E2=+0.140 E1-E2=+0.229 | alarm fixed 0.864 vs 0.499 | FAR@fixed 0.501 vs 0.092
+   deg75    ALARM E1=+0.391 E2=+0.096 E1-E2=+0.295 | LOCAL E1=+0.385 E2=+0.123 E1-E2=+0.262 | alarm fixed 0.940 vs 0.549 | FAR@fixed 0.743 vs 0.133
+-- yolo11n: c4 minus base (seed means; n=3 vs 3)
+   identity ALARM E1=-0.041 E2=-0.041 E1-E2=+0.000 | LOCAL E1=-0.026 E2=-0.026 E1-E2=+0.000 | alarm fixed 0.767 vs 0.808 | FAR@fixed 0.186 vs 0.182
+   hflip    ALARM E1=-0.039 E2=-0.036 E1-E2=-0.002 | LOCAL E1=-0.025 E2=-0.024 E1-E2=-0.002 | alarm fixed 0.768 vs 0.806 | FAR@fixed 0.166 vs 0.178
+   vflip    ALARM E1=+0.303 E2=+0.138 E1-E2=+0.165 | LOCAL E1=+0.291 E2=+0.150 E1-E2=+0.141 | alarm fixed 0.796 vs 0.493 | FAR@fixed 0.218 vs 0.073
+   rot90    ALARM E1=+0.267 E2=+0.158 E1-E2=+0.109 | LOCAL E1=+0.255 E2=+0.164 E1-E2=+0.091 | alarm fixed 0.828 vs 0.561 | FAR@fixed 0.264 vs 0.173
+   rot180   ALARM E1=+0.305 E2=+0.140 E1-E2=+0.165 | LOCAL E1=+0.292 E2=+0.151 E1-E2=+0.141 | alarm fixed 0.802 vs 0.497 | FAR@fixed 0.210 vs 0.084
+   rot270   ALARM E1=+0.248 E2=+0.148 E1-E2=+0.100 | LOCAL E1=+0.250 E2=+0.164 E1-E2=+0.087 | alarm fixed 0.817 vs 0.569 | FAR@fixed 0.269 vs 0.168
+   degm75   ALARM E1=+0.146 E2=+0.093 E1-E2=+0.054 | LOCAL E1=+0.184 E2=+0.127 E1-E2=+0.057 | alarm fixed 0.682 vs 0.535 | FAR@fixed 0.142 vs 0.126
+   degm60   ALARM E1=+0.084 E2=+0.057 E1-E2=+0.027 | LOCAL E1=+0.120 E2=+0.090 E1-E2=+0.031 | alarm fixed 0.569 vs 0.485 | FAR@fixed 0.074 vs 0.085
+   degm45   ALARM E1=+0.041 E2=+0.005 E1-E2=+0.036 | LOCAL E1=+0.046 E2=+0.007 E1-E2=+0.039 | alarm fixed 0.530 vs 0.489 | FAR@fixed 0.063 vs 0.053
+   degm30   ALARM E1=+0.002 E2=-0.029 E1-E2=+0.031 | LOCAL E1=+0.016 E2=-0.021 E1-E2=+0.037 | alarm fixed 0.540 vs 0.539 | FAR@fixed 0.057 vs 0.049
+   degm15   ALARM E1=-0.021 E2=-0.068 E1-E2=+0.047 | LOCAL E1=-0.013 E2=-0.053 E1-E2=+0.040 | alarm fixed 0.642 vs 0.663 | FAR@fixed 0.094 vs 0.075
+   deg15    ALARM E1=-0.028 E2=-0.045 E1-E2=+0.017 | LOCAL E1=-0.032 E2=-0.047 E1-E2=+0.014 | alarm fixed 0.641 vs 0.668 | FAR@fixed 0.086 vs 0.090
+   deg30    ALARM E1=-0.023 E2=-0.030 E1-E2=+0.007 | LOCAL E1=-0.022 E2=-0.030 E1-E2=+0.008 | alarm fixed 0.535 vs 0.558 | FAR@fixed 0.052 vs 0.054
+   deg45    ALARM E1=+0.019 E2=+0.014 E1-E2=+0.004 | LOCAL E1=+0.025 E2=+0.003 E1-E2=+0.022 | alarm fixed 0.517 vs 0.498 | FAR@fixed 0.056 vs 0.057
+   deg60    ALARM E1=+0.071 E2=+0.057 E1-E2=+0.014 | LOCAL E1=+0.099 E2=+0.073 E1-E2=+0.025 | alarm fixed 0.554 vs 0.483 | FAR@fixed 0.075 vs 0.078
+   deg75    ALARM E1=+0.144 E2=+0.097 E1-E2=+0.048 | LOCAL E1=+0.185 E2=+0.135 E1-E2=+0.051 | alarm fixed 0.674 vs 0.530 | FAR@fixed 0.137 vs 0.115
+
+===== per run (b0, upright): tau | median frame-max fire / fire-free | detections >= tau per fire frame =====
+fire_nano_base_s0    tau 0.191 | 0.453 / 0.010 | 1.89
+fire_nano_base_s1    tau 0.192 | 0.449 / 0.011 | 1.80
+fire_nano_base_s2    tau 0.198 | 0.458 / 0.013 | 1.80
+fire_nano_base_s3    tau 0.209 | 0.464 / 0.011 | 1.80
+fire_nano_base_s4    tau 0.220 | 0.472 / 0.010 | 1.71
+fire_nano_c4_s0      tau 0.181 | 0.408 / 0.013 | 1.79
+fire_nano_c4_s1      tau 0.145 | 0.389 / 0.008 | 2.04
+fire_nano_c4_s2      tau 0.142 | 0.396 / 0.011 | 2.17
+fire_nano_c4_s3      tau 0.170 | 0.410 / 0.009 | 1.80
+fire_nano_c4_s4      tau 0.177 | 0.398 / 0.011 | 1.83
+fire_nano_rand_s0    tau 0.014 | 0.050 / 0.000 | 5.35
+fire_nano_rand_s1    tau 0.008 | 0.017 / 0.000 | 6.13
+fire_nano_rand_s2    tau 0.011 | 0.042 / 0.000 | 6.29
+fire_nano_rand_s3    tau 0.008 | 0.030 / 0.000 | 6.69
+fire_nano_rand_s4    tau 0.005 | 0.028 / 0.000 | 9.09
+yolo11n_base_s0      tau 0.164 | 0.456 / 0.009 | 2.05
+yolo11n_base_s1      tau 0.191 | 0.483 / 0.008 | 1.96
+yolo11n_base_s2      tau 0.181 | 0.466 / 0.010 | 1.93
+yolo11n_c4_s0        tau 0.139 | 0.411 / 0.008 | 2.09
+yolo11n_c4_s1        tau 0.169 | 0.406 / 0.009 | 1.90
+yolo11n_c4_s2        tau 0.135 | 0.409 / 0.007 | 2.16
+
+===== frame-level AUROC (frame-max, 0 if no detection, mid-rank ties), seed mean [95% bootstrap, B=1000] =====
+fire_nano  base  n=5 | identity 0.874 [0.863,0.884] | hflip 0.873 [0.863,0.883] | vflip 0.772 [0.757,0.788] | rot90 0.743 [0.729,0.757] | rot180 0.772 [0.758,0.788] | rot270 0.747 [0.732,0.763] | degm75 0.731 [0.714,0.746] | degm60 0.737 [0.720,0.752] | degm45 0.767 [0.753,0.777] | degm30 0.792 [0.779,0.805] | degm15 0.849 [0.835,0.861] | deg15 0.838 [0.826,0.851] | deg30 0.791 [0.779,0.804] | deg45 0.760 [0.748,0.775] | deg60 0.736 [0.720,0.751] | deg75 0.731 [0.715,0.746]
+fire_nano  c4    n=5 | identity 0.855 [0.841,0.867] | hflip 0.856 [0.843,0.868] | vflip 0.854 [0.843,0.866] | rot90 0.849 [0.838,0.860] | rot180 0.853 [0.843,0.864] | rot270 0.849 [0.837,0.858] | degm75 0.808 [0.796,0.821] | degm60 0.769 [0.754,0.784] | degm45 0.761 [0.746,0.773] | degm30 0.764 [0.752,0.776] | degm15 0.807 [0.794,0.818] | deg15 0.812 [0.797,0.826] | deg30 0.771 [0.754,0.784] | deg45 0.762 [0.746,0.778] | deg60 0.767 [0.755,0.780] | deg75 0.811 [0.797,0.825]
+fire_nano  rand  n=5 | identity 0.785 [0.771,0.800] | hflip 0.781 [0.766,0.795] | vflip 0.779 [0.765,0.795] | rot90 0.782 [0.765,0.797] | rot180 0.779 [0.760,0.794] | rot270 0.777 [0.764,0.793] | degm75 0.816 [0.802,0.829] | degm60 0.826 [0.815,0.838] | degm45 0.801 [0.781,0.819] | degm30 0.815 [0.797,0.831] | degm15 0.806 [0.785,0.825] | deg15 0.803 [0.780,0.823] | deg30 0.819 [0.799,0.838] | deg45 0.802 [0.780,0.824] | deg60 0.825 [0.810,0.840] | deg75 0.818 [0.805,0.830]
+yolo11n    base  n=3 | identity 0.884 [0.873,0.895] | hflip 0.885 [0.876,0.894] | vflip 0.771 [0.756,0.785] | rot90 0.750 [0.734,0.762] | rot180 0.766 [0.749,0.781] | rot270 0.748 [0.734,0.763] | degm75 0.732 [0.714,0.749] | degm60 0.734 [0.720,0.748] | degm45 0.761 [0.745,0.773] | degm30 0.791 [0.777,0.806] | degm15 0.854 [0.844,0.866] | deg15 0.840 [0.829,0.850] | deg30 0.790 [0.777,0.805] | deg45 0.758 [0.746,0.772] | deg60 0.734 [0.715,0.750] | deg75 0.733 [0.718,0.745]
+yolo11n    c4    n=3 | identity 0.860 [0.847,0.871] | hflip 0.864 [0.851,0.875] | vflip 0.860 [0.850,0.872] | rot90 0.858 [0.845,0.871] | rot180 0.863 [0.853,0.873] | rot270 0.849 [0.837,0.860] | degm75 0.814 [0.802,0.826] | degm60 0.775 [0.762,0.789] | degm45 0.764 [0.749,0.777] | degm30 0.771 [0.758,0.785] | degm15 0.816 [0.803,0.829] | deg15 0.815 [0.802,0.827] | deg30 0.774 [0.763,0.786] | deg45 0.769 [0.756,0.783] | deg60 0.772 [0.758,0.784] | deg75 0.814 [0.802,0.828]
+
+FRAME-LEVEL DECISION RULE (Amendment 6): HOLDS  {'rot90': True, 'rot180': True, 'rot270': True}

@@ -1,0 +1,9 @@
+R1 rotation-TTA comparator (Amendments 1-2): upright input, predictions pooled over C4 and fused by NMS.
+Source: results/server_r1/r1_audit_last.json per_run[run][budget]['tta_c4'] = (recall@upright tau, recall@own tau, test FAR@upright tau, upright tau, own tau)
+runs with tta_c4: ['fire_nano_base_s0', 'fire_nano_base_s1', 'fire_nano_base_s2']
+b=0.01   plain upright: recall 0.148 FAR 0.012 | TTA @ plain tau: recall 0.165 FAR 0.027 | TTA @ own tau (matched FAR): recall 0.100  [seed means, n=3]
+b=0.02   plain upright: recall 0.199 FAR 0.021 | TTA @ plain tau: recall 0.220 FAR 0.044 | TTA @ own tau (matched FAR): recall 0.138  [seed means, n=3]
+b=0.05   plain upright: recall 0.314 FAR 0.047 | TTA @ plain tau: recall 0.341 FAR 0.112 | TTA @ own tau (matched FAR): recall 0.218  [seed means, n=3]
+b=0.1    plain upright: recall 0.455 FAR 0.088 | TTA @ plain tau: recall 0.486 FAR 0.199 | TTA @ own tau (matched FAR): recall 0.308  [seed means, n=3]
+b=0.1375 plain upright: recall 0.528 FAR 0.128 | TTA @ plain tau: recall 0.561 FAR 0.274 | TTA @ own tau (matched FAR): recall 0.372  [seed means, n=3]
+b=0.2    plain upright: recall 0.614 FAR 0.183 | TTA @ plain tau: recall 0.647 FAR 0.377 | TTA @ own tau (matched FAR): recall 0.464  [seed means, n=3]

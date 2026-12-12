@@ -1,0 +1,19 @@
+fold-2 diagnostic (Amendment 9; diagnostic only), budget b0 = 0.1375, ckpt last, view identity
+
+A  fold-1 models -> Pyro-SDIS val (pipeline check, in-domain)
+  base n=3 | AUROC 0.689 (seeds 0.703 0.676 0.688) | alarm hit 0.325 | inst recall 0.267 | test FAR 0.156 | median frame-max fire/neg 0.432/0.248 | frames fire 3335 neg 764
+  c4   n=3 | AUROC 0.688 (seeds 0.667 0.699 0.697) | alarm hit 0.364 | inst recall 0.293 | test FAR 0.153 | median frame-max fire/neg 0.323/0.155 | frames fire 3335 neg 764
+  -> check A FAIL (criterion: seed-mean AUROC >= 0.75 for both arms)
+
+B  fold-2 models -> D-Fire test (training-health check)
+  D-Fire test frames 4306; dropped as possible copies of fold-2 training frames 268; clean 4038
+  all   base n=3 | AUROC 0.990 (seeds 0.991 0.989 0.989) | alarm hit 0.985 | inst recall 0.889 | test FAR 0.127 | median frame-max fire/neg 0.656/0.000 | frames fire 2301 neg 2005
+  all   c4   n=3 | AUROC 0.987 (seeds 0.987 0.988 0.987) | alarm hit 0.978 | inst recall 0.889 | test FAR 0.134 | median frame-max fire/neg 0.603/0.000 | frames fire 2301 neg 2005
+  clean base n=3 | AUROC 0.989 (seeds 0.990 0.988 0.988) | alarm hit 0.983 | inst recall 0.885 | test FAR 0.127 | median frame-max fire/neg 0.642/0.000 | frames fire 2048 neg 1990
+  clean c4   n=3 | AUROC 0.986 (seeds 0.986 0.987 0.986) | alarm hit 0.976 | inst recall 0.886 | test FAR 0.136 | median frame-max fire/neg 0.591/0.000 | frames fire 2048 neg 1990
+  fold-1 reference on D-Fire test (upright AUROC): base 0.874, c4 0.855
+  fold-1 seed 0 on the same clean subset: base AUROC 0.870
+  fold-1 seed 0 on the same clean subset: c4 AUROC 0.840
+  -> check B PASS (PASS: clean AUROC >= reference - 0.05; FAIL: < 0.75)
+
+VERDICT: fold-2 training sound; Pyro-SDIS val hard even in-domain: fold 2 non-informative (stated as such)

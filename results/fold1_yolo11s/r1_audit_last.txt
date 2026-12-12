@@ -1,0 +1,76 @@
+
+===== budget b = 0.0100 =====
+yolo11s    base  n=3  upright recall 0.208+-0.021  test FAR 0.011
+yolo11s    c4    n=3  upright recall 0.212+-0.083  test FAR 0.009
+-- yolo11s: c4 minus base (seed means; n=3 vs 3)
+   identity E1=+0.004(se 0.050) E2=+0.004(se 0.050) E4=0.00 | recall fixed 0.212 vs 0.208 | FAR@fixed 0.009 vs 0.011
+   hflip    E1=-0.000(se 0.049) E2=-0.027(se 0.015) E4=-422.00 | recall fixed 0.208 vs 0.209 | FAR@fixed 0.010 vs 0.008
+   vflip    E1=+0.157(se 0.048) E2=+0.085(se 0.029) E4=0.46 | recall fixed 0.214 vs 0.057 | FAR@fixed 0.012 vs 0.003
+   rot90    E1=+0.160(se 0.049) E2=+0.113(se 0.029) E4=0.30 | recall fixed 0.222 vs 0.061 | FAR@fixed 0.019 vs 0.015
+   rot180   E1=+0.153(se 0.047) E2=+0.070(se 0.039) E4=0.54 | recall fixed 0.211 vs 0.058 | FAR@fixed 0.013 vs 0.002
+   rot270   E1=+0.160(se 0.048) E2=+0.111(se 0.022) E4=0.31 | recall fixed 0.221 vs 0.061 | FAR@fixed 0.021 vs 0.014
+
+===== budget b = 0.0200 =====
+yolo11s    base  n=3  upright recall 0.278+-0.004  test FAR 0.022
+yolo11s    c4    n=3  upright recall 0.282+-0.082  test FAR 0.019
+-- yolo11s: c4 minus base (seed means; n=3 vs 3)
+   identity E1=+0.004(se 0.047) E2=+0.004(se 0.047) E4=0.00 | recall fixed 0.282 vs 0.278 | FAR@fixed 0.019 vs 0.022
+   hflip    E1=+0.003(se 0.047) E2=-0.009(se 0.019) E4=4.40 | recall fixed 0.282 vs 0.279 | FAR@fixed 0.022 vs 0.021
+   vflip    E1=+0.202(se 0.047) E2=+0.108(se 0.036) E4=0.46 | recall fixed 0.286 vs 0.084 | FAR@fixed 0.023 vs 0.004
+   rot90    E1=+0.199(se 0.047) E2=+0.143(se 0.035) E4=0.28 | recall fixed 0.293 vs 0.094 | FAR@fixed 0.030 vs 0.022
+   rot180   E1=+0.201(se 0.046) E2=+0.104(se 0.045) E4=0.48 | recall fixed 0.284 vs 0.083 | FAR@fixed 0.026 vs 0.004
+   rot270   E1=+0.204(se 0.047) E2=+0.130(se 0.027) E4=0.36 | recall fixed 0.294 vs 0.090 | FAR@fixed 0.037 vs 0.022
+
+===== budget b = 0.0500 =====
+yolo11s    base  n=3  upright recall 0.407+-0.015  test FAR 0.051
+yolo11s    c4    n=3  upright recall 0.435+-0.024  test FAR 0.049
+-- yolo11s: c4 minus base (seed means; n=3 vs 3)
+   identity E1=+0.028(se 0.016) E2=+0.028(se 0.016) E4=0.00 | recall fixed 0.435 vs 0.407 | FAR@fixed 0.049 vs 0.051
+   hflip    E1=+0.029(se 0.020) E2=+0.020(se 0.007) E4=0.31 | recall fixed 0.434 vs 0.405 | FAR@fixed 0.049 vs 0.050
+   vflip    E1=+0.309(se 0.017) E2=+0.188(se 0.011) E4=0.39 | recall fixed 0.442 vs 0.133 | FAR@fixed 0.064 vs 0.013
+   rot90    E1=+0.284(se 0.017) E2=+0.209(se 0.026) E4=0.26 | recall fixed 0.447 vs 0.163 | FAR@fixed 0.069 vs 0.045
+   rot180   E1=+0.305(se 0.017) E2=+0.189(se 0.016) E4=0.38 | recall fixed 0.440 vs 0.135 | FAR@fixed 0.057 vs 0.014
+   rot270   E1=+0.292(se 0.016) E2=+0.169(se 0.018) E4=0.42 | recall fixed 0.449 vs 0.157 | FAR@fixed 0.076 vs 0.046
+
+===== budget b = 0.1000 =====
+yolo11s    base  n=3  upright recall 0.530+-0.020  test FAR 0.094
+yolo11s    c4    n=3  upright recall 0.539+-0.004  test FAR 0.092
+-- yolo11s: c4 minus base (seed means; n=3 vs 3)
+   identity E1=+0.009(se 0.012) E2=+0.009(se 0.012) E4=0.00 | recall fixed 0.539 vs 0.530 | FAR@fixed 0.092 vs 0.094
+   hflip    E1=+0.009(se 0.011) E2=+0.008(se 0.006) E4=0.07 | recall fixed 0.541 vs 0.532 | FAR@fixed 0.090 vs 0.096
+   vflip    E1=+0.346(se 0.007) E2=+0.213(se 0.012) E4=0.39 | recall fixed 0.551 vs 0.205 | FAR@fixed 0.119 vs 0.036
+   rot90    E1=+0.305(se 0.009) E2=+0.240(se 0.018) E4=0.21 | recall fixed 0.563 vs 0.257 | FAR@fixed 0.131 vs 0.091
+   rot180   E1=+0.348(se 0.007) E2=+0.215(se 0.013) E4=0.38 | recall fixed 0.550 vs 0.201 | FAR@fixed 0.106 vs 0.035
+   rot270   E1=+0.313(se 0.007) E2=+0.210(se 0.009) E4=0.33 | recall fixed 0.562 vs 0.249 | FAR@fixed 0.141 vs 0.088
+
+===== budget b = 0.1375 =====
+yolo11s    base  n=3  upright recall 0.580+-0.004  test FAR 0.125
+yolo11s    c4    n=3  upright recall 0.589+-0.016  test FAR 0.125
+-- yolo11s: c4 minus base (seed means; n=3 vs 3)
+   identity E1=+0.009(se 0.010) E2=+0.009(se 0.010) E4=0.00 | recall fixed 0.589 vs 0.580 | FAR@fixed 0.125 vs 0.125
+   hflip    E1=+0.003(se 0.010) E2=-0.004(se 0.008) E4=2.24 | recall fixed 0.588 vs 0.584 | FAR@fixed 0.117 vs 0.126
+   vflip    E1=+0.357(se 0.010) E2=+0.207(se 0.008) E4=0.42 | recall fixed 0.597 vs 0.240 | FAR@fixed 0.151 vs 0.052
+   rot90    E1=+0.307(se 0.011) E2=+0.232(se 0.015) E4=0.24 | recall fixed 0.611 vs 0.304 | FAR@fixed 0.178 vs 0.120
+   rot180   E1=+0.359(se 0.009) E2=+0.213(se 0.013) E4=0.41 | recall fixed 0.597 vs 0.238 | FAR@fixed 0.148 vs 0.052
+   rot270   E1=+0.318(se 0.013) E2=+0.208(se 0.008) E4=0.35 | recall fixed 0.613 vs 0.295 | FAR@fixed 0.185 vs 0.119
+
+===== budget b = 0.2000 =====
+yolo11s    base  n=3  upright recall 0.653+-0.009  test FAR 0.180
+yolo11s    c4    n=3  upright recall 0.647+-0.009  test FAR 0.180
+-- yolo11s: c4 minus base (seed means; n=3 vs 3)
+   identity E1=-0.006(se 0.007) E2=-0.006(se 0.007) E4=-0.00 | recall fixed 0.647 vs 0.653 | FAR@fixed 0.180 vs 0.180
+   hflip    E1=-0.003(se 0.007) E2=-0.008(se 0.007) E4=-2.03 | recall fixed 0.648 vs 0.651 | FAR@fixed 0.165 vs 0.176
+   vflip    E1=+0.363(se 0.007) E2=+0.208(se 0.012) E4=0.43 | recall fixed 0.661 vs 0.297 | FAR@fixed 0.211 vs 0.084
+   rot90    E1=+0.293(se 0.006) E2=+0.209(se 0.012) E4=0.29 | recall fixed 0.671 vs 0.378 | FAR@fixed 0.243 vs 0.165
+   rot180   E1=+0.360(se 0.005) E2=+0.212(se 0.014) E4=0.41 | recall fixed 0.657 vs 0.297 | FAR@fixed 0.208 vs 0.083
+   rot270   E1=+0.302(se 0.007) E2=+0.213(se 0.009) E4=0.30 | recall fixed 0.671 vs 0.368 | FAR@fixed 0.250 vs 0.173
+
+===== paired hierarchical bootstrap (frames + seeds), b0, B=1000 =====
+yolo11s/c4/identity          E1 [-0.021,+0.038]  E2 [-0.021,+0.038]  E1-E2 [+0.000,+0.000]  E4 [0.00,0.00]  P(E2<E1)=0.000
+yolo11s/c4/hflip             E1 [-0.025,+0.034]  E2 [-0.031,+0.027]  E1-E2 [-0.019,+0.028]  E4 [-11.02,16.79]  P(E2<E1)=0.636
+yolo11s/c4/vflip             E1 [+0.330,+0.387]  E2 [+0.173,+0.243]  E1-E2 [+0.107,+0.192]  E4 [0.31,0.52]  P(E2<E1)=1.000
+yolo11s/c4/rot90             E1 [+0.277,+0.338]  E2 [+0.192,+0.274]  E1-E2 [+0.033,+0.114]  E4 [0.11,0.36]  P(E2<E1)=1.000
+yolo11s/c4/rot180            E1 [+0.334,+0.387]  E2 [+0.176,+0.249]  E1-E2 [+0.102,+0.188]  E4 [0.30,0.51]  P(E2<E1)=1.000
+yolo11s/c4/rot270            E1 [+0.286,+0.351]  E2 [+0.169,+0.251]  E1-E2 [+0.059,+0.154]  E4 [0.19,0.46]  P(E2<E1)=1.000
+
+DECISION RULE: INCOMPLETE (0 of 3 rotations available)  {}

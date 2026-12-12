@@ -1,0 +1,81 @@
+FRAME-LEVEL ALARM ANALYSIS (Amendment 6, secondary/exploratory), ckpt=last
+
+===== budget b = 0.0100 =====
+yolo11s    base  n=3  upright alarm hit 0.392+-0.032  localised hit 0.365  test FAR 0.011
+yolo11s    c4    n=3  upright alarm hit 0.392+-0.123  localised hit 0.363  test FAR 0.009
+-- yolo11s: c4 minus base (seed means; n=3 vs 3)
+   identity ALARM E1=-0.000 E2=-0.000 E1-E2=+0.000 | LOCAL E1=-0.002 E2=-0.002 E1-E2=+0.000 | alarm fixed 0.392 vs 0.392 | FAR@fixed 0.009 vs 0.011
+   hflip    ALARM E1=-0.006 E2=-0.037 E1-E2=+0.031 | LOCAL E1=-0.005 E2=-0.030 E1-E2=+0.025 | alarm fixed 0.387 vs 0.393 | FAR@fixed 0.010 vs 0.008
+   vflip    ALARM E1=+0.267 E2=+0.134 E1-E2=+0.133 | LOCAL E1=+0.252 E2=+0.143 E1-E2=+0.109 | alarm fixed 0.403 vs 0.136 | FAR@fixed 0.012 vs 0.003
+   rot90    ALARM E1=+0.265 E2=+0.195 E1-E2=+0.071 | LOCAL E1=+0.256 E2=+0.194 E1-E2=+0.062 | alarm fixed 0.415 vs 0.150 | FAR@fixed 0.019 vs 0.015
+   rot180   ALARM E1=+0.260 E2=+0.102 E1-E2=+0.158 | LOCAL E1=+0.245 E2=+0.114 E1-E2=+0.131 | alarm fixed 0.398 vs 0.138 | FAR@fixed 0.013 vs 0.002
+   rot270   ALARM E1=+0.273 E2=+0.202 E1-E2=+0.072 | LOCAL E1=+0.258 E2=+0.196 E1-E2=+0.062 | alarm fixed 0.419 vs 0.146 | FAR@fixed 0.021 vs 0.014
+
+===== budget b = 0.0200 =====
+yolo11s    base  n=3  upright alarm hit 0.490+-0.002  localised hit 0.448  test FAR 0.022
+yolo11s    c4    n=3  upright alarm hit 0.484+-0.100  localised hit 0.442  test FAR 0.019
+-- yolo11s: c4 minus base (seed means; n=3 vs 3)
+   identity ALARM E1=-0.006 E2=-0.006 E1-E2=+0.000 | LOCAL E1=-0.006 E2=-0.006 E1-E2=+0.000 | alarm fixed 0.484 vs 0.490 | FAR@fixed 0.019 vs 0.022
+   hflip    ALARM E1=-0.004 E2=-0.015 E1-E2=+0.011 | LOCAL E1=-0.001 E2=-0.008 E1-E2=+0.008 | alarm fixed 0.486 vs 0.491 | FAR@fixed 0.022 vs 0.021
+   vflip    ALARM E1=+0.305 E2=+0.161 E1-E2=+0.144 | LOCAL E1=+0.286 E2=+0.169 E1-E2=+0.117 | alarm fixed 0.498 vs 0.194 | FAR@fixed 0.023 vs 0.004
+   rot90    ALARM E1=+0.296 E2=+0.226 E1-E2=+0.070 | LOCAL E1=+0.285 E2=+0.225 E1-E2=+0.060 | alarm fixed 0.515 vs 0.219 | FAR@fixed 0.030 vs 0.022
+   rot180   ALARM E1=+0.304 E2=+0.150 E1-E2=+0.155 | LOCAL E1=+0.285 E2=+0.160 E1-E2=+0.125 | alarm fixed 0.499 vs 0.195 | FAR@fixed 0.026 vs 0.004
+   rot270   ALARM E1=+0.309 E2=+0.206 E1-E2=+0.104 | LOCAL E1=+0.289 E2=+0.207 E1-E2=+0.082 | alarm fixed 0.521 vs 0.212 | FAR@fixed 0.037 vs 0.022
+
+===== budget b = 0.0500 =====
+yolo11s    base  n=3  upright alarm hit 0.631+-0.017  localised hit 0.566  test FAR 0.051
+yolo11s    c4    n=3  upright alarm hit 0.637+-0.017  localised hit 0.576  test FAR 0.049
+-- yolo11s: c4 minus base (seed means; n=3 vs 3)
+   identity ALARM E1=+0.006 E2=+0.006 E1-E2=+0.000 | LOCAL E1=+0.010 E2=+0.010 E1-E2=+0.000 | alarm fixed 0.637 vs 0.631 | FAR@fixed 0.049 vs 0.051
+   hflip    ALARM E1=+0.008 E2=+0.003 E1-E2=+0.006 | LOCAL E1=+0.009 E2=+0.004 E1-E2=+0.006 | alarm fixed 0.637 vs 0.629 | FAR@fixed 0.049 vs 0.050
+   vflip    ALARM E1=+0.373 E2=+0.218 E1-E2=+0.155 | LOCAL E1=+0.347 E2=+0.218 E1-E2=+0.129 | alarm fixed 0.660 vs 0.286 | FAR@fixed 0.064 vs 0.013
+   rot90    ALARM E1=+0.331 E2=+0.256 E1-E2=+0.075 | LOCAL E1=+0.314 E2=+0.252 E1-E2=+0.062 | alarm fixed 0.680 vs 0.349 | FAR@fixed 0.069 vs 0.045
+   rot180   ALARM E1=+0.363 E2=+0.215 E1-E2=+0.148 | LOCAL E1=+0.340 E2=+0.218 E1-E2=+0.121 | alarm fixed 0.656 vs 0.292 | FAR@fixed 0.057 vs 0.014
+   rot270   ALARM E1=+0.348 E2=+0.223 E1-E2=+0.124 | LOCAL E1=+0.323 E2=+0.221 E1-E2=+0.102 | alarm fixed 0.686 vs 0.338 | FAR@fixed 0.076 vs 0.046
+
+===== budget b = 0.1000 =====
+yolo11s    base  n=3  upright alarm hit 0.732+-0.015  localised hit 0.652  test FAR 0.094
+yolo11s    c4    n=3  upright alarm hit 0.719+-0.009  localised hit 0.646  test FAR 0.092
+-- yolo11s: c4 minus base (seed means; n=3 vs 3)
+   identity ALARM E1=-0.013 E2=-0.013 E1-E2=+0.000 | LOCAL E1=-0.006 E2=-0.006 E1-E2=+0.000 | alarm fixed 0.719 vs 0.732 | FAR@fixed 0.092 vs 0.094
+   hflip    ALARM E1=-0.019 E2=-0.019 E1-E2=+0.000 | LOCAL E1=-0.010 E2=-0.011 E1-E2=+0.000 | alarm fixed 0.720 vs 0.738 | FAR@fixed 0.090 vs 0.096
+   vflip    ALARM E1=+0.352 E2=+0.205 E1-E2=+0.147 | LOCAL E1=+0.332 E2=+0.208 E1-E2=+0.124 | alarm fixed 0.745 vs 0.393 | FAR@fixed 0.119 vs 0.036
+   rot90    ALARM E1=+0.294 E2=+0.246 E1-E2=+0.049 | LOCAL E1=+0.285 E2=+0.240 E1-E2=+0.045 | alarm fixed 0.768 vs 0.474 | FAR@fixed 0.131 vs 0.091
+   rot180   ALARM E1=+0.350 E2=+0.199 E1-E2=+0.151 | LOCAL E1=+0.334 E2=+0.208 E1-E2=+0.126 | alarm fixed 0.741 vs 0.391 | FAR@fixed 0.106 vs 0.035
+   rot270   ALARM E1=+0.299 E2=+0.219 E1-E2=+0.080 | LOCAL E1=+0.292 E2=+0.220 E1-E2=+0.072 | alarm fixed 0.768 vs 0.470 | FAR@fixed 0.141 vs 0.088
+
+===== budget b = 0.1375 =====
+yolo11s    base  n=3  upright alarm hit 0.770+-0.006  localised hit 0.683  test FAR 0.125
+yolo11s    c4    n=3  upright alarm hit 0.753+-0.009  localised hit 0.677  test FAR 0.125
+-- yolo11s: c4 minus base (seed means; n=3 vs 3)
+   identity ALARM E1=-0.016 E2=-0.016 E1-E2=+0.000 [+0.000,+0.000] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.007 E2=-0.007 E1-E2=+0.000 [+0.000,+0.000] | alarm fixed 0.753 vs 0.770 | FAR@fixed 0.125 vs 0.125
+   hflip    ALARM E1=-0.029 E2=-0.031 E1-E2=+0.001 [-0.016,+0.020] E4=n/a (E1 CI spans 0) | LOCAL E1=-0.018 E2=-0.021 E1-E2=+0.002 [-0.014,+0.018] | alarm fixed 0.750 vs 0.779 | FAR@fixed 0.117 vs 0.126
+   vflip    ALARM E1=+0.339 E2=+0.184 E1-E2=+0.154 [+0.111,+0.194] E4=0.46 [0.34,0.55] | LOCAL E1=+0.322 E2=+0.190 E1-E2=+0.132 [+0.093,+0.165] | alarm fixed 0.780 vs 0.441 | FAR@fixed 0.151 vs 0.052
+   rot90    ALARM E1=+0.277 E2=+0.224 E1-E2=+0.052 [+0.015,+0.093] E4=0.19 [0.06,0.32] | LOCAL E1=+0.274 E2=+0.225 E1-E2=+0.049 [+0.018,+0.085] | alarm fixed 0.797 vs 0.521 | FAR@fixed 0.178 vs 0.120
+   rot180   ALARM E1=+0.339 E2=+0.180 E1-E2=+0.159 [+0.117,+0.199] E4=0.47 [0.36,0.56] | LOCAL E1=+0.323 E2=+0.192 E1-E2=+0.131 [+0.097,+0.166] | alarm fixed 0.779 vs 0.440 | FAR@fixed 0.148 vs 0.052
+   rot270   ALARM E1=+0.279 E2=+0.201 E1-E2=+0.078 [+0.039,+0.116] E4=0.28 [0.15,0.40] | LOCAL E1=+0.279 E2=+0.202 E1-E2=+0.077 [+0.039,+0.109] | alarm fixed 0.801 vs 0.522 | FAR@fixed 0.185 vs 0.119
+
+===== budget b = 0.2000 =====
+yolo11s    base  n=3  upright alarm hit 0.821+-0.008  localised hit 0.731  test FAR 0.180
+yolo11s    c4    n=3  upright alarm hit 0.791+-0.012  localised hit 0.710  test FAR 0.180
+-- yolo11s: c4 minus base (seed means; n=3 vs 3)
+   identity ALARM E1=-0.030 E2=-0.030 E1-E2=+0.000 | LOCAL E1=-0.021 E2=-0.021 E1-E2=+0.000 | alarm fixed 0.791 vs 0.821 | FAR@fixed 0.180 vs 0.180
+   hflip    ALARM E1=-0.028 E2=-0.032 E1-E2=+0.004 | LOCAL E1=-0.020 E2=-0.025 E1-E2=+0.005 | alarm fixed 0.793 vs 0.820 | FAR@fixed 0.165 vs 0.176
+   vflip    ALARM E1=+0.310 E2=+0.170 E1-E2=+0.140 | LOCAL E1=+0.306 E2=+0.185 E1-E2=+0.122 | alarm fixed 0.819 vs 0.509 | FAR@fixed 0.211 vs 0.084
+   rot90    ALARM E1=+0.251 E2=+0.191 E1-E2=+0.060 | LOCAL E1=+0.249 E2=+0.198 E1-E2=+0.051 | alarm fixed 0.838 vs 0.587 | FAR@fixed 0.243 vs 0.165
+   rot180   ALARM E1=+0.307 E2=+0.166 E1-E2=+0.142 | LOCAL E1=+0.301 E2=+0.185 E1-E2=+0.117 | alarm fixed 0.817 vs 0.510 | FAR@fixed 0.208 vs 0.083
+   rot270   ALARM E1=+0.249 E2=+0.189 E1-E2=+0.060 | LOCAL E1=+0.254 E2=+0.194 E1-E2=+0.061 | alarm fixed 0.837 vs 0.588 | FAR@fixed 0.250 vs 0.173
+
+===== per run (b0, upright): tau | median frame-max fire / fire-free | detections >= tau per fire frame =====
+yolo11s_base_s0      tau 0.172 | 0.569 / 0.004 | 2.14
+yolo11s_base_s1      tau 0.166 | 0.563 / 0.004 | 2.18
+yolo11s_base_s2      tau 0.175 | 0.579 / 0.006 | 2.17
+yolo11s_c4_s0        tau 0.147 | 0.493 / 0.006 | 2.21
+yolo11s_c4_s1        tau 0.119 | 0.498 / 0.005 | 2.53
+yolo11s_c4_s2        tau 0.143 | 0.497 / 0.004 | 2.21
+
+===== frame-level AUROC (frame-max, 0 if no detection, mid-rank ties), seed mean [95% bootstrap, B=1000] =====
+yolo11s    base  n=3 | identity 0.888 [0.875,0.901] | hflip 0.893 [0.882,0.905] | vflip 0.769 [0.755,0.783] | rot90 0.752 [0.737,0.767] | rot180 0.769 [0.754,0.781] | rot270 0.751 [0.737,0.766]
+yolo11s    c4    n=3 | identity 0.878 [0.867,0.887] | hflip 0.877 [0.867,0.886] | vflip 0.880 [0.870,0.888] | rot90 0.881 [0.872,0.891] | rot180 0.880 [0.871,0.890] | rot270 0.877 [0.866,0.888]
+
+FRAME-LEVEL DECISION RULE (Amendment 6): INCOMPLETE  {}

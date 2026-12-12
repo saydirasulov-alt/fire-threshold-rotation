@@ -1,0 +1,400 @@
+
+===== budget b = 0.0100 =====
+fire_nano  base  n=5  upright recall 0.158+-0.018  test FAR 0.011
+fire_nano  c4    n=5  upright recall 0.149+-0.041  test FAR 0.008
+fire_nano  rand  n=5  upright recall 0.268+-0.052  test FAR 0.012
+yolo11n    base  n=3  upright recall 0.171+-0.067  test FAR 0.009
+yolo11n    c4    n=3  upright recall 0.133+-0.013  test FAR 0.007
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity E1=-0.008(se 0.020) E2=-0.008(se 0.020) E4=-0.00 | recall fixed 0.149 vs 0.158 | FAR@fixed 0.008 vs 0.011
+   hflip    E1=-0.007(se 0.020) E2=-0.033(se 0.013) E4=-3.49 | recall fixed 0.149 vs 0.156 | FAR@fixed 0.009 vs 0.009
+   vflip    E1=+0.108(se 0.019) E2=+0.045(se 0.019) E4=0.58 | recall fixed 0.153 vs 0.045 | FAR@fixed 0.015 vs 0.001
+   rot90    E1=+0.108(se 0.021) E2=+0.052(se 0.013) E4=0.52 | recall fixed 0.157 vs 0.049 | FAR@fixed 0.021 vs 0.008
+   rot180   E1=+0.106(se 0.019) E2=+0.033(se 0.020) E4=0.69 | recall fixed 0.152 vs 0.045 | FAR@fixed 0.015 vs 0.001
+   rot270   E1=+0.110(se 0.020) E2=+0.062(se 0.015) E4=0.43 | recall fixed 0.156 vs 0.047 | FAR@fixed 0.019 vs 0.007
+   degm75   E1=+0.081(se 0.020) E2=+0.101(se 0.019) E4=-0.25 | recall fixed 0.121 vs 0.040 | FAR@fixed 0.009 vs 0.011
+   degm60   E1=+0.037(se 0.011) E2=+0.062(se 0.014) E4=-0.68 | recall fixed 0.065 vs 0.028 | FAR@fixed 0.007 vs 0.010
+   degm45   E1=+0.019(se 0.008) E2=+0.031(se 0.023) E4=-0.63 | recall fixed 0.050 vs 0.032 | FAR@fixed 0.004 vs 0.004
+   degm30   E1=+0.004(se 0.011) E2=-0.043(se 0.017) E4=11.72 | recall fixed 0.065 vs 0.061 | FAR@fixed 0.005 vs 0.004
+   degm15   E1=-0.004(se 0.018) E2=-0.054(se 0.017) E4=-13.50 | recall fixed 0.116 vs 0.119 | FAR@fixed 0.006 vs 0.003
+   deg15    E1=-0.005(se 0.019) E2=+0.011(se 0.015) E4=3.25 | recall fixed 0.114 vs 0.119 | FAR@fixed 0.006 vs 0.005
+   deg30    E1=+0.005(se 0.011) E2=-0.038(se 0.028) E4=8.14 | recall fixed 0.063 vs 0.058 | FAR@fixed 0.005 vs 0.002
+   deg45    E1=+0.019(se 0.009) E2=-0.019(se 0.019) E4=1.96 | recall fixed 0.050 vs 0.031 | FAR@fixed 0.004 vs 0.002
+   deg60    E1=+0.040(se 0.011) E2=+0.041(se 0.018) E4=-0.02 | recall fixed 0.067 vs 0.027 | FAR@fixed 0.009 vs 0.007
+   deg75    E1=+0.080(se 0.018) E2=+0.098(se 0.015) E4=-0.21 | recall fixed 0.121 vs 0.040 | FAR@fixed 0.009 vs 0.010
+-- fire_nano: rand minus base (seed means; n=5 vs 5)
+   identity E1=+0.110(se 0.025) E2=+0.110(se 0.025) E4=0.00 | recall fixed 0.268 vs 0.158 | FAR@fixed 0.012 vs 0.011
+   hflip    E1=+0.109(se 0.024) E2=+0.041(se 0.018) E4=0.62 | recall fixed 0.266 vs 0.156 | FAR@fixed 0.013 vs 0.009
+   vflip    E1=+0.252(se 0.024) E2=+0.141(se 0.010) E4=0.44 | recall fixed 0.296 vs 0.045 | FAR@fixed 0.024 vs 0.001
+   rot90    E1=+0.308(se 0.030) E2=+0.134(se 0.008) E4=0.56 | recall fixed 0.356 vs 0.049 | FAR@fixed 0.060 vs 0.008
+   rot180   E1=+0.248(se 0.026) E2=+0.094(se 0.014) E4=0.62 | recall fixed 0.293 vs 0.045 | FAR@fixed 0.021 vs 0.001
+   rot270   E1=+0.295(se 0.032) E2=+0.150(se 0.011) E4=0.49 | recall fixed 0.342 vs 0.047 | FAR@fixed 0.047 vs 0.007
+   degm75   E1=+0.395(se 0.027) E2=+0.113(se 0.014) E4=0.71 | recall fixed 0.435 vs 0.040 | FAR@fixed 0.131 vs 0.011
+   degm60   E1=+0.341(se 0.019) E2=+0.210(se 0.024) E4=0.38 | recall fixed 0.370 vs 0.028 | FAR@fixed 0.034 vs 0.010
+   degm45   E1=+0.366(se 0.027) E2=+0.079(se 0.018) E4=0.78 | recall fixed 0.397 vs 0.032 | FAR@fixed 0.109 vs 0.004
+   degm30   E1=+0.277(se 0.018) E2=+0.135(se 0.032) E4=0.51 | recall fixed 0.338 vs 0.061 | FAR@fixed 0.020 vs 0.004
+   degm15   E1=+0.295(se 0.024) E2=-0.009(se 0.026) E4=1.03 | recall fixed 0.414 vs 0.119 | FAR@fixed 0.094 vs 0.003
+   deg15    E1=+0.293(se 0.023) E2=-0.009(se 0.021) E4=1.03 | recall fixed 0.413 vs 0.119 | FAR@fixed 0.102 vs 0.005
+   deg30    E1=+0.277(se 0.016) E2=+0.122(se 0.038) E4=0.56 | recall fixed 0.335 vs 0.058 | FAR@fixed 0.016 vs 0.002
+   deg45    E1=+0.369(se 0.027) E2=+0.038(se 0.017) E4=0.90 | recall fixed 0.400 vs 0.031 | FAR@fixed 0.109 vs 0.002
+   deg60    E1=+0.348(se 0.019) E2=+0.173(se 0.024) E4=0.50 | recall fixed 0.375 vs 0.027 | FAR@fixed 0.042 vs 0.007
+   deg75    E1=+0.396(se 0.027) E2=+0.118(se 0.014) E4=0.70 | recall fixed 0.436 vs 0.040 | FAR@fixed 0.124 vs 0.010
+-- yolo11n: c4 minus base (seed means; n=3 vs 3)
+   identity E1=-0.038(se 0.039) E2=-0.038(se 0.039) E4=-0.00 | recall fixed 0.133 vs 0.171 | FAR@fixed 0.007 vs 0.009
+   hflip    E1=-0.036(se 0.041) E2=-0.047(se 0.009) E4=-0.31 | recall fixed 0.134 vs 0.170 | FAR@fixed 0.005 vs 0.007
+   vflip    E1=+0.088(se 0.017) E2=+0.050(se 0.013) E4=0.43 | recall fixed 0.137 vs 0.049 | FAR@fixed 0.011 vs 0.002
+   rot90    E1=+0.089(se 0.021) E2=+0.044(se 0.020) E4=0.50 | recall fixed 0.141 vs 0.052 | FAR@fixed 0.016 vs 0.012
+   rot180   E1=+0.088(se 0.017) E2=+0.049(se 0.017) E4=0.43 | recall fixed 0.136 vs 0.048 | FAR@fixed 0.008 vs 0.001
+   rot270   E1=+0.088(se 0.019) E2=+0.055(se 0.006) E4=0.37 | recall fixed 0.141 vs 0.053 | FAR@fixed 0.017 vs 0.010
+   degm75   E1=+0.065(se 0.020) E2=+0.114(se 0.003) E4=-0.77 | recall fixed 0.109 vs 0.044 | FAR@fixed 0.006 vs 0.018
+   degm60   E1=+0.025(se 0.016) E2=+0.050(se 0.026) E4=-0.98 | recall fixed 0.059 vs 0.034 | FAR@fixed 0.004 vs 0.010
+   degm45   E1=+0.008(se 0.014) E2=-0.008(se 0.029) E4=1.99 | recall fixed 0.044 vs 0.036 | FAR@fixed 0.003 vs 0.004
+   degm30   E1=-0.006(se 0.020) E2=-0.040(se 0.031) E4=-5.40 | recall fixed 0.057 vs 0.063 | FAR@fixed 0.004 vs 0.003
+   degm15   E1=-0.018(se 0.032) E2=-0.012(se 0.043) E4=0.36 | recall fixed 0.105 vs 0.123 | FAR@fixed 0.003 vs 0.002
+   deg15    E1=-0.029(se 0.033) E2=-0.028(se 0.023) E4=0.05 | recall fixed 0.098 vs 0.127 | FAR@fixed 0.004 vs 0.004
+   deg30    E1=-0.007(se 0.022) E2=-0.001(se 0.045) E4=0.88 | recall fixed 0.055 vs 0.062 | FAR@fixed 0.003 vs 0.002
+   deg45    E1=+0.010(se 0.015) E2=+0.012(se 0.052) E4=-0.19 | recall fixed 0.044 vs 0.034 | FAR@fixed 0.003 vs 0.004
+   deg60    E1=+0.027(se 0.015) E2=+0.046(se 0.022) E4=-0.69 | recall fixed 0.060 vs 0.033 | FAR@fixed 0.004 vs 0.011
+   deg75    E1=+0.065(se 0.018) E2=+0.105(se 0.013) E4=-0.62 | recall fixed 0.108 vs 0.043 | FAR@fixed 0.004 vs 0.015
+
+===== budget b = 0.0200 =====
+fire_nano  base  n=5  upright recall 0.212+-0.027  test FAR 0.022
+fire_nano  c4    n=5  upright recall 0.211+-0.055  test FAR 0.016
+fire_nano  rand  n=5  upright recall 0.358+-0.049  test FAR 0.024
+yolo11n    base  n=3  upright recall 0.236+-0.046  test FAR 0.022
+yolo11n    c4    n=3  upright recall 0.177+-0.013  test FAR 0.018
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity E1=-0.002(se 0.027) E2=-0.002(se 0.027) E4=-0.00 | recall fixed 0.211 vs 0.212 | FAR@fixed 0.016 vs 0.022
+   hflip    E1=+0.001(se 0.026) E2=-0.017(se 0.027) E4=13.33 | recall fixed 0.210 vs 0.209 | FAR@fixed 0.018 vs 0.021
+   vflip    E1=+0.150(se 0.025) E2=+0.050(se 0.023) E4=0.67 | recall fixed 0.217 vs 0.068 | FAR@fixed 0.025 vs 0.005
+   rot90    E1=+0.147(se 0.028) E2=+0.064(se 0.016) E4=0.56 | recall fixed 0.221 vs 0.074 | FAR@fixed 0.036 vs 0.015
+   rot180   E1=+0.147(se 0.024) E2=+0.036(se 0.022) E4=0.75 | recall fixed 0.215 vs 0.069 | FAR@fixed 0.026 vs 0.003
+   rot270   E1=+0.148(se 0.026) E2=+0.085(se 0.020) E4=0.42 | recall fixed 0.219 vs 0.071 | FAR@fixed 0.034 vs 0.013
+   degm75   E1=+0.111(se 0.024) E2=+0.129(se 0.018) E4=-0.17 | recall fixed 0.173 vs 0.062 | FAR@fixed 0.018 vs 0.022
+   degm60   E1=+0.056(se 0.015) E2=+0.079(se 0.021) E4=-0.40 | recall fixed 0.103 vs 0.046 | FAR@fixed 0.015 vs 0.018
+   degm45   E1=+0.026(se 0.011) E2=+0.011(se 0.025) E4=0.58 | recall fixed 0.080 vs 0.054 | FAR@fixed 0.008 vs 0.007
+   degm30   E1=+0.006(se 0.015) E2=-0.045(se 0.019) E4=8.61 | recall fixed 0.098 vs 0.092 | FAR@fixed 0.012 vs 0.007
+   degm15   E1=-0.003(se 0.024) E2=-0.060(se 0.025) E4=-19.35 | recall fixed 0.166 vs 0.169 | FAR@fixed 0.011 vs 0.005
+   deg15    E1=-0.001(se 0.026) E2=+0.034(se 0.023) E4=32.79 | recall fixed 0.166 vs 0.167 | FAR@fixed 0.013 vs 0.011
+   deg30    E1=+0.011(se 0.015) E2=-0.048(se 0.033) E4=5.36 | recall fixed 0.099 vs 0.088 | FAR@fixed 0.011 vs 0.006
+   deg45    E1=+0.029(se 0.013) E2=-0.022(se 0.029) E4=1.77 | recall fixed 0.081 vs 0.052 | FAR@fixed 0.012 vs 0.003
+   deg60    E1=+0.059(se 0.015) E2=+0.053(se 0.027) E4=0.10 | recall fixed 0.103 vs 0.044 | FAR@fixed 0.016 vs 0.015
+   deg75    E1=+0.110(se 0.023) E2=+0.110(se 0.024) E4=-0.00 | recall fixed 0.173 vs 0.063 | FAR@fixed 0.019 vs 0.018
+-- fire_nano: rand minus base (seed means; n=5 vs 5)
+   identity E1=+0.146(se 0.025) E2=+0.146(se 0.025) E4=0.00 | recall fixed 0.358 vs 0.212 | FAR@fixed 0.024 vs 0.022
+   hflip    E1=+0.145(se 0.025) E2=+0.094(se 0.020) E4=0.35 | recall fixed 0.353 vs 0.209 | FAR@fixed 0.024 vs 0.021
+   vflip    E1=+0.321(se 0.022) E2=+0.159(se 0.017) E4=0.50 | recall fixed 0.388 vs 0.068 | FAR@fixed 0.042 vs 0.005
+   rot90    E1=+0.385(se 0.026) E2=+0.155(se 0.012) E4=0.60 | recall fixed 0.460 vs 0.074 | FAR@fixed 0.103 vs 0.015
+   rot180   E1=+0.319(se 0.025) E2=+0.150(se 0.022) E4=0.53 | recall fixed 0.388 vs 0.069 | FAR@fixed 0.045 vs 0.003
+   rot270   E1=+0.370(se 0.029) E2=+0.180(se 0.020) E4=0.51 | recall fixed 0.441 vs 0.071 | FAR@fixed 0.086 vs 0.013
+   degm75   E1=+0.474(se 0.022) E2=+0.126(se 0.014) E4=0.73 | recall fixed 0.536 vs 0.062 | FAR@fixed 0.224 vs 0.022
+   degm60   E1=+0.415(se 0.014) E2=+0.240(se 0.023) E4=0.42 | recall fixed 0.461 vs 0.046 | FAR@fixed 0.069 vs 0.018
+   degm45   E1=+0.439(se 0.022) E2=+0.066(se 0.017) E4=0.85 | recall fixed 0.493 vs 0.054 | FAR@fixed 0.197 vs 0.007
+   degm30   E1=+0.332(se 0.019) E2=+0.136(se 0.028) E4=0.59 | recall fixed 0.424 vs 0.092 | FAR@fixed 0.043 vs 0.007
+   degm15   E1=+0.344(se 0.024) E2=-0.013(se 0.025) E4=1.04 | recall fixed 0.512 vs 0.169 | FAR@fixed 0.172 vs 0.005
+   deg15    E1=+0.341(se 0.021) E2=-0.001(se 0.026) E4=1.00 | recall fixed 0.509 vs 0.167 | FAR@fixed 0.178 vs 0.011
+   deg30    E1=+0.334(se 0.015) E2=+0.136(se 0.038) E4=0.59 | recall fixed 0.422 vs 0.088 | FAR@fixed 0.037 vs 0.006
+   deg45    E1=+0.443(se 0.024) E2=+0.047(se 0.015) E4=0.89 | recall fixed 0.495 vs 0.052 | FAR@fixed 0.193 vs 0.003
+   deg60    E1=+0.420(se 0.014) E2=+0.199(se 0.027) E4=0.53 | recall fixed 0.464 vs 0.044 | FAR@fixed 0.090 vs 0.015
+   deg75    E1=+0.474(se 0.023) E2=+0.140(se 0.013) E4=0.71 | recall fixed 0.536 vs 0.063 | FAR@fixed 0.218 vs 0.018
+-- yolo11n: c4 minus base (seed means; n=3 vs 3)
+   identity E1=-0.058(se 0.028) E2=-0.058(se 0.028) E4=-0.00 | recall fixed 0.177 vs 0.236 | FAR@fixed 0.018 vs 0.022
+   hflip    E1=-0.057(se 0.026) E2=-0.036(se 0.018) E4=0.37 | recall fixed 0.179 vs 0.236 | FAR@fixed 0.010 vs 0.017
+   vflip    E1=+0.108(se 0.014) E2=+0.051(se 0.014) E4=0.53 | recall fixed 0.183 vs 0.075 | FAR@fixed 0.017 vs 0.004
+   rot90    E1=+0.103(se 0.015) E2=+0.048(se 0.023) E4=0.54 | recall fixed 0.184 vs 0.081 | FAR@fixed 0.023 vs 0.019
+   rot180   E1=+0.110(se 0.013) E2=+0.063(se 0.021) E4=0.43 | recall fixed 0.181 vs 0.071 | FAR@fixed 0.016 vs 0.003
+   rot270   E1=+0.103(se 0.014) E2=+0.065(se 0.009) E4=0.37 | recall fixed 0.184 vs 0.081 | FAR@fixed 0.027 vs 0.019
+   degm75   E1=+0.073(se 0.018) E2=+0.137(se 0.010) E4=-0.87 | recall fixed 0.145 vs 0.072 | FAR@fixed 0.013 vs 0.027
+   degm60   E1=+0.032(se 0.014) E2=+0.070(se 0.019) E4=-1.22 | recall fixed 0.086 vs 0.055 | FAR@fixed 0.006 vs 0.016
+   degm45   E1=+0.007(se 0.012) E2=+0.009(se 0.024) E4=-0.33 | recall fixed 0.066 vs 0.060 | FAR@fixed 0.006 vs 0.008
+   degm30   E1=-0.013(se 0.014) E2=-0.014(se 0.041) E4=-0.07 | recall fixed 0.086 vs 0.099 | FAR@fixed 0.009 vs 0.008
+   degm15   E1=-0.038(se 0.020) E2=-0.022(se 0.025) E4=0.43 | recall fixed 0.141 vs 0.179 | FAR@fixed 0.005 vs 0.004
+   deg15    E1=-0.045(se 0.022) E2=-0.001(se 0.039) E4=0.97 | recall fixed 0.137 vs 0.183 | FAR@fixed 0.006 vs 0.007
+   deg30    E1=-0.015(se 0.017) E2=-0.027(se 0.040) E4=-0.83 | recall fixed 0.084 vs 0.098 | FAR@fixed 0.005 vs 0.005
+   deg45    E1=+0.009(se 0.013) E2=+0.006(se 0.038) E4=0.35 | recall fixed 0.066 vs 0.057 | FAR@fixed 0.004 vs 0.007
+   deg60    E1=+0.035(se 0.014) E2=+0.079(se 0.025) E4=-1.28 | recall fixed 0.087 vs 0.052 | FAR@fixed 0.009 vs 0.018
+   deg75    E1=+0.076(se 0.015) E2=+0.133(se 0.019) E4=-0.76 | recall fixed 0.143 vs 0.067 | FAR@fixed 0.010 vs 0.022
+
+===== budget b = 0.0500 =====
+fire_nano  base  n=5  upright recall 0.323+-0.030  test FAR 0.047
+fire_nano  c4    n=5  upright recall 0.352+-0.036  test FAR 0.045
+fire_nano  rand  n=5  upright recall 0.468+-0.039  test FAR 0.048
+yolo11n    base  n=3  upright recall 0.352+-0.039  test FAR 0.050
+yolo11n    c4    n=3  upright recall 0.357+-0.023  test FAR 0.047
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity E1=+0.029(se 0.021) E2=+0.029(se 0.021) E4=0.00 | recall fixed 0.352 vs 0.323 | FAR@fixed 0.045 vs 0.047
+   hflip    E1=+0.026(se 0.022) E2=+0.031(se 0.018) E4=-0.17 | recall fixed 0.349 vs 0.323 | FAR@fixed 0.042 vs 0.047
+   vflip    E1=+0.241(se 0.020) E2=+0.110(se 0.022) E4=0.54 | recall fixed 0.359 vs 0.118 | FAR@fixed 0.065 vs 0.013
+   rot90    E1=+0.228(se 0.023) E2=+0.121(se 0.015) E4=0.47 | recall fixed 0.360 vs 0.132 | FAR@fixed 0.082 vs 0.038
+   rot180   E1=+0.237(se 0.019) E2=+0.088(se 0.019) E4=0.63 | recall fixed 0.355 vs 0.118 | FAR@fixed 0.062 vs 0.011
+   rot270   E1=+0.231(se 0.019) E2=+0.123(se 0.013) E4=0.47 | recall fixed 0.359 vs 0.127 | FAR@fixed 0.076 vs 0.040
+   degm75   E1=+0.177(se 0.021) E2=+0.158(se 0.018) E4=0.11 | recall fixed 0.292 vs 0.115 | FAR@fixed 0.045 vs 0.046
+   degm60   E1=+0.099(se 0.013) E2=+0.104(se 0.028) E4=-0.04 | recall fixed 0.190 vs 0.090 | FAR@fixed 0.031 vs 0.028
+   degm45   E1=+0.054(se 0.009) E2=+0.028(se 0.024) E4=0.48 | recall fixed 0.157 vs 0.103 | FAR@fixed 0.024 vs 0.017
+   degm30   E1=+0.027(se 0.012) E2=-0.039(se 0.025) E4=2.47 | recall fixed 0.185 vs 0.158 | FAR@fixed 0.027 vs 0.014
+   degm15   E1=+0.024(se 0.020) E2=-0.049(se 0.019) E4=3.00 | recall fixed 0.285 vs 0.261 | FAR@fixed 0.034 vs 0.022
+   deg15    E1=+0.020(se 0.020) E2=+0.013(se 0.030) E4=0.35 | recall fixed 0.284 vs 0.263 | FAR@fixed 0.031 vs 0.029
+   deg30    E1=+0.029(se 0.012) E2=-0.019(se 0.028) E4=1.64 | recall fixed 0.184 vs 0.154 | FAR@fixed 0.025 vs 0.018
+   deg45    E1=+0.057(se 0.010) E2=+0.017(se 0.025) E4=0.70 | recall fixed 0.154 vs 0.097 | FAR@fixed 0.026 vs 0.012
+   deg60    E1=+0.101(se 0.012) E2=+0.094(se 0.026) E4=0.07 | recall fixed 0.188 vs 0.087 | FAR@fixed 0.035 vs 0.030
+   deg75    E1=+0.177(se 0.020) E2=+0.152(se 0.021) E4=0.14 | recall fixed 0.291 vs 0.114 | FAR@fixed 0.046 vs 0.040
+-- fire_nano: rand minus base (seed means; n=5 vs 5)
+   identity E1=+0.145(se 0.022) E2=+0.145(se 0.022) E4=0.00 | recall fixed 0.468 vs 0.323 | FAR@fixed 0.048 vs 0.047
+   hflip    E1=+0.143(se 0.022) E2=+0.126(se 0.021) E4=0.12 | recall fixed 0.466 vs 0.323 | FAR@fixed 0.049 vs 0.047
+   vflip    E1=+0.384(se 0.018) E2=+0.202(se 0.023) E4=0.47 | recall fixed 0.502 vs 0.118 | FAR@fixed 0.095 vs 0.013
+   rot90    E1=+0.442(se 0.026) E2=+0.214(se 0.015) E4=0.52 | recall fixed 0.574 vs 0.132 | FAR@fixed 0.213 vs 0.038
+   rot180   E1=+0.384(se 0.019) E2=+0.188(se 0.028) E4=0.51 | recall fixed 0.502 vs 0.118 | FAR@fixed 0.096 vs 0.011
+   rot270   E1=+0.428(se 0.027) E2=+0.230(se 0.024) E4=0.46 | recall fixed 0.555 vs 0.127 | FAR@fixed 0.181 vs 0.040
+   degm75   E1=+0.533(se 0.018) E2=+0.153(se 0.020) E4=0.71 | recall fixed 0.648 vs 0.115 | FAR@fixed 0.387 vs 0.046
+   degm60   E1=+0.484(se 0.013) E2=+0.242(se 0.023) E4=0.50 | recall fixed 0.575 vs 0.090 | FAR@fixed 0.166 vs 0.028
+   degm45   E1=+0.507(se 0.021) E2=+0.062(se 0.022) E4=0.88 | recall fixed 0.610 vs 0.103 | FAR@fixed 0.354 vs 0.017
+   degm30   E1=+0.374(se 0.016) E2=+0.123(se 0.028) E4=0.67 | recall fixed 0.532 vs 0.158 | FAR@fixed 0.107 vs 0.014
+   degm15   E1=+0.366(se 0.021) E2=-0.063(se 0.031) E4=1.17 | recall fixed 0.627 vs 0.261 | FAR@fixed 0.312 vs 0.022
+   deg15    E1=+0.359(se 0.017) E2=-0.029(se 0.037) E4=1.08 | recall fixed 0.623 vs 0.263 | FAR@fixed 0.322 vs 0.029
+   deg30    E1=+0.376(se 0.014) E2=+0.122(se 0.028) E4=0.67 | recall fixed 0.530 vs 0.154 | FAR@fixed 0.096 vs 0.018
+   deg45    E1=+0.511(se 0.020) E2=+0.042(se 0.018) E4=0.92 | recall fixed 0.608 vs 0.097 | FAR@fixed 0.349 vs 0.012
+   deg60    E1=+0.489(se 0.011) E2=+0.223(se 0.021) E4=0.54 | recall fixed 0.576 vs 0.087 | FAR@fixed 0.189 vs 0.030
+   deg75    E1=+0.536(se 0.018) E2=+0.159(se 0.012) E4=0.70 | recall fixed 0.650 vs 0.114 | FAR@fixed 0.382 vs 0.040
+-- yolo11n: c4 minus base (seed means; n=3 vs 3)
+   identity E1=+0.004(se 0.026) E2=+0.004(se 0.026) E4=0.00 | recall fixed 0.357 vs 0.352 | FAR@fixed 0.047 vs 0.050
+   hflip    E1=+0.005(se 0.027) E2=-0.028(se 0.017) E4=6.88 | recall fixed 0.356 vs 0.352 | FAR@fixed 0.044 vs 0.046
+   vflip    E1=+0.239(se 0.016) E2=+0.094(se 0.013) E4=0.61 | recall fixed 0.360 vs 0.122 | FAR@fixed 0.064 vs 0.013
+   rot90    E1=+0.228(se 0.018) E2=+0.118(se 0.018) E4=0.48 | recall fixed 0.369 vs 0.141 | FAR@fixed 0.073 vs 0.047
+   rot180   E1=+0.239(se 0.016) E2=+0.106(se 0.016) E4=0.55 | recall fixed 0.359 vs 0.120 | FAR@fixed 0.056 vs 0.013
+   rot270   E1=+0.234(se 0.019) E2=+0.108(se 0.017) E4=0.54 | recall fixed 0.370 vs 0.136 | FAR@fixed 0.082 vs 0.039
+   degm75   E1=+0.181(se 0.021) E2=+0.169(se 0.013) E4=0.07 | recall fixed 0.304 vs 0.123 | FAR@fixed 0.042 vs 0.047
+   degm60   E1=+0.100(se 0.018) E2=+0.130(se 0.013) E4=-0.30 | recall fixed 0.200 vs 0.100 | FAR@fixed 0.023 vs 0.026
+   degm45   E1=+0.052(se 0.014) E2=+0.036(se 0.015) E4=0.31 | recall fixed 0.161 vs 0.109 | FAR@fixed 0.021 vs 0.016
+   degm30   E1=+0.028(se 0.017) E2=-0.022(se 0.024) E4=1.80 | recall fixed 0.192 vs 0.164 | FAR@fixed 0.020 vs 0.016
+   degm15   E1=+0.018(se 0.019) E2=-0.042(se 0.020) E4=3.29 | recall fixed 0.296 vs 0.278 | FAR@fixed 0.027 vs 0.017
+   deg15    E1=+0.010(se 0.023) E2=+0.016(se 0.025) E4=-0.63 | recall fixed 0.293 vs 0.283 | FAR@fixed 0.025 vs 0.017
+   deg30    E1=+0.024(se 0.018) E2=+0.030(se 0.024) E4=-0.21 | recall fixed 0.192 vs 0.167 | FAR@fixed 0.012 vs 0.016
+   deg45    E1=+0.053(se 0.017) E2=+0.023(se 0.027) E4=0.57 | recall fixed 0.159 vs 0.106 | FAR@fixed 0.018 vs 0.017
+   deg60    E1=+0.108(se 0.020) E2=+0.104(se 0.019) E4=0.04 | recall fixed 0.201 vs 0.093 | FAR@fixed 0.026 vs 0.031
+   deg75    E1=+0.184(se 0.020) E2=+0.175(se 0.009) E4=0.05 | recall fixed 0.303 vs 0.118 | FAR@fixed 0.043 vs 0.039
+
+===== budget b = 0.1000 =====
+fire_nano  base  n=5  upright recall 0.454+-0.011  test FAR 0.091
+fire_nano  c4    n=5  upright recall 0.467+-0.017  test FAR 0.085
+fire_nano  rand  n=5  upright recall 0.546+-0.031  test FAR 0.085
+yolo11n    base  n=3  upright recall 0.480+-0.028  test FAR 0.094
+yolo11n    c4    n=3  upright recall 0.486+-0.012  test FAR 0.093
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity E1=+0.013(se 0.009) E2=+0.013(se 0.009) E4=0.00 | recall fixed 0.467 vs 0.454 | FAR@fixed 0.085 vs 0.091
+   hflip    E1=+0.015(se 0.009) E2=+0.022(se 0.012) E4=-0.50 | recall fixed 0.465 vs 0.450 | FAR@fixed 0.078 vs 0.088
+   vflip    E1=+0.293(se 0.008) E2=+0.152(se 0.017) E4=0.48 | recall fixed 0.475 vs 0.183 | FAR@fixed 0.111 vs 0.029
+   rot90    E1=+0.272(se 0.010) E2=+0.166(se 0.016) E4=0.39 | recall fixed 0.482 vs 0.210 | FAR@fixed 0.145 vs 0.077
+   rot180   E1=+0.292(se 0.008) E2=+0.134(se 0.013) E4=0.54 | recall fixed 0.473 vs 0.181 | FAR@fixed 0.110 vs 0.029
+   rot270   E1=+0.273(se 0.008) E2=+0.149(se 0.008) E4=0.46 | recall fixed 0.479 vs 0.206 | FAR@fixed 0.142 vs 0.082
+   degm75   E1=+0.211(se 0.013) E2=+0.166(se 0.012) E4=0.21 | recall fixed 0.397 vs 0.186 | FAR@fixed 0.081 vs 0.073
+   degm60   E1=+0.121(se 0.009) E2=+0.112(se 0.020) E4=0.07 | recall fixed 0.273 vs 0.152 | FAR@fixed 0.046 vs 0.054
+   degm45   E1=+0.061(se 0.008) E2=+0.012(se 0.023) E4=0.80 | recall fixed 0.227 vs 0.166 | FAR@fixed 0.038 vs 0.030
+   degm30   E1=+0.028(se 0.008) E2=-0.045(se 0.021) E4=2.63 | recall fixed 0.265 vs 0.238 | FAR@fixed 0.042 vs 0.029
+   degm15   E1=+0.010(se 0.010) E2=-0.070(se 0.016) E4=8.13 | recall fixed 0.381 vs 0.372 | FAR@fixed 0.056 vs 0.044
+   deg15    E1=+0.009(se 0.011) E2=-0.016(se 0.021) E4=2.89 | recall fixed 0.384 vs 0.375 | FAR@fixed 0.057 vs 0.054
+   deg30    E1=+0.025(se 0.009) E2=-0.005(se 0.021) E4=1.20 | recall fixed 0.266 vs 0.241 | FAR@fixed 0.038 vs 0.031
+   deg45    E1=+0.064(se 0.011) E2=+0.021(se 0.022) E4=0.67 | recall fixed 0.228 vs 0.164 | FAR@fixed 0.038 vs 0.023
+   deg60    E1=+0.120(se 0.008) E2=+0.121(se 0.023) E4=-0.01 | recall fixed 0.269 vs 0.149 | FAR@fixed 0.053 vs 0.049
+   deg75    E1=+0.207(se 0.010) E2=+0.174(se 0.017) E4=0.16 | recall fixed 0.392 vs 0.185 | FAR@fixed 0.079 vs 0.074
+-- fire_nano: rand minus base (seed means; n=5 vs 5)
+   identity E1=+0.092(se 0.015) E2=+0.092(se 0.015) E4=0.00 | recall fixed 0.546 vs 0.454 | FAR@fixed 0.085 vs 0.091
+   hflip    E1=+0.092(se 0.014) E2=+0.076(se 0.016) E4=0.17 | recall fixed 0.542 vs 0.450 | FAR@fixed 0.094 vs 0.088
+   vflip    E1=+0.394(se 0.013) E2=+0.222(se 0.021) E4=0.44 | recall fixed 0.576 vs 0.183 | FAR@fixed 0.161 vs 0.029
+   rot90    E1=+0.436(se 0.020) E2=+0.228(se 0.021) E4=0.48 | recall fixed 0.647 vs 0.210 | FAR@fixed 0.336 vs 0.077
+   rot180   E1=+0.395(se 0.014) E2=+0.207(se 0.024) E4=0.48 | recall fixed 0.577 vs 0.181 | FAR@fixed 0.171 vs 0.029
+   rot270   E1=+0.425(se 0.022) E2=+0.236(se 0.023) E4=0.44 | recall fixed 0.631 vs 0.206 | FAR@fixed 0.299 vs 0.082
+   degm75   E1=+0.533(se 0.012) E2=+0.141(se 0.018) E4=0.74 | recall fixed 0.719 vs 0.186 | FAR@fixed 0.542 vs 0.073
+   degm60   E1=+0.498(se 0.011) E2=+0.229(se 0.025) E4=0.54 | recall fixed 0.650 vs 0.152 | FAR@fixed 0.275 vs 0.054
+   degm45   E1=+0.519(se 0.018) E2=+0.020(se 0.020) E4=0.96 | recall fixed 0.685 vs 0.166 | FAR@fixed 0.513 vs 0.030
+   degm30   E1=+0.374(se 0.015) E2=+0.066(se 0.024) E4=0.82 | recall fixed 0.611 vs 0.238 | FAR@fixed 0.188 vs 0.029
+   degm15   E1=+0.323(se 0.016) E2=-0.081(se 0.030) E4=1.25 | recall fixed 0.695 vs 0.372 | FAR@fixed 0.462 vs 0.044
+   deg15    E1=+0.319(se 0.012) E2=-0.060(se 0.029) E4=1.19 | recall fixed 0.694 vs 0.375 | FAR@fixed 0.460 vs 0.054
+   deg30    E1=+0.368(se 0.016) E2=+0.098(se 0.022) E4=0.73 | recall fixed 0.609 vs 0.241 | FAR@fixed 0.175 vs 0.031
+   deg45    E1=+0.519(se 0.019) E2=+0.020(se 0.016) E4=0.96 | recall fixed 0.682 vs 0.164 | FAR@fixed 0.498 vs 0.023
+   deg60    E1=+0.505(se 0.009) E2=+0.215(se 0.015) E4=0.57 | recall fixed 0.653 vs 0.149 | FAR@fixed 0.305 vs 0.049
+   deg75    E1=+0.533(se 0.011) E2=+0.162(se 0.007) E4=0.70 | recall fixed 0.719 vs 0.185 | FAR@fixed 0.530 vs 0.074
+-- yolo11n: c4 minus base (seed means; n=3 vs 3)
+   identity E1=+0.007(se 0.018) E2=+0.007(se 0.018) E4=0.00 | recall fixed 0.486 vs 0.480 | FAR@fixed 0.093 vs 0.094
+   hflip    E1=+0.008(se 0.015) E2=-0.002(se 0.020) E4=1.20 | recall fixed 0.485 vs 0.477 | FAR@fixed 0.087 vs 0.087
+   vflip    E1=+0.313(se 0.010) E2=+0.137(se 0.014) E4=0.56 | recall fixed 0.495 vs 0.181 | FAR@fixed 0.115 vs 0.032
+   rot90    E1=+0.284(se 0.016) E2=+0.158(se 0.015) E4=0.44 | recall fixed 0.504 vs 0.220 | FAR@fixed 0.153 vs 0.086
+   rot180   E1=+0.309(se 0.009) E2=+0.147(se 0.009) E4=0.52 | recall fixed 0.493 vs 0.184 | FAR@fixed 0.113 vs 0.034
+   rot270   E1=+0.292(se 0.014) E2=+0.140(se 0.023) E4=0.52 | recall fixed 0.503 vs 0.211 | FAR@fixed 0.156 vs 0.082
+   degm75   E1=+0.225(se 0.016) E2=+0.166(se 0.023) E4=0.26 | recall fixed 0.418 vs 0.194 | FAR@fixed 0.069 vs 0.072
+   degm60   E1=+0.134(se 0.012) E2=+0.145(se 0.017) E4=-0.08 | recall fixed 0.294 vs 0.161 | FAR@fixed 0.040 vs 0.048
+   degm45   E1=+0.071(se 0.007) E2=+0.016(se 0.028) E4=0.78 | recall fixed 0.244 vs 0.173 | FAR@fixed 0.036 vs 0.026
+   degm30   E1=+0.036(se 0.009) E2=-0.015(se 0.033) E4=1.42 | recall fixed 0.280 vs 0.245 | FAR@fixed 0.032 vs 0.032
+   degm15   E1=+0.023(se 0.007) E2=-0.062(se 0.022) E4=3.72 | recall fixed 0.405 vs 0.382 | FAR@fixed 0.048 vs 0.037
+   deg15    E1=+0.010(se 0.015) E2=-0.021(se 0.018) E4=3.08 | recall fixed 0.404 vs 0.394 | FAR@fixed 0.045 vs 0.043
+   deg30    E1=+0.030(se 0.012) E2=-0.005(se 0.014) E4=1.15 | recall fixed 0.285 vs 0.255 | FAR@fixed 0.025 vs 0.028
+   deg45    E1=+0.069(se 0.013) E2=+0.035(se 0.017) E4=0.48 | recall fixed 0.243 vs 0.174 | FAR@fixed 0.030 vs 0.028
+   deg60    E1=+0.137(se 0.015) E2=+0.124(se 0.014) E4=0.10 | recall fixed 0.293 vs 0.156 | FAR@fixed 0.041 vs 0.048
+   deg75    E1=+0.224(se 0.016) E2=+0.180(se 0.010) E4=0.20 | recall fixed 0.415 vs 0.190 | FAR@fixed 0.071 vs 0.065
+
+===== budget b = 0.1375 =====
+fire_nano  base  n=5  upright recall 0.523+-0.010  test FAR 0.125
+fire_nano  c4    n=5  upright recall 0.523+-0.021  test FAR 0.113
+fire_nano  rand  n=5  upright recall 0.583+-0.026  test FAR 0.120
+yolo11n    base  n=3  upright recall 0.553+-0.006  test FAR 0.131
+yolo11n    c4    n=3  upright recall 0.540+-0.013  test FAR 0.124
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity E1=+0.000(se 0.010) E2=+0.000(se 0.010) E4=0.00 | recall fixed 0.523 vs 0.523 | FAR@fixed 0.113 vs 0.125
+   hflip    E1=-0.000(se 0.010) E2=+0.013(se 0.012) E4=82.75 | recall fixed 0.520 vs 0.520 | FAR@fixed 0.108 vs 0.121
+   vflip    E1=+0.305(se 0.009) E2=+0.157(se 0.016) E4=0.49 | recall fixed 0.530 vs 0.225 | FAR@fixed 0.145 vs 0.049
+   rot90    E1=+0.278(se 0.009) E2=+0.165(se 0.012) E4=0.41 | recall fixed 0.539 vs 0.261 | FAR@fixed 0.187 vs 0.109
+   rot180   E1=+0.302(se 0.010) E2=+0.151(se 0.014) E4=0.50 | recall fixed 0.528 vs 0.226 | FAR@fixed 0.148 vs 0.046
+   rot270   E1=+0.280(se 0.009) E2=+0.164(se 0.007) E4=0.42 | recall fixed 0.538 vs 0.258 | FAR@fixed 0.183 vs 0.114
+   degm75   E1=+0.213(se 0.014) E2=+0.163(se 0.012) E4=0.24 | recall fixed 0.445 vs 0.231 | FAR@fixed 0.107 vs 0.098
+   degm60   E1=+0.119(se 0.010) E2=+0.119(se 0.015) E4=-0.00 | recall fixed 0.313 vs 0.194 | FAR@fixed 0.061 vs 0.069
+   degm45   E1=+0.057(se 0.011) E2=+0.012(se 0.022) E4=0.79 | recall fixed 0.266 vs 0.209 | FAR@fixed 0.045 vs 0.042
+   degm30   E1=+0.014(se 0.008) E2=-0.041(se 0.018) E4=3.92 | recall fixed 0.305 vs 0.291 | FAR@fixed 0.051 vs 0.039
+   degm15   E1=-0.005(se 0.010) E2=-0.073(se 0.013) E4=-13.36 | recall fixed 0.429 vs 0.434 | FAR@fixed 0.073 vs 0.061
+   deg15    E1=-0.006(se 0.012) E2=-0.024(se 0.016) E4=-3.01 | recall fixed 0.432 vs 0.438 | FAR@fixed 0.074 vs 0.073
+   deg30    E1=+0.013(se 0.010) E2=-0.013(se 0.014) E4=2.03 | recall fixed 0.307 vs 0.294 | FAR@fixed 0.047 vs 0.042
+   deg45    E1=+0.059(se 0.011) E2=+0.023(se 0.019) E4=0.60 | recall fixed 0.269 vs 0.210 | FAR@fixed 0.046 vs 0.034
+   deg60    E1=+0.122(se 0.010) E2=+0.118(se 0.020) E4=0.03 | recall fixed 0.313 vs 0.191 | FAR@fixed 0.065 vs 0.065
+   deg75    E1=+0.210(se 0.013) E2=+0.173(se 0.014) E4=0.18 | recall fixed 0.440 vs 0.231 | FAR@fixed 0.103 vs 0.096
+-- fire_nano: rand minus base (seed means; n=5 vs 5)
+   identity E1=+0.060(se 0.012) E2=+0.060(se 0.012) E4=0.00 | recall fixed 0.583 vs 0.523 | FAR@fixed 0.120 vs 0.125
+   hflip    E1=+0.063(se 0.011) E2=+0.055(se 0.014) E4=0.12 | recall fixed 0.583 vs 0.520 | FAR@fixed 0.128 vs 0.121
+   vflip    E1=+0.390(se 0.010) E2=+0.203(se 0.022) E4=0.48 | recall fixed 0.614 vs 0.225 | FAR@fixed 0.217 vs 0.049
+   rot90    E1=+0.420(se 0.016) E2=+0.216(se 0.023) E4=0.48 | recall fixed 0.681 vs 0.261 | FAR@fixed 0.425 vs 0.109
+   rot180   E1=+0.390(se 0.011) E2=+0.200(se 0.022) E4=0.49 | recall fixed 0.616 vs 0.226 | FAR@fixed 0.221 vs 0.046
+   rot270   E1=+0.410(se 0.017) E2=+0.225(se 0.022) E4=0.45 | recall fixed 0.668 vs 0.258 | FAR@fixed 0.366 vs 0.114
+   degm75   E1=+0.520(se 0.009) E2=+0.141(se 0.020) E4=0.73 | recall fixed 0.751 vs 0.231 | FAR@fixed 0.634 vs 0.098
+   degm60   E1=+0.491(se 0.010) E2=+0.222(se 0.022) E4=0.55 | recall fixed 0.685 vs 0.194 | FAR@fixed 0.351 vs 0.069
+   degm45   E1=+0.511(se 0.016) E2=+0.004(se 0.021) E4=0.99 | recall fixed 0.720 vs 0.209 | FAR@fixed 0.605 vs 0.042
+   degm30   E1=+0.356(se 0.015) E2=+0.041(se 0.022) E4=0.88 | recall fixed 0.646 vs 0.291 | FAR@fixed 0.245 vs 0.039
+   degm15   E1=+0.292(se 0.013) E2=-0.100(se 0.029) E4=1.34 | recall fixed 0.727 vs 0.434 | FAR@fixed 0.557 vs 0.061
+   deg15    E1=+0.287(se 0.011) E2=-0.070(se 0.025) E4=1.24 | recall fixed 0.725 vs 0.438 | FAR@fixed 0.548 vs 0.073
+   deg30    E1=+0.351(se 0.017) E2=+0.074(se 0.017) E4=0.79 | recall fixed 0.645 vs 0.294 | FAR@fixed 0.234 vs 0.042
+   deg45    E1=+0.508(se 0.017) E2=+0.016(se 0.015) E4=0.97 | recall fixed 0.718 vs 0.210 | FAR@fixed 0.591 vs 0.034
+   deg60    E1=+0.498(se 0.007) E2=+0.194(se 0.015) E4=0.61 | recall fixed 0.689 vs 0.191 | FAR@fixed 0.387 vs 0.065
+   deg75    E1=+0.520(se 0.008) E2=+0.155(se 0.011) E4=0.70 | recall fixed 0.751 vs 0.231 | FAR@fixed 0.617 vs 0.096
+-- yolo11n: c4 minus base (seed means; n=3 vs 3)
+   identity E1=-0.012(se 0.008) E2=-0.012(se 0.008) E4=-0.00 | recall fixed 0.540 vs 0.553 | FAR@fixed 0.124 vs 0.131
+   hflip    E1=-0.005(se 0.009) E2=-0.003(se 0.016) E4=0.52 | recall fixed 0.543 vs 0.548 | FAR@fixed 0.122 vs 0.128
+   vflip    E1=+0.322(se 0.010) E2=+0.144(se 0.017) E4=0.55 | recall fixed 0.551 vs 0.228 | FAR@fixed 0.157 vs 0.044
+   rot90    E1=+0.287(se 0.013) E2=+0.168(se 0.011) E4=0.41 | recall fixed 0.561 vs 0.275 | FAR@fixed 0.195 vs 0.118
+   rot180   E1=+0.320(se 0.011) E2=+0.162(se 0.010) E4=0.49 | recall fixed 0.550 vs 0.231 | FAR@fixed 0.155 vs 0.049
+   rot270   E1=+0.291(se 0.010) E2=+0.152(se 0.021) E4=0.48 | recall fixed 0.557 vs 0.266 | FAR@fixed 0.200 vs 0.116
+   degm75   E1=+0.220(se 0.015) E2=+0.151(se 0.026) E4=0.31 | recall fixed 0.464 vs 0.244 | FAR@fixed 0.098 vs 0.093
+   degm60   E1=+0.137(se 0.010) E2=+0.130(se 0.017) E4=0.06 | recall fixed 0.342 vs 0.205 | FAR@fixed 0.053 vs 0.065
+   degm45   E1=+0.068(se 0.006) E2=+0.006(se 0.017) E4=0.91 | recall fixed 0.289 vs 0.222 | FAR@fixed 0.046 vs 0.036
+   degm30   E1=+0.022(se 0.005) E2=-0.021(se 0.011) E4=1.93 | recall fixed 0.323 vs 0.301 | FAR@fixed 0.038 vs 0.038
+   degm15   E1=+0.005(se 0.007) E2=-0.065(se 0.022) E4=14.85 | recall fixed 0.453 vs 0.448 | FAR@fixed 0.066 vs 0.054
+   deg15    E1=-0.004(se 0.010) E2=-0.034(se 0.015) E4=-7.69 | recall fixed 0.453 vs 0.457 | FAR@fixed 0.059 vs 0.062
+   deg30    E1=+0.013(se 0.010) E2=-0.013(se 0.011) E4=1.95 | recall fixed 0.326 vs 0.313 | FAR@fixed 0.033 vs 0.039
+   deg45    E1=+0.061(se 0.012) E2=+0.052(se 0.020) E4=0.16 | recall fixed 0.285 vs 0.224 | FAR@fixed 0.040 vs 0.039
+   deg60    E1=+0.131(se 0.012) E2=+0.124(se 0.012) E4=0.05 | recall fixed 0.333 vs 0.202 | FAR@fixed 0.051 vs 0.058
+   deg75    E1=+0.226(se 0.010) E2=+0.180(se 0.013) E4=0.20 | recall fixed 0.462 vs 0.236 | FAR@fixed 0.094 vs 0.087
+
+===== budget b = 0.2000 =====
+fire_nano  base  n=5  upright recall 0.610+-0.011  test FAR 0.176
+fire_nano  c4    n=5  upright recall 0.598+-0.019  test FAR 0.173
+fire_nano  rand  n=5  upright recall 0.627+-0.020  test FAR 0.180
+yolo11n    base  n=3  upright recall 0.624+-0.005  test FAR 0.182
+yolo11n    c4    n=3  upright recall 0.617+-0.003  test FAR 0.186
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity E1=-0.012(se 0.010) E2=-0.012(se 0.010) E4=-0.00 | recall fixed 0.598 vs 0.610 | FAR@fixed 0.173 vs 0.176
+   hflip    E1=-0.010(se 0.010) E2=+0.001(se 0.010) E4=1.15 | recall fixed 0.597 vs 0.607 | FAR@fixed 0.165 vs 0.182
+   vflip    E1=+0.316(se 0.009) E2=+0.163(se 0.013) E4=0.48 | recall fixed 0.606 vs 0.291 | FAR@fixed 0.210 vs 0.084
+   rot90    E1=+0.277(se 0.009) E2=+0.157(se 0.007) E4=0.43 | recall fixed 0.619 vs 0.341 | FAR@fixed 0.263 vs 0.164
+   rot180   E1=+0.315(se 0.009) E2=+0.150(se 0.012) E4=0.52 | recall fixed 0.606 vs 0.290 | FAR@fixed 0.212 vs 0.080
+   rot270   E1=+0.283(se 0.008) E2=+0.181(se 0.004) E4=0.36 | recall fixed 0.614 vs 0.332 | FAR@fixed 0.262 vs 0.173
+   degm75   E1=+0.213(se 0.016) E2=+0.149(se 0.014) E4=0.30 | recall fixed 0.515 vs 0.302 | FAR@fixed 0.159 vs 0.144
+   degm60   E1=+0.121(se 0.012) E2=+0.113(se 0.016) E4=0.07 | recall fixed 0.378 vs 0.256 | FAR@fixed 0.082 vs 0.100
+   degm45   E1=+0.051(se 0.012) E2=+0.022(se 0.015) E4=0.57 | recall fixed 0.327 vs 0.276 | FAR@fixed 0.065 vs 0.060
+   degm30   E1=+0.003(se 0.011) E2=-0.034(se 0.014) E4=13.14 | recall fixed 0.367 vs 0.364 | FAR@fixed 0.071 vs 0.059
+   degm15   E1=-0.021(se 0.013) E2=-0.058(se 0.008) E4=-1.73 | recall fixed 0.495 vs 0.516 | FAR@fixed 0.105 vs 0.093
+   deg15    E1=-0.017(se 0.014) E2=-0.037(se 0.008) E4=-1.20 | recall fixed 0.500 vs 0.516 | FAR@fixed 0.107 vs 0.106
+   deg30    E1=+0.002(se 0.012) E2=-0.018(se 0.013) E4=9.13 | recall fixed 0.371 vs 0.369 | FAR@fixed 0.062 vs 0.059
+   deg45    E1=+0.054(se 0.013) E2=+0.033(se 0.015) E4=0.38 | recall fixed 0.332 vs 0.278 | FAR@fixed 0.064 vs 0.052
+   deg60    E1=+0.120(se 0.012) E2=+0.110(se 0.016) E4=0.08 | recall fixed 0.376 vs 0.255 | FAR@fixed 0.088 vs 0.092
+   deg75    E1=+0.210(se 0.014) E2=+0.160(se 0.012) E4=0.24 | recall fixed 0.509 vs 0.300 | FAR@fixed 0.145 vs 0.133
+-- fire_nano: rand minus base (seed means; n=5 vs 5)
+   identity E1=+0.017(se 0.010) E2=+0.017(se 0.010) E4=0.00 | recall fixed 0.627 vs 0.610 | FAR@fixed 0.180 vs 0.176
+   hflip    E1=+0.021(se 0.012) E2=+0.012(se 0.014) E4=0.40 | recall fixed 0.628 vs 0.607 | FAR@fixed 0.189 vs 0.182
+   vflip    E1=+0.368(se 0.010) E2=+0.182(se 0.019) E4=0.51 | recall fixed 0.658 vs 0.291 | FAR@fixed 0.306 vs 0.084
+   rot90    E1=+0.380(se 0.013) E2=+0.190(se 0.019) E4=0.50 | recall fixed 0.721 vs 0.341 | FAR@fixed 0.550 vs 0.164
+   rot180   E1=+0.371(se 0.011) E2=+0.178(se 0.018) E4=0.52 | recall fixed 0.661 vs 0.290 | FAR@fixed 0.310 vs 0.080
+   rot270   E1=+0.374(se 0.015) E2=+0.212(se 0.020) E4=0.43 | recall fixed 0.706 vs 0.332 | FAR@fixed 0.478 vs 0.173
+   degm75   E1=+0.483(se 0.008) E2=+0.132(se 0.017) E4=0.73 | recall fixed 0.786 vs 0.302 | FAR@fixed 0.759 vs 0.144
+   degm60   E1=+0.465(se 0.010) E2=+0.190(se 0.022) E4=0.59 | recall fixed 0.722 vs 0.256 | FAR@fixed 0.467 vs 0.100
+   degm45   E1=+0.483(se 0.016) E2=-0.006(se 0.016) E4=1.01 | recall fixed 0.759 vs 0.276 | FAR@fixed 0.739 vs 0.060
+   degm30   E1=+0.322(se 0.017) E2=+0.019(se 0.018) E4=0.94 | recall fixed 0.686 vs 0.364 | FAR@fixed 0.346 vs 0.059
+   degm15   E1=+0.243(se 0.014) E2=-0.108(se 0.026) E4=1.44 | recall fixed 0.759 vs 0.516 | FAR@fixed 0.669 vs 0.093
+   deg15    E1=+0.242(se 0.012) E2=-0.092(se 0.020) E4=1.38 | recall fixed 0.759 vs 0.516 | FAR@fixed 0.671 vs 0.106
+   deg30    E1=+0.316(se 0.019) E2=+0.042(se 0.014) E4=0.87 | recall fixed 0.685 vs 0.369 | FAR@fixed 0.334 vs 0.059
+   deg45    E1=+0.479(se 0.016) E2=+0.004(se 0.017) E4=0.99 | recall fixed 0.757 vs 0.278 | FAR@fixed 0.725 vs 0.052
+   deg60    E1=+0.471(se 0.007) E2=+0.169(se 0.015) E4=0.64 | recall fixed 0.726 vs 0.255 | FAR@fixed 0.501 vs 0.092
+   deg75    E1=+0.484(se 0.007) E2=+0.135(se 0.012) E4=0.72 | recall fixed 0.783 vs 0.300 | FAR@fixed 0.743 vs 0.133
+-- yolo11n: c4 minus base (seed means; n=3 vs 3)
+   identity E1=-0.008(se 0.003) E2=-0.008(se 0.003) E4=-0.00 | recall fixed 0.617 vs 0.624 | FAR@fixed 0.186 vs 0.182
+   hflip    E1=-0.008(se 0.006) E2=-0.005(se 0.012) E4=0.41 | recall fixed 0.615 vs 0.623 | FAR@fixed 0.166 vs 0.178
+   vflip    E1=+0.338(se 0.004) E2=+0.161(se 0.016) E4=0.52 | recall fixed 0.623 vs 0.286 | FAR@fixed 0.218 vs 0.073
+   rot90    E1=+0.287(se 0.010) E2=+0.151(se 0.013) E4=0.47 | recall fixed 0.634 vs 0.347 | FAR@fixed 0.264 vs 0.173
+   rot180   E1=+0.340(se 0.004) E2=+0.166(se 0.010) E4=0.51 | recall fixed 0.625 vs 0.285 | FAR@fixed 0.210 vs 0.084
+   rot270   E1=+0.293(se 0.009) E2=+0.164(se 0.015) E4=0.44 | recall fixed 0.630 vs 0.337 | FAR@fixed 0.269 vs 0.168
+   degm75   E1=+0.225(se 0.011) E2=+0.146(se 0.022) E4=0.35 | recall fixed 0.527 vs 0.302 | FAR@fixed 0.142 vs 0.126
+   degm60   E1=+0.141(se 0.010) E2=+0.115(se 0.012) E4=0.18 | recall fixed 0.399 vs 0.258 | FAR@fixed 0.074 vs 0.085
+   degm45   E1=+0.063(se 0.006) E2=+0.012(se 0.010) E4=0.81 | recall fixed 0.346 vs 0.284 | FAR@fixed 0.063 vs 0.053
+   degm30   E1=+0.022(se 0.007) E2=-0.022(se 0.006) E4=1.97 | recall fixed 0.385 vs 0.363 | FAR@fixed 0.057 vs 0.049
+   degm15   E1=+0.002(se 0.009) E2=-0.056(se 0.017) E4=29.23 | recall fixed 0.518 vs 0.516 | FAR@fixed 0.094 vs 0.075
+   deg15    E1=-0.011(se 0.010) E2=-0.041(se 0.014) E4=-2.66 | recall fixed 0.513 vs 0.525 | FAR@fixed 0.086 vs 0.090
+   deg30    E1=+0.009(se 0.006) E2=-0.014(se 0.012) E4=2.52 | recall fixed 0.389 vs 0.380 | FAR@fixed 0.052 vs 0.054
+   deg45    E1=+0.057(se 0.008) E2=+0.035(se 0.017) E4=0.39 | recall fixed 0.343 vs 0.286 | FAR@fixed 0.056 vs 0.057
+   deg60    E1=+0.137(se 0.009) E2=+0.115(se 0.015) E4=0.16 | recall fixed 0.396 vs 0.259 | FAR@fixed 0.075 vs 0.078
+   deg75    E1=+0.235(se 0.008) E2=+0.165(se 0.015) E4=0.30 | recall fixed 0.531 vs 0.296 | FAR@fixed 0.137 vs 0.115
+
+===== paired hierarchical bootstrap (frames + seeds), b0, B=1000 =====
+fire_nano/c4/identity        E1 [-0.030,+0.036]  E2 [-0.030,+0.036]  E1-E2 [+0.000,+0.000]  E4 [0.00,0.00]  P(E2<E1)=0.000
+fire_nano/c4/hflip           E1 [-0.029,+0.035]  E2 [-0.019,+0.044]  E1-E2 [-0.036,+0.014]  E4 [-12.14,17.04]  P(E2<E1)=0.181
+fire_nano/c4/vflip           E1 [+0.276,+0.336]  E2 [+0.114,+0.198]  E1-E2 [+0.112,+0.188]  E4 [0.37,0.61]  P(E2<E1)=1.000
+fire_nano/c4/rot90           E1 [+0.249,+0.312]  E2 [+0.124,+0.203]  E1-E2 [+0.073,+0.157]  E4 [0.28,0.55]  P(E2<E1)=1.000
+fire_nano/c4/rot180          E1 [+0.273,+0.336]  E2 [+0.110,+0.192]  E1-E2 [+0.119,+0.191]  E4 [0.39,0.63]  P(E2<E1)=1.000
+fire_nano/c4/rot270          E1 [+0.251,+0.314]  E2 [+0.129,+0.196]  E1-E2 [+0.078,+0.159]  E4 [0.30,0.55]  P(E2<E1)=1.000
+fire_nano/c4/degm75          E1 [+0.179,+0.247]  E2 [+0.126,+0.197]  E1-E2 [+0.004,+0.096]  E4 [0.02,0.42]  P(E2<E1)=0.984
+fire_nano/c4/degm60          E1 [+0.094,+0.148]  E2 [+0.082,+0.155]  E1-E2 [-0.042,+0.046]  E4 [-0.42,0.35]  P(E2<E1)=0.541
+fire_nano/c4/degm45          E1 [+0.032,+0.085]  E2 [-0.028,+0.059]  E1-E2 [-0.009,+0.094]  E4 [-0.17,1.57]  P(E2<E1)=0.960
+fire_nano/c4/degm30          E1 [-0.009,+0.040]  E2 [-0.078,-0.001]  E1-E2 [+0.011,+0.101]  E4 [-19.64,27.22]  P(E2<E1)=0.994
+fire_nano/c4/degm15          E1 [-0.033,+0.027]  E2 [-0.105,-0.038]  E1-E2 [+0.034,+0.102]  E4 [-73.79,55.13]  P(E2<E1)=1.000
+fire_nano/c4/deg15           E1 [-0.035,+0.024]  E2 [-0.063,+0.013]  E1-E2 [-0.026,+0.066]  E4 [-28.09,36.40]  P(E2<E1)=0.812
+fire_nano/c4/deg30           E1 [-0.012,+0.042]  E2 [-0.044,+0.022]  E1-E2 [-0.012,+0.067]  E4 [-8.91,17.43]  P(E2<E1)=0.912
+fire_nano/c4/deg45           E1 [+0.032,+0.088]  E2 [-0.017,+0.061]  E1-E2 [-0.008,+0.083]  E4 [-0.23,1.31]  P(E2<E1)=0.937
+fire_nano/c4/deg60           E1 [+0.096,+0.151]  E2 [+0.080,+0.160]  E1-E2 [-0.045,+0.047]  E4 [-0.40,0.35]  P(E2<E1)=0.531
+fire_nano/c4/deg75           E1 [+0.180,+0.243]  E2 [+0.131,+0.212]  E1-E2 [-0.000,+0.078]  E4 [-0.00,0.36]  P(E2<E1)=0.972
+fire_nano/rand/identity      E1 [+0.022,+0.102]  E2 [+0.022,+0.102]  E1-E2 [+0.000,+0.000]  E4 [0.00,0.00]  P(E2<E1)=0.000
+fire_nano/rand/hflip         E1 [+0.026,+0.102]  E2 [+0.009,+0.096]  E1-E2 [-0.013,+0.035]  E4 [-0.25,0.67]  P(E2<E1)=0.826
+fire_nano/rand/vflip         E1 [+0.358,+0.425]  E2 [+0.157,+0.252]  E1-E2 [+0.143,+0.230]  E4 [0.37,0.59]  P(E2<E1)=1.000
+fire_nano/rand/rot90         E1 [+0.380,+0.461]  E2 [+0.165,+0.264]  E1-E2 [+0.143,+0.276]  E4 [0.36,0.62]  P(E2<E1)=1.000
+fire_nano/rand/rot180        E1 [+0.358,+0.425]  E2 [+0.154,+0.244]  E1-E2 [+0.150,+0.231]  E4 [0.39,0.60]  P(E2<E1)=1.000
+fire_nano/rand/rot270        E1 [+0.371,+0.452]  E2 [+0.171,+0.269]  E1-E2 [+0.132,+0.256]  E4 [0.34,0.59]  P(E2<E1)=1.000
+fire_nano/rand/degm75        E1 [+0.489,+0.550]  E2 [+0.097,+0.186]  E1-E2 [+0.321,+0.433]  E4 [0.64,0.81]  P(E2<E1)=1.000
+fire_nano/rand/degm60        E1 [+0.461,+0.520]  E2 [+0.177,+0.262]  E1-E2 [+0.214,+0.326]  E4 [0.46,0.65]  P(E2<E1)=1.000
+fire_nano/rand/degm45        E1 [+0.475,+0.553]  E2 [-0.042,+0.050]  E1-E2 [+0.448,+0.569]  E4 [0.90,1.08]  P(E2<E1)=1.000
+fire_nano/rand/degm30        E1 [+0.315,+0.394]  E2 [-0.002,+0.092]  E1-E2 [+0.242,+0.382]  E4 [0.73,1.01]  P(E2<E1)=1.000
+fire_nano/rand/degm15        E1 [+0.251,+0.330]  E2 [-0.149,-0.035]  E1-E2 [+0.308,+0.460]  E4 [1.12,1.50]  P(E2<E1)=1.000
+fire_nano/rand/deg15         E1 [+0.253,+0.323]  E2 [-0.122,-0.015]  E1-E2 [+0.286,+0.428]  E4 [1.05,1.43]  P(E2<E1)=1.000
+fire_nano/rand/deg30         E1 [+0.309,+0.392]  E2 [+0.036,+0.116]  E1-E2 [+0.212,+0.343]  E4 [0.65,0.90]  P(E2<E1)=1.000
+fire_nano/rand/deg45         E1 [+0.473,+0.549]  E2 [-0.028,+0.057]  E1-E2 [+0.436,+0.549]  E4 [0.89,1.06]  P(E2<E1)=1.000
+fire_nano/rand/deg60         E1 [+0.470,+0.526]  E2 [+0.155,+0.238]  E1-E2 [+0.248,+0.350]  E4 [0.52,0.69]  P(E2<E1)=1.000
+fire_nano/rand/deg75         E1 [+0.491,+0.549]  E2 [+0.119,+0.193]  E1-E2 [+0.320,+0.411]  E4 [0.62,0.77]  P(E2<E1)=1.000
+yolo11n/c4/identity          E1 [-0.046,+0.018]  E2 [-0.046,+0.018]  E1-E2 [+0.000,+0.000]  E4 [0.00,0.00]  P(E2<E1)=0.000
+yolo11n/c4/hflip             E1 [-0.039,+0.026]  E2 [-0.041,+0.044]  E1-E2 [-0.043,+0.024]  E4 [-18.43,11.26]  P(E2<E1)=0.298
+yolo11n/c4/vflip             E1 [+0.287,+0.351]  E2 [+0.102,+0.190]  E1-E2 [+0.130,+0.223]  E4 [0.41,0.68]  P(E2<E1)=1.000
+yolo11n/c4/rot90             E1 [+0.249,+0.321]  E2 [+0.126,+0.204]  E1-E2 [+0.074,+0.164]  E4 [0.28,0.55]  P(E2<E1)=1.000
+yolo11n/c4/rot180            E1 [+0.280,+0.347]  E2 [+0.126,+0.199]  E1-E2 [+0.116,+0.194]  E4 [0.38,0.59]  P(E2<E1)=1.000
+yolo11n/c4/rot270            E1 [+0.257,+0.321]  E2 [+0.106,+0.203]  E1-E2 [+0.087,+0.188]  E4 [0.31,0.63]  P(E2<E1)=1.000
+yolo11n/c4/degm75            E1 [+0.185,+0.252]  E2 [+0.099,+0.195]  E1-E2 [+0.010,+0.127]  E4 [0.05,0.55]  P(E2<E1)=0.992
+yolo11n/c4/degm60            E1 [+0.107,+0.163]  E2 [+0.087,+0.169]  E1-E2 [-0.050,+0.060]  E4 [-0.44,0.41]  P(E2<E1)=0.576
+yolo11n/c4/degm45            E1 [+0.041,+0.089]  E2 [-0.034,+0.046]  E1-E2 [+0.009,+0.108]  E4 [0.18,1.55]  P(E2<E1)=0.991
+yolo11n/c4/degm30            E1 [-0.005,+0.045]  E2 [-0.061,+0.011]  E1-E2 [+0.004,+0.082]  E4 [-8.92,13.07]  P(E2<E1)=0.983
+yolo11n/c4/degm15            E1 [-0.025,+0.032]  E2 [-0.108,-0.019]  E1-E2 [+0.019,+0.114]  E4 [-63.40,69.18]  P(E2<E1)=0.998
+yolo11n/c4/deg15             E1 [-0.036,+0.024]  E2 [-0.070,+0.004]  E1-E2 [-0.010,+0.062]  E4 [-29.48,29.94]  P(E2<E1)=0.914
+yolo11n/c4/deg30             E1 [-0.015,+0.041]  E2 [-0.043,+0.019]  E1-E2 [-0.022,+0.067]  E4 [-13.28,15.15]  P(E2<E1)=0.849
+yolo11n/c4/deg45             E1 [+0.032,+0.091]  E2 [+0.008,+0.091]  E1-E2 [-0.047,+0.064]  E4 [-1.22,0.88]  P(E2<E1)=0.623
+yolo11n/c4/deg60             E1 [+0.102,+0.161]  E2 [+0.092,+0.158]  E1-E2 [-0.035,+0.045]  E4 [-0.33,0.31]  P(E2<E1)=0.598
+yolo11n/c4/deg75             E1 [+0.196,+0.255]  E2 [+0.137,+0.217]  E1-E2 [+0.009,+0.087]  E4 [0.04,0.37]  P(E2<E1)=0.991
+
+DECISION RULE: REPLICATES  {'rot90': np.True_, 'rot180': np.True_, 'rot270': np.True_}

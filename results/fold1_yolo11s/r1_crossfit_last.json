@@ -1,0 +1,747 @@
+{
+ "targets": [
+  0.01,
+  0.02,
+  0.03,
+  0.04,
+  0.05,
+  0.1,
+  0.1375
+ ],
+ "groups": {
+  "yolo11s/base": [
+   "yolo11s_base_s0",
+   "yolo11s_base_s1",
+   "yolo11s_base_s2"
+  ],
+  "yolo11s/c4": [
+   "yolo11s_c4_s0",
+   "yolo11s_c4_s1",
+   "yolo11s_c4_s2"
+  ]
+ },
+ "contrasts": [
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "identity",
+   "target": 0.01,
+   "diff": 0.016435650555234632,
+   "recall_arm": 0.21885583156813668,
+   "recall_base": 0.20242018101290205,
+   "far_arm": 0.010024886086915565,
+   "far_base": 0.009969105988753637
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "identity",
+   "target": 0.02,
+   "diff": 0.023377046023493275,
+   "recall_arm": 0.29375820014121606,
+   "recall_base": 0.2703811541177228,
+   "far_arm": 0.01998200806761353,
+   "far_base": 0.019953151523473506
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "identity",
+   "target": 0.03,
+   "diff": 0.0172416072918673,
+   "recall_arm": 0.3442493741575198,
+   "recall_base": 0.3270077668656525,
+   "far_arm": 0.029935725425188173,
+   "far_base": 0.029940529044934407
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "identity",
+   "target": 0.04,
+   "diff": 0.021364464984915177,
+   "recall_arm": 0.3886477309198277,
+   "recall_base": 0.3672832659349125,
+   "far_arm": 0.03986930724791695,
+   "far_base": 0.03991925487675363
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "identity",
+   "target": 0.05,
+   "diff": 0.029958662301816208,
+   "recall_arm": 0.4323878297708452,
+   "recall_base": 0.402429167469029,
+   "far_arm": 0.049819140383241485,
+   "far_base": 0.049785595309878784
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "identity",
+   "target": 0.1,
+   "diff": 0.009435072854483528,
+   "recall_arm": 0.5440487194300017,
+   "recall_base": 0.5346136465755181,
+   "far_arm": 0.09967252699652207,
+   "far_base": 0.09965421201465462
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "identity",
+   "target": 0.1375,
+   "diff": 0.007656332242120256,
+   "recall_arm": 0.5948196931767117,
+   "recall_base": 0.5871633609345914,
+   "far_arm": 0.13658616830811623,
+   "far_base": 0.1364492663062045
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot90",
+   "target": 0.01,
+   "diff": 0.10100699659798426,
+   "recall_arm": 0.15343224853970075,
+   "recall_base": 0.05242525194171649,
+   "far_arm": 0.009900225802963698,
+   "far_base": 0.010044880992418617
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot90",
+   "target": 0.02,
+   "diff": 0.13359220745875827,
+   "recall_arm": 0.22223981000064152,
+   "recall_base": 0.08864760254188327,
+   "far_arm": 0.019911143482393805,
+   "far_base": 0.019960432408695408
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot90",
+   "target": 0.03,
+   "diff": 0.16715707041530287,
+   "recall_arm": 0.2899894730085374,
+   "recall_base": 0.12283240259323454,
+   "far_arm": 0.029972254228664643,
+   "far_base": 0.02986729863635973
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot90",
+   "target": 0.04,
+   "diff": 0.19123531677257846,
+   "recall_arm": 0.3393272995699339,
+   "recall_base": 0.14809198279735544,
+   "far_arm": 0.03986480810396485,
+   "far_base": 0.03987196394847393
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot90",
+   "target": 0.05,
+   "diff": 0.2086159573785223,
+   "recall_arm": 0.379075229475576,
+   "recall_base": 0.1704592720970537,
+   "far_arm": 0.049821275693876454,
+   "far_base": 0.049852342838417545
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot90",
+   "target": 0.1,
+   "diff": 0.23863893703061823,
+   "recall_arm": 0.5057896527376599,
+   "recall_base": 0.26715071570704163,
+   "far_arm": 0.09958801274154916,
+   "far_base": 0.09965081966343152
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot90",
+   "target": 0.1375,
+   "diff": 0.23381898709801613,
+   "recall_arm": 0.5616929841453234,
+   "recall_base": 0.3278739970473073,
+   "far_arm": 0.13651687983288988,
+   "far_base": 0.1365087094007399
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot180",
+   "target": 0.01,
+   "diff": 0.06249707940175882,
+   "recall_arm": 0.17555003530393473,
+   "recall_base": 0.11305295590217591,
+   "far_arm": 0.009964401207554983,
+   "far_base": 0.009956231438750941
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot180",
+   "target": 0.02,
+   "diff": 0.10422594518261766,
+   "recall_arm": 0.2504454072790296,
+   "recall_base": 0.14621946209641193,
+   "far_arm": 0.019941881275667334,
+   "far_base": 0.01997884059066979
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot180",
+   "target": 0.03,
+   "diff": 0.1346411194556775,
+   "recall_arm": 0.30988054432248546,
+   "recall_base": 0.17523942486680796,
+   "far_arm": 0.02988896550534691,
+   "far_base": 0.029893438447133647
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot180",
+   "target": 0.04,
+   "diff": 0.16339161692021315,
+   "recall_arm": 0.3645327684703767,
+   "recall_base": 0.20114115155016354,
+   "far_arm": 0.039802170335301486,
+   "far_base": 0.039936700875417654
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot180",
+   "target": 0.05,
+   "diff": 0.18080377431157327,
+   "recall_arm": 0.4040018614801977,
+   "recall_base": 0.2231980871686244,
+   "far_arm": 0.04977921524846619,
+   "far_base": 0.04982533702949704
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot180",
+   "target": 0.1,
+   "diff": 0.21296013864818025,
+   "recall_arm": 0.5227843250529561,
+   "recall_base": 0.3098241864047759,
+   "far_arm": 0.09964318421979573,
+   "far_base": 0.09967367823343015
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot180",
+   "target": 0.1375,
+   "diff": 0.21663200462160603,
+   "recall_arm": 0.5728810578342641,
+   "recall_base": 0.3562490532126581,
+   "far_arm": 0.13654456623476216,
+   "far_base": 0.13663824892587714
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot270",
+   "target": 0.01,
+   "diff": 0.10674581166955505,
+   "recall_arm": 0.1578935746838692,
+   "recall_base": 0.051147763014314146,
+   "far_arm": 0.009969363035311894,
+   "far_base": 0.009935757929140055
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot270",
+   "target": 0.02,
+   "diff": 0.13079664933564428,
+   "recall_arm": 0.21689980101418585,
+   "recall_base": 0.08610315167854156,
+   "far_arm": 0.019812464137859215,
+   "far_base": 0.019937007009576724
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot270",
+   "target": 0.03,
+   "diff": 0.1519021760061623,
+   "recall_arm": 0.2655533731304964,
+   "recall_base": 0.11365119712433407,
+   "far_arm": 0.029834447422867786,
+   "far_base": 0.029890715411980972
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot270",
+   "target": 0.04,
+   "diff": 0.17004993902047635,
+   "recall_arm": 0.30888041594454085,
+   "recall_base": 0.1388304769240645,
+   "far_arm": 0.039845791302075155,
+   "far_base": 0.039951183044346694
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot270",
+   "target": 0.05,
+   "diff": 0.18067424096540208,
+   "recall_arm": 0.3458980037229602,
+   "recall_base": 0.16522376275755812,
+   "far_arm": 0.04987345813524167,
+   "far_base": 0.04984734684834389
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot270",
+   "target": 0.1,
+   "diff": 0.22122620193850706,
+   "recall_arm": 0.4853737723859041,
+   "recall_base": 0.26414757044739706,
+   "far_arm": 0.09959037458482833,
+   "far_base": 0.09972011245040661
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "view",
+   "view": "rot270",
+   "target": 0.1375,
+   "diff": 0.21959349123820532,
+   "recall_arm": 0.5417331022530328,
+   "recall_base": 0.3221396110148275,
+   "far_arm": 0.13650071309690362,
+   "far_base": 0.13654008798620773
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "identity",
+   "target": 0.01,
+   "diff": 0.016193850696450546,
+   "recall_arm": 0.21888144296809833,
+   "recall_base": 0.2026875922716478,
+   "far_arm": 0.01001725362833654,
+   "far_base": 0.010032849886800012
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "identity",
+   "target": 0.02,
+   "diff": 0.022943385326400945,
+   "recall_arm": 0.29336202580396714,
+   "recall_base": 0.2704186404775662,
+   "far_arm": 0.01986835600981485,
+   "far_base": 0.0199682728262319
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "identity",
+   "target": 0.03,
+   "diff": 0.017231016111432185,
+   "recall_arm": 0.3441670838949869,
+   "recall_base": 0.3269360677835547,
+   "far_arm": 0.029844714028241303,
+   "far_base": 0.029946982406075198
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "identity",
+   "target": 0.04,
+   "diff": 0.021048398485139674,
+   "recall_arm": 0.3882646511329348,
+   "recall_base": 0.3672162526477951,
+   "far_arm": 0.03979646655509187,
+   "far_base": 0.03981298055268658
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "identity",
+   "target": 0.05,
+   "diff": 0.03029918480005067,
+   "recall_arm": 0.43272649078888215,
+   "recall_base": 0.4024273059888315,
+   "far_arm": 0.049906902048346004,
+   "far_base": 0.049786407577002846
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "identity",
+   "target": 0.1,
+   "diff": 0.009433917452981166,
+   "recall_arm": 0.5439691892932791,
+   "recall_base": 0.5345352718402979,
+   "far_arm": 0.09959981134440987,
+   "far_base": 0.09964752515573709
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "identity",
+   "target": 0.1375,
+   "diff": 0.00750285640926851,
+   "recall_arm": 0.5947094165222419,
+   "recall_base": 0.5872065601129733,
+   "far_arm": 0.13650083017746498,
+   "far_base": 0.13653466911308657
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot90",
+   "target": 0.01,
+   "diff": 0.1681707426664101,
+   "recall_arm": 0.22782688234161388,
+   "recall_base": 0.05965613967520378,
+   "far_arm": 0.019037363624363098,
+   "far_base": 0.01213138561693497
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot90",
+   "target": 0.02,
+   "diff": 0.21438417099942225,
+   "recall_arm": 0.3047284806470248,
+   "recall_base": 0.09034430964760254,
+   "far_arm": 0.03257198265482993,
+   "far_base": 0.019926937749625374
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot90",
+   "target": 0.03,
+   "diff": 0.23892053405224983,
+   "recall_arm": 0.3572859618717505,
+   "recall_base": 0.11836542781950066,
+   "far_arm": 0.044524783931638195,
+   "far_base": 0.027878123779028846
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot90",
+   "target": 0.04,
+   "diff": 0.26134315424610066,
+   "recall_arm": 0.4009650811990501,
+   "recall_base": 0.13962192695294945,
+   "far_arm": 0.05654559541601412,
+   "far_base": 0.03634891765156958
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot90",
+   "target": 0.05,
+   "diff": 0.2859463380191282,
+   "recall_arm": 0.44595429745169773,
+   "recall_base": 0.1600079594325695,
+   "far_arm": 0.07166224049076984,
+   "far_base": 0.0448277147930792
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot90",
+   "target": 0.1,
+   "diff": 0.3072351242056622,
+   "recall_arm": 0.5679535913730027,
+   "recall_base": 0.26071846716734054,
+   "far_arm": 0.14169539385834515,
+   "far_base": 0.09555382289591634
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot90",
+   "target": 0.1375,
+   "diff": 0.30693382116952256,
+   "recall_arm": 0.6178446626869499,
+   "recall_base": 0.31091084151742737,
+   "far_arm": 0.19353923691334507,
+   "far_base": 0.12653034210741035
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot180",
+   "target": 0.01,
+   "diff": 0.16265806534437405,
+   "recall_arm": 0.2185401502021953,
+   "recall_base": 0.05588208485782125,
+   "far_arm": 0.01580987708862766,
+   "far_base": 0.0020282737947169816
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot180",
+   "target": 0.02,
+   "diff": 0.21614699274664623,
+   "recall_arm": 0.29623563771744027,
+   "recall_base": 0.08008864497079404,
+   "far_arm": 0.028709046181482182,
+   "far_base": 0.004039925466448294
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot180",
+   "target": 0.03,
+   "diff": 0.24704955388664251,
+   "recall_arm": 0.3495647345785997,
+   "recall_base": 0.1025151806919572,
+   "far_arm": 0.038194363682074205,
+   "far_base": 0.007610989718801016
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot180",
+   "target": 0.04,
+   "diff": 0.2761848642403234,
+   "recall_arm": 0.394549136658322,
+   "recall_base": 0.11836427241799856,
+   "far_arm": 0.04746857564366117,
+   "far_base": 0.011265503555866002
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot180",
+   "target": 0.05,
+   "diff": 0.30660819051287,
+   "recall_arm": 0.4391539251556584,
+   "recall_base": 0.13254573464278832,
+   "far_arm": 0.06105128924603436,
+   "far_base": 0.015485599090950689
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot180",
+   "target": 0.1,
+   "diff": 0.3506710315167849,
+   "recall_arm": 0.5546893253739006,
+   "recall_base": 0.20401829385711565,
+   "far_arm": 0.1224161281955863,
+   "far_base": 0.04028124110701825
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot180",
+   "target": 0.1375,
+   "diff": 0.3600249053212655,
+   "recall_arm": 0.6026979266961935,
+   "recall_base": 0.24267302137492797,
+   "far_arm": 0.1634554201666458,
+   "far_base": 0.06007910765375197
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot270",
+   "target": 0.01,
+   "diff": 0.17009050645099152,
+   "recall_arm": 0.22902188843956592,
+   "recall_base": 0.058931381988574394,
+   "far_arm": 0.02416314529465496,
+   "far_base": 0.012462124935904205
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot270",
+   "target": 0.02,
+   "diff": 0.21884036202580393,
+   "recall_arm": 0.3061528339431285,
+   "recall_base": 0.08731247191732454,
+   "far_arm": 0.04130026951746226,
+   "far_base": 0.02035537830951589
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot270",
+   "target": 0.03,
+   "diff": 0.24840888375377101,
+   "recall_arm": 0.3609931317799601,
+   "recall_base": 0.11258424802618909,
+   "far_arm": 0.05241745555084581,
+   "far_base": 0.029020069531923192
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot270",
+   "target": 0.04,
+   "diff": 0.26874016303998954,
+   "recall_arm": 0.4040887091597662,
+   "recall_base": 0.13534854611977665,
+   "far_arm": 0.06655370913208479,
+   "far_base": 0.03849570881500541
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot270",
+   "target": 0.05,
+   "diff": 0.292220745875859,
+   "recall_arm": 0.4474292316580015,
+   "recall_base": 0.15520848578214255,
+   "far_arm": 0.08338385740980658,
+   "far_base": 0.04665630089107264
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot270",
+   "target": 0.1,
+   "diff": 0.31465517684061933,
+   "recall_arm": 0.5670682328775919,
+   "recall_base": 0.25241305603697256,
+   "far_arm": 0.1535841394645073,
+   "far_base": 0.09182806901982016
+  },
+  {
+   "arch": "yolo11s",
+   "arm": "c4",
+   "policy": "upright",
+   "view": "rot270",
+   "target": 0.1375,
+   "diff": 0.3170831889081455,
+   "recall_arm": 0.6179797804737145,
+   "recall_base": 0.30089659156556897,
+   "far_arm": 0.19819461011509712,
+   "far_base": 0.12269291261279369
+  }
+ ],
+ "bootstrap": {
+  "yolo11s/c4/rot180/upright/13.75": [
+   0.32489379504325305,
+   0.3935876356380693
+  ],
+  "yolo11s/c4/rot180/upright/low1-5": [
+   0.1844059486834161,
+   0.29117955746664426
+  ],
+  "yolo11s/c4/rot180/view/13.75": [
+   0.17435654072061646,
+   0.2575626950381653
+  ],
+  "yolo11s/c4/rot180/view/low1-5": [
+   0.07535339512416463,
+   0.18006192872037588
+  ],
+  "yolo11s/c4/rot270/upright/13.75": [
+   0.28105995234406417,
+   0.3462816355624095
+  ],
+  "yolo11s/c4/rot270/upright/low1-5": [
+   0.1850476734019473,
+   0.28460029364790107
+  ],
+  "yolo11s/c4/rot270/view/13.75": [
+   0.15992339238488784,
+   0.2819820561687153
+  ],
+  "yolo11s/c4/rot270/view/low1-5": [
+   0.08985502068279864,
+   0.2043542728350253
+  ],
+  "yolo11s/c4/rot90/upright/13.75": [
+   0.2715099179793403,
+   0.33751027001553047
+  ],
+  "yolo11s/c4/rot90/upright/low1-5": [
+   0.18019187610720555,
+   0.2802544121502194
+  ],
+  "yolo11s/c4/rot90/view/13.75": [
+   0.17048351338599352,
+   0.2910893138640165
+  ],
+  "yolo11s/c4/rot90/view/low1-5": [
+   0.10517096039136396,
+   0.2143261996864439
+  ]
+ }
+}

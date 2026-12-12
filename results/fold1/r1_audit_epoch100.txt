@@ -1,0 +1,68 @@
+
+===== budget b = 0.0100 =====
+fire_nano  base  n=5  upright recall 0.130+-0.028  test FAR 0.008
+fire_nano  c4    n=5  upright recall 0.148+-0.023  test FAR 0.010
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity E1=+0.017(se 0.016) E2=+0.017(se 0.016) E4=0.00 | recall fixed 0.148 vs 0.130 | FAR@fixed 0.010 vs 0.008
+   hflip    E1=+0.020(se 0.016) E2=+0.007(se 0.018) E4=0.64 | recall fixed 0.149 vs 0.129 | FAR@fixed 0.012 vs 0.008
+   vflip    E1=+0.110(se 0.012) E2=+0.045(se 0.012) E4=0.59 | recall fixed 0.152 vs 0.042 | FAR@fixed 0.018 vs 0.001
+   rot90    E1=+0.114(se 0.014) E2=+0.071(se 0.005) E4=0.38 | recall fixed 0.155 vs 0.041 | FAR@fixed 0.023 vs 0.012
+   rot180   E1=+0.112(se 0.012) E2=+0.053(se 0.016) E4=0.53 | recall fixed 0.153 vs 0.041 | FAR@fixed 0.019 vs 0.001
+   rot270   E1=+0.112(se 0.012) E2=+0.080(se 0.013) E4=0.28 | recall fixed 0.154 vs 0.042 | FAR@fixed 0.020 vs 0.011
+
+===== budget b = 0.0200 =====
+fire_nano  base  n=5  upright recall 0.167+-0.025  test FAR 0.018
+fire_nano  c4    n=5  upright recall 0.186+-0.019  test FAR 0.021
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity E1=+0.019(se 0.014) E2=+0.019(se 0.014) E4=0.00 | recall fixed 0.186 vs 0.167 | FAR@fixed 0.021 vs 0.018
+   hflip    E1=+0.022(se 0.014) E2=+0.018(se 0.014) E4=0.16 | recall fixed 0.186 vs 0.165 | FAR@fixed 0.019 vs 0.019
+   vflip    E1=+0.134(se 0.011) E2=+0.063(se 0.019) E4=0.53 | recall fixed 0.193 vs 0.058 | FAR@fixed 0.027 vs 0.004
+   rot90    E1=+0.135(se 0.012) E2=+0.082(se 0.014) E4=0.39 | recall fixed 0.194 vs 0.059 | FAR@fixed 0.032 vs 0.017
+   rot180   E1=+0.137(se 0.011) E2=+0.066(se 0.011) E4=0.52 | recall fixed 0.195 vs 0.057 | FAR@fixed 0.027 vs 0.003
+   rot270   E1=+0.136(se 0.011) E2=+0.096(se 0.016) E4=0.30 | recall fixed 0.194 vs 0.058 | FAR@fixed 0.031 vs 0.017
+
+===== budget b = 0.0500 =====
+fire_nano  base  n=5  upright recall 0.266+-0.035  test FAR 0.043
+fire_nano  c4    n=5  upright recall 0.300+-0.019  test FAR 0.047
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity E1=+0.034(se 0.018) E2=+0.034(se 0.018) E4=0.00 | recall fixed 0.300 vs 0.266 | FAR@fixed 0.047 vs 0.043
+   hflip    E1=+0.034(se 0.019) E2=+0.031(se 0.012) E4=0.10 | recall fixed 0.299 vs 0.265 | FAR@fixed 0.048 vs 0.043
+   vflip    E1=+0.201(se 0.012) E2=+0.106(se 0.014) E4=0.48 | recall fixed 0.306 vs 0.105 | FAR@fixed 0.059 vs 0.012
+   rot90    E1=+0.200(se 0.014) E2=+0.125(se 0.015) E4=0.38 | recall fixed 0.309 vs 0.109 | FAR@fixed 0.072 vs 0.040
+   rot180   E1=+0.199(se 0.012) E2=+0.104(se 0.008) E4=0.48 | recall fixed 0.303 vs 0.104 | FAR@fixed 0.060 vs 0.012
+   rot270   E1=+0.203(se 0.013) E2=+0.145(se 0.012) E4=0.28 | recall fixed 0.309 vs 0.106 | FAR@fixed 0.074 vs 0.048
+
+===== budget b = 0.1000 =====
+fire_nano  base  n=5  upright recall 0.388+-0.022  test FAR 0.090
+fire_nano  c4    n=5  upright recall 0.408+-0.020  test FAR 0.094
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity E1=+0.020(se 0.013) E2=+0.020(se 0.013) E4=0.00 | recall fixed 0.408 vs 0.388 | FAR@fixed 0.094 vs 0.090
+   hflip    E1=+0.021(se 0.014) E2=+0.038(se 0.012) E4=-0.82 | recall fixed 0.406 vs 0.385 | FAR@fixed 0.092 vs 0.087
+   vflip    E1=+0.251(se 0.010) E2=+0.150(se 0.011) E4=0.40 | recall fixed 0.416 vs 0.165 | FAR@fixed 0.112 vs 0.032
+   rot90    E1=+0.243(se 0.011) E2=+0.163(se 0.012) E4=0.33 | recall fixed 0.419 vs 0.176 | FAR@fixed 0.146 vs 0.085
+   rot180   E1=+0.246(se 0.011) E2=+0.135(se 0.010) E4=0.45 | recall fixed 0.411 vs 0.165 | FAR@fixed 0.112 vs 0.033
+   rot270   E1=+0.243(se 0.011) E2=+0.176(se 0.012) E4=0.27 | recall fixed 0.417 vs 0.174 | FAR@fixed 0.134 vs 0.093
+
+===== budget b = 0.1375 =====
+fire_nano  base  n=5  upright recall 0.461+-0.017  test FAR 0.123
+fire_nano  c4    n=5  upright recall 0.462+-0.015  test FAR 0.125
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity E1=+0.002(se 0.010) E2=+0.002(se 0.010) E4=0.00 | recall fixed 0.462 vs 0.461 | FAR@fixed 0.125 vs 0.123
+   hflip    E1=+0.003(se 0.010) E2=+0.013(se 0.008) E4=-3.60 | recall fixed 0.459 vs 0.456 | FAR@fixed 0.119 vs 0.120
+   vflip    E1=+0.260(se 0.009) E2=+0.155(se 0.009) E4=0.40 | recall fixed 0.468 vs 0.209 | FAR@fixed 0.150 vs 0.049
+   rot90    E1=+0.251(se 0.010) E2=+0.174(se 0.013) E4=0.31 | recall fixed 0.474 vs 0.223 | FAR@fixed 0.187 vs 0.115
+   rot180   E1=+0.261(se 0.009) E2=+0.141(se 0.011) E4=0.46 | recall fixed 0.466 vs 0.205 | FAR@fixed 0.148 vs 0.051
+   rot270   E1=+0.251(se 0.010) E2=+0.172(se 0.010) E4=0.32 | recall fixed 0.471 vs 0.219 | FAR@fixed 0.176 vs 0.125
+
+===== budget b = 0.2000 =====
+fire_nano  base  n=5  upright recall 0.551+-0.010  test FAR 0.177
+fire_nano  c4    n=5  upright recall 0.535+-0.009  test FAR 0.180
+-- fire_nano: c4 minus base (seed means; n=5 vs 5)
+   identity E1=-0.016(se 0.006) E2=-0.016(se 0.006) E4=-0.00 | recall fixed 0.535 vs 0.551 | FAR@fixed 0.180 vs 0.177
+   hflip    E1=-0.012(se 0.008) E2=+0.004(se 0.009) E4=1.30 | recall fixed 0.533 vs 0.545 | FAR@fixed 0.174 vs 0.174
+   vflip    E1=+0.275(se 0.006) E2=+0.149(se 0.008) E4=0.46 | recall fixed 0.542 vs 0.266 | FAR@fixed 0.211 vs 0.087
+   rot90    E1=+0.257(se 0.008) E2=+0.167(se 0.012) E4=0.35 | recall fixed 0.552 vs 0.294 | FAR@fixed 0.260 vs 0.174
+   rot180   E1=+0.272(se 0.007) E2=+0.144(se 0.013) E4=0.47 | recall fixed 0.539 vs 0.268 | FAR@fixed 0.213 vs 0.086
+   rot270   E1=+0.260(se 0.007) E2=+0.162(se 0.011) E4=0.38 | recall fixed 0.549 vs 0.289 | FAR@fixed 0.248 vs 0.180
+
+DECISION RULE: REPLICATES  {'rot90': np.True_, 'rot180': np.True_, 'rot270': np.True_}

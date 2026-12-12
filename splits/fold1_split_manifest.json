@@ -1,0 +1,3242 @@
+{
+ "rule": {
+  "phash": "DCT 32x32 -> 8x8, median of AC terms, D4 alignments of test frame",
+  "hamming_max": 14,
+  "luma_corr_min": 0.95,
+  "thumb": 32
+ },
+ "inputs": {
+  "train": 29716,
+  "val": 1564,
+  "test": 4306
+ },
+ "kept": {
+  "train": 29361,
+  "val": 1538
+ },
+ "removed_counts": {
+  "train/exact_sha_test": 163,
+  "train/near_dup_test": 192,
+  "val/exact_sha_test": 4,
+  "val/exact_sha_train_val": 13,
+  "val/near_dup_test": 9
+ },
+ "test_frames_with_exact_copy_in_trainval": 167,
+ "test_frames_with_near_dup_in_trainval": 108,
+ "list_sha256": {
+  "train": "31d6f4cb15dd68c8638cc62b75c32a8189a61e368e9afc8965acf6f4f47a9973",
+  "val": "2288ece254b9a2cfa255d2ee54d256061674e0eccbbc7281bac536bf875eee09"
+ },
+ "removed": [
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV015921.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10778.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004503.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11105.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015548.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11344.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV014916.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10880.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9708
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023221.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01147.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9776
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV012272.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10966.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016916.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11156.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.997
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006195.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11474.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV023147.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09448.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9979
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV015469.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10495.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023321.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9888
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_cabanelle-244_2024-01-08T15-18-32.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/AoF07004.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9532
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015913.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10445.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV014027.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11057.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9569
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV019737.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10540.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006334.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11614.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023134.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01115.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9997
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023110.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01112.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.9798
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014903.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10853.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 0.9691
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV005863.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09973.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 0.9978
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016357.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11699.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_ferion-142_2024-01-10T14-38-32.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/AoF07224.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9552
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV016708.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10805.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV004160.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11555.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV005883.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11020.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017484.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10959.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015220.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10987.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV015276.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11608.jpg",
+   "align": "rot0_flip",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017735.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10735.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005933.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11117.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9999
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006500.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11033.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016114.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11295.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-28-35.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9549
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015338.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10676.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006147.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11549.jpg",
+   "align": "rot0_flip",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023082.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01111.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.955
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004144.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11230.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV007794.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10492.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9999
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023122.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01113.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9937
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004342.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11751.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-200_2024-01-22T11-36-12.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09548.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9573
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023080.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01111.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9714
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005956.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11453.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023075.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01111.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9825
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016812.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10698.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023106.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01112.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.9814
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023132.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01115.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.989
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV016974.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10694.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023313.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.993
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023144.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09448.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9985
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023317.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9941
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017414.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10943.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9713
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-25-05.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9537
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017806.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10909.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV004302.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11198.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 0.9984
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023099.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01111.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9963
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-03-17T15-27-25.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11146.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.963
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV016809.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10713.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_ferion-142_2024-01-10T14-39-33.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/AoF07224.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9552
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023113.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01113.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9797
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV015482.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10904.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005904.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11115.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9619
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-290_2024-01-05T10-30-16.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09562.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9521
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV004298.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11465.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 0.9956
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV004558.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11206.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9938
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005600.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11747.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV003971.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01319.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV017726.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10725.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV015861.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10948.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV012475.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10519.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017315.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11662.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006532.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11310.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004461.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11399.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV005117.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11094.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004334.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11253.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV017695.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10548.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-160_2024-01-31T09-41-14.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01256.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9574
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015546.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11484.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV006565.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09973.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9936
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015711.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10720.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005214.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11366.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV005355.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11198.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 0.9969
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023173.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01146.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9875
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV009285.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10438.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_ferion-142_2024-02-25T09-52-43.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09494.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9514
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023320.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9921
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017858.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11425.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015483.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10458.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV015976.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10712.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV015402.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10638.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV006266.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11475.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/neitherFireNorSmoke_CV002119.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10789.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006495.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11516.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023117.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01113.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.9863
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023225.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01147.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9884
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023077.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01111.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9768
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-31-35.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9552
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV004165.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09974.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 0.9893
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-200_2024-01-22T11-35-35.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09548.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9561
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_ferion-142_2024-01-10T14-38-02.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/AoF07224.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9549
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015465.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11757.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016134.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10938.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9856
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/neitherFireNorSmoke_CV024239.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01315.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017693.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11425.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.986
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-27-42.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9548
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-160_2024-01-31T09-38-15.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01256.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9571
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016866.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11202.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015349.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10907.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV006032.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11602.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017236.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10871.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006488.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11082.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9601
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014845.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10943.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.982
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004411.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10981.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016485.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10943.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015792.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11457.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005917.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11316.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV019770.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11759.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006443.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11211.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005686.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11016.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015435.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10598.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017338.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10897.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-160_2024-01-31T09-44-15.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01256.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9567
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV015986.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10791.jpg",
+   "align": "rot0_flip",
+   "hamming": 2,
+   "corr": 0.9556
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV014935.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10891.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9656
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV001319.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01317.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-01-22T09-32-24.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11146.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9597
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV002049.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01330.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/neitherFireNorSmoke_CV016247.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01287.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV016054.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11619.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023105.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01111.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9798
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016009.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11304.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016173.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10863.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004106.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11564.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV005960.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11403.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023108.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01112.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9882
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV017394.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10960.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017218.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10873.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9999
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV007355.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01320.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV016078.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10950.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9827
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015304.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10541.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV006232.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11394.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV005852.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11318.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-01-22T09-31-54.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/AoF07130.jpg",
+   "align": "rot0_flip",
+   "hamming": 12,
+   "corr": 0.9544
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005995.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11142.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9788
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017671.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11171.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004154.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10802.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV023091.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01110.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.9844
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV014799.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10868.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016035.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10449.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005395.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11535.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015324.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11371.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-160_2024-02-28T12-02-21.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01114.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9563
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV015634.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11052.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014737.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10670.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV014821.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10793.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004430.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11213.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9988
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV015716.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10501.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-24-43.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9539
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV023100.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01111.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 0.9969
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004957.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11565.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-33-05.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9552
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016415.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11271.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005137.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11081.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9996
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023103.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01111.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9953
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014689.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11317.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017449.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11730.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023312.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9895
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004164.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11348.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016557.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10594.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004096.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11119.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005097.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11073.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017624.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10741.jpg",
+   "align": "rot0_flip",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV019722.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10493.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV016854.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10549.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015694.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10477.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017715.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10664.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005578.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11463.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9856
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005032.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10994.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014793.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10436.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-25-19.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.954
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023151.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09448.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9878
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV019892.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10941.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9535
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV014144.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09904.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9562
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005225.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11766.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_ferion-142_2024-01-08T14-05-16.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/AoF07224.jpg",
+   "align": "rot0_flip",
+   "hamming": 12,
+   "corr": 0.9652
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV007061.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01326.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017336.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10926.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014770.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10763.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9618
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023083.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01111.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9502
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016635.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10656.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006228.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11423.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV016492.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10522.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV007045.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01327.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9962
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV012222.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10912.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023235.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01147.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.9744
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004684.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11072.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006415.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11211.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9989
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV012265.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10706.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017389.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10568.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV016551.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10646.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV023286.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01143.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9842
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV012320.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10518.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023327.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9891
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-01-22T09-31-08.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/AoF07130.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9552
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV012426.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10901.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016013.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10878.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.958
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-160_2024-01-31T09-37-23.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01256.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9566
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017821.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11721.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005584.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11015.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023323.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9874
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015569.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11172.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.982
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-160_2024-01-31T09-42-45.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01256.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9572
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017262.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11267.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017284.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10952.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016240.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10480.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV009330.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01322.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-24-26.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9536
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016583.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10596.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023324.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9854
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023342.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9872
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV016063.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10862.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023119.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01113.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9991
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV016958.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10564.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016988.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10446.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9999
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016550.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11170.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9958
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014610.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10936.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV014888.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10451.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV017342.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10627.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-29-35.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.955
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004497.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11575.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9697
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015184.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11181.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_ferion-142_2024-01-08T14-05-18.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/AoF07224.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9652
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV019905.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11331.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV012451.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10620.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV019731.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11091.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023079.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01111.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9708
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015530.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11438.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_cabanelle-244_2024-01-08T15-26-01.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/AoF07224.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9606
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV012288.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10905.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017919.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11104.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023230.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01147.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9894
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015273.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10882.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9911
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV011423.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01317.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV000628.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01261.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9999
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-01-22T09-30-55.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/AoF07130.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9526
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016000.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11170.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9915
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017849.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10457.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV005267.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01318.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV013930.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09904.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9517
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005419.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11218.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015876.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11692.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023331.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01145.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9997
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023316.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9966
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014873.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11704.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006430.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11620.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV019789.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11260.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015842.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11157.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 0.9965
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV005247.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01329.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-160_2024-01-31T09-39-45.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01256.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9574
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014682.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11084.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016927.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11805.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-27-26.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9547
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006452.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11370.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV005524.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11123.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004647.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11046.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV003835.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01327.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016754.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11162.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9557
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017899.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11705.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015507.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11521.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023102.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01111.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9989
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023167.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01146.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.9544
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014943.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10601.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017896.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10752.jpg",
+   "align": "rot0_flip",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV008952.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01323.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9999
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005455.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11406.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023343.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.987
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005146.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11600.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.9802
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-160_2024-01-31T09-37-21.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01256.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9562
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV022188.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09904.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9502
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV005714.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11141.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-290_2024-01-05T10-29-15.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09562.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9518
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016460.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10602.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV004837.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11463.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.9729
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/fire_CV012292.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10906.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005825.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11493.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014971.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10953.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV015692.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10888.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023116.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01113.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.9784
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005452.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11415.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV015062.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11166.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9748
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023306.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.9727
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005585.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11563.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/neitherFireNorSmoke_CV037491.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01297.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV005841.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11790.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006431.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11750.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-290_2024-01-05T10-28-44.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09562.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9515
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015708.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11737.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-212_2024-01-11T08-56-01.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09901.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9548
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023148.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09448.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.997
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006185.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11510.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-32-35.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9553
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV015964.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10881.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006413.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11511.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9904
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006093.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11580.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-160_2024-01-31T09-37-17.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01256.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.956
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV005071.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11138.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 0.9807
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017752.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11226.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9705
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006517.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11067.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023062.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01117.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9999
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015426.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10852.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9707
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV004360.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11094.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9611
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005422.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11505.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9569
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005968.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11510.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.969
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015753.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11541.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023125.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01114.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9927
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-212_2024-01-04T17-12-49.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09562.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9511
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004206.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11374.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015970.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10840.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV017332.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10614.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015233.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10617.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV016251.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10742.jpg",
+   "align": "rot0_flip",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016451.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11532.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016354.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10804.jpg",
+   "align": "rot0_flip",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004410.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11458.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV005754.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11463.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.9719
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005776.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11269.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015891.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10701.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV004595.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01318.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV002458.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10436.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9999
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014691.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10509.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_cabanelle-244_2024-01-08T15-21-31.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/AoF07224.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9621
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV004803.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11220.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV006117.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11064.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023339.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01144.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9904
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005557.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11347.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014846.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10995.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016042.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10735.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9965
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005739.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11597.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023220.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01147.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9738
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015667.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11247.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015547.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10943.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9804
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004377.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11077.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 0.9999
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV017729.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11582.jpg",
+   "align": "rot0_flip",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005978.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11225.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 1.0
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/bothFireAndSmoke_CV017038.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10628.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 0.9926
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015420.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB10880.jpg",
+   "align": "rot0",
+   "hamming": 4,
+   "corr": 0.9633
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-212_2024-01-04T17-12-47.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09562.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9518
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV004706.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09974.jpg",
+   "align": "rot0",
+   "hamming": 6,
+   "corr": 0.9959
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV014650.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11300.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016146.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB10738.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV004368.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11041.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-160_2024-01-31T09-40-15.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01256.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9574
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-24-05.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9532
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016685.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11483.jpg"
+   ]
+  },
+  {
+   "split": "train",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023164.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01146.jpg",
+   "align": "rot0",
+   "hamming": 12,
+   "corr": 0.9667
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-212_2024-01-12T12-44-41.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_ferion-287_2024-01-20T12-00-36.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-200_2024-01-04T13-13-17.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_ferion-142_2024-01-08T12-38-19.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV016593.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11050.jpg"
+   ]
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_ferion-287_2024-01-21T12-48-55.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-212_2024-06-21T06-06-02.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015722.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11320.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_ferion-142_2024-01-10T14-37-02.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/AoF07224.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9536
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-110_2024-03-28T09-58-24.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV019581.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01318.jpg",
+   "align": "rot0",
+   "hamming": 0,
+   "corr": 1.0
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-160_2024-02-19T10-32-06.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-20_2024-02-29T18-31-41.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11593.jpg",
+   "align": "rot0",
+   "hamming": 14,
+   "corr": 0.9552
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/test/smoke_CV004375.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11180.jpg",
+   "align": "rot0",
+   "hamming": 2,
+   "corr": 0.9986
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_ferion-142_2024-01-08T14-36-26.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/sdis-07_brison-110_2024-03-28T10-43-46.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-212_2024-01-11T08-55-02.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB09901.jpg",
+   "align": "rot0_flip",
+   "hamming": 14,
+   "corr": 0.9516
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023294.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01143.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.973
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV005278.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/WEB11166.jpg",
+   "align": "rot0",
+   "hamming": 8,
+   "corr": 0.9749
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-80_2024-02-24T10-53-36.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_courmettes-160_2024-02-27T17-09-05.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/bothFireAndSmoke_CV015785.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11706.jpg"
+   ]
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/smoke_CV004887.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11761.jpg"
+   ]
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/val/bothFireAndSmoke_CV017753.jpg",
+   "reason": "exact_sha_test",
+   "test": [
+    "<ROOT>/data/r1/unified/dfire/images/test/WEB11486.jpg"
+   ]
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/wildfire_smoke/images/train/force-06_ferion-142_2024-01-08T12-35-55.jpg",
+   "reason": "exact_sha_train_val"
+  },
+  {
+   "split": "val",
+   "path": "<ROOT>/data/r1/unified/bigfire_coco/images/train/smoke_CV023137.jpg",
+   "reason": "near_dup_test",
+   "test": "<ROOT>/data/r1/unified/dfire/images/test/PublicDataset01115.jpg",
+   "align": "rot0",
+   "hamming": 10,
+   "corr": 0.9796
+  }
+ ]
+}
