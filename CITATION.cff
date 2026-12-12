@@ -5,20 +5,20 @@ type: dataset
 doi: 10.5281/zenodo.25092397
 authors:
   - family-names: Saydirasulov
-    given-names: Norkobil S.
+    given-names: Norkobil
     orcid: "https://orcid.org/0009-0009-3883-9403"
 preferred-citation:
   type: unpublished
   title: "Fixed Thresholds Inflate Rotation Augmentation Gains in Fire and Smoke Detection"
   authors:
     - family-names: Saydirasulov
-      given-names: Norkobil S.
+      given-names: Norkobil
     - family-names: Nazarov
-      given-names: Baxodir A.
+      given-names: Baxodir
     - family-names: Mallayev
-      given-names: Ravshan K.
+      given-names: Ravshan
     - family-names: Azimov
-      given-names: Sanjar S.
+      given-names: Sanjar
     - family-names: Maxammadiyev
       given-names: Maksud
     - family-names: Kurbanov
@@ -27,6 +27,7 @@ preferred-citation:
       given-names: Abdukodir
     - family-names: Amanov
       given-names: Adkham
+      orcid: "https://orcid.org/0000-0003-4142-4718"
     - family-names: Rakhimov
       given-names: Kholmurot
     - family-names: Alimov
