@@ -27,7 +27,7 @@ false-alarm budget, 41-50% of that recall gain disappears for the primary detect
 | `results/fold2/`, `results/fold2_diagnostics/` | Pyro-SDIS hold-out fold and its diagnostics |
 | `results/training_histories/` | Per-run summary of training histories |
 
-Absolute paths in `args.yaml` and in result files were replaced by `<ROOT>`. No other content was changed.
+Absolute paths in `args.yaml`, in result files and in twelve scripts under `code/` were replaced by `<ROOT>`. No other content was changed. `plan/SHA256SUMS` lists the digests of the original files, so `PREREG_R1.md` and 22 scripts match it, while the twelve scripts with replaced paths do not.
 
 ## Data
 
